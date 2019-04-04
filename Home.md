@@ -12,6 +12,8 @@ The SteamVR runtime must be installed. This can be downloaded from Steam under t
 
  * For examples of how the skeleton system works and how unreal actions map to SteamVR actions see the maps in SteamVR Input Content/Sample/Maps. You may need to click the eye in the lower right hand corner of your Content Browser and click Show Plugin Content to get access to that folder.
 
+ * The VR Template included with Unreal Engine should work by default.
+
 
 ## Support
  If you're having trouble with the plugin the best place to discuss issues is our github here: https://github.com/ValveSoftware/steamvr_unreal_plugin/issues/
