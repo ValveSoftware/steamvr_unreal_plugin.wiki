@@ -12,11 +12,11 @@ While in alpha the plugin is only available on github. Clone in your favorite cl
 ### Install Plugin
 While the plugin is in alpha, if your project is a Blueprint only project, you'll need to create a C++ class so we can install the plugin. Do this by going to the `File Menu -> New C++ Class`. Then select GameModeBase and add the file. It doesn't matter what you call it or where you put it. That will open a Visual Studio solution, go ahead and close that.
 
-Now you can create a Plugins directory in your Game folder next to the .uproject. Copy the SteamVRInput folder into that Plugins folder (or clone this repo to that location). Now close your project and reopen it to get it to detect the plugin. When it asks you if you want to build the missing DLLs say yes.
+Now you can create a `Plugins` directory in your Game folder next to the .uproject. Copy the `SteamVRInput` folder into that `Plugins` folder (or clone this repo to that location). Now close your project and reopen it to get it to detect the plugin. When it asks you if you want to build the missing DLLs say yes.
 
 
 ### Sample Content
-We've created some sample content to show you how to work with SteamVR Input actions and Skeletal Input. You can find two maps in `SteamVR Input Content/Sample/Maps`. You may need to click the eye in the lower right hand corner of your Content Browser and click Show Plugin Content to get access to that folder. SteamVRHands_SampleMap shows sample interactions with the SteamVR hand skeleton (left and right independent hands). UEHands_SampleMap shows sample interactions with the hand that comes with the Unreal VR Template from epic (mirrored left hand).
+We've created some sample content to show you how to work with SteamVR Input actions and Skeletal Input. You can find two maps in `SteamVR Input Content/Sample/Maps`. You may need to click the eye in the lower right hand corner of your Content Browser and click Show Plugin Content to get access to that folder. `SteamVRHands_SampleMap` shows sample interactions with the SteamVR hand skeleton (left and right independent hands). `UEHands_SampleMap` shows sample interactions with the hand that comes with the Unreal VR Template from epic (mirrored left hand).
 
 ** To get this sample content to work you will need to copy the input actions to your project. We've automated this process for you in the SteamVR Input toolbar. Just click that toolbar then click `Add Sample Inputs`. **
 
