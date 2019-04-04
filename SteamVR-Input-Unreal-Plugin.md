@@ -10,7 +10,7 @@ The SteamVR runtime must be installed. This can be downloaded from Steam under t
 
  * Install the plugin and an action manifest and bindings should auto generate for you. These get placed into Config/SteamVRBindings
 
- * For examples of how the skeleton system works and how unreal actions map to SteamVR actions see the maps in SteamVR Input Content/Sample/Maps. You may need to click the eye in the lower right hand corner of your editor and click Show Plugin Content to get access to that folder.
+ * For examples of how the skeleton system works and how unreal actions map to SteamVR actions see the maps in SteamVR Input Content/Sample/Maps. You may need to click the eye in the lower right hand corner of your Content Browser and click Show Plugin Content to get access to that folder.
 
  * See the SteamVR Input toolbar menu for other options
 
