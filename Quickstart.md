@@ -19,6 +19,8 @@ SteamVR Input allows you to create bindings to actions on a per controller basis
 
 In the Input section of your Project Settings you can add actions and axis like you normally would. Then bind individual VR controllers to those actions/axis. Once done Click the SteamVR Input Toolbar and select Regenerate Action Manifest to create the SteamVR action manifest (action definitions). Then select Regenerate Controller Bindings to create json mapping files for each individual controller (action bindings). Finally select Reload Action Manifest to load the generated files into SteamVR.
 
+To further configure your bindings you can either manually edit the json files or you can go to the SteamVR Input toolbar menu and select `Launch SteamVR Bindings Dashboard`
+
 ## Sample Content
 We've created some sample content to show you how to work with SteamVR Input actions and Skeletal Input. You can find two maps in `SteamVR Input Content/Sample/Maps`. You may need to click the eye in the lower right hand corner of your Content Browser and click Show Plugin Content to get access to that folder. `SteamVRHands_SampleMap` shows sample interactions with the SteamVR hand skeleton (left and right independent hands). `UEHands_SampleMap` shows sample interactions with the hand that comes with the Unreal VR Template from epic (mirrored left hand).
 
