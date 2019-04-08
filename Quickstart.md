@@ -5,11 +5,11 @@ You'll need to have SteamVR installed and a SteamVR compatible headset. If you h
 For this alpha release you'll need to have Visual Studio installed as well. You won't have to edit any code but it needs to be able to compile the plugin. You can get Visual Studio Community edition for free from here: [https://visualstudio.microsoft.com/vs/community/](https://visualstudio.microsoft.com/vs/community/)
 
 
-## Download Plugin
+## Download
 While in alpha the plugin is only available on github. Clone in your favorite client or download from our releases page here: [https://github.com/ValveSoftware/steamvr_unreal_plugin/releases](https://github.com/ValveSoftware/steamvr_unreal_plugin/releases)
 
 
-## Install Plugin
+## Install
 While the plugin is in alpha, if your project is a Blueprint only project, you'll need to create a C++ class so we can install the plugin. Do this by going to the `File Menu -> New C++ Class`. Then select GameModeBase and add the file. It doesn't matter what you call it or where you put it. That will open a Visual Studio solution, go ahead and close that.
 
 Now you can create a `Plugins` directory in your Game folder next to the .uproject. Copy the `SteamVRInput` folder into that `Plugins` folder (or clone this repo to that location). Now close your project and reopen it to get it to detect the plugin. When it asks you if you want to build the missing DLLs say yes.
