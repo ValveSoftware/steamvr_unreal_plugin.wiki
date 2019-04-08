@@ -17,7 +17,7 @@ Now you can create a `Plugins` directory in your Game folder next to the .uproje
 ## Use
 SteamVR Input allows you to create bindings to actions on a per controller basis. To streamline this from inside Unreal Engine we've added a set of `keys` for the currently popular PC VR controllers. You can add bindings for more controller types by manually editing the JSON files. 
 
-In the Input section of your Project Settings you can add actions and axis like you normally would. Then bind individual VR controllers to those actions/axis. Once done Click the `SteamVR Input Toolbar` and select `Regenerate Action Manifest` to create the SteamVR action manifest (action definitions). Then select `Regenerate Controller Bindings` to create json mapping files for each individual controller (action bindings). Finally select `Reload Action Manifest` to load the generated files into SteamVR.
+In the Input section of your Project Settings you can add actions and axis like you normally would. Then bind individual VR controllers to those actions/axis. Once done click the `SteamVR Input Toolbar` and select `Regenerate Action Manifest` to create the SteamVR action manifest (action definitions). Then select `Regenerate Controller Bindings` to create json mapping files for each individual controller (action bindings). Finally select `Reload Action Manifest` to load the generated files into SteamVR.
 
 To further configure your bindings you can either manually edit the json files or you can go to the SteamVR Input toolbar menu and select `Launch SteamVR Bindings Dashboard`
 
