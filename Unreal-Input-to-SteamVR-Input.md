@@ -1,4 +1,4 @@
-To ease the use of SteamVR Input the SteamVR Input Unreal Plugin can generate a mapping between the two. These mappings are not always complete or exact and will likely need to be modified after generation through the binding dashboard or manually in the JSONs.
+To ease the use of SteamVR Input this plugin can generate a mapping from your existing Unreal Engine Input Actions/Axis to SteamVR Input actions. These mappings are not always complete or exact and will likely need to be modified after generation through the binding dashboard or manually in the JSONs.
 
 
 ## SteamVR Keys
