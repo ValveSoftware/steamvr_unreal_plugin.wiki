@@ -1,1 +1,8 @@
-.
+To ease the use of SteamVR Input the SteamVR Input Unreal Plugin can generate a mapping between the two. These mappings are not always complete or exact and will likely need to be modified after generation through the binding dashboard or manually in the JSONs.
+
+
+## SteamVR Keys
+To allow you to easily configure what controller buttons map to what actions we've added keys for some of the popular SteamVR compatible controllers. These keys will OVERRIDE any Motion Controller keys you have in the same action. This is to allow your project to maintain compatibility with other VR platforms that have not yet adopted an action system. If you do not have a controller specific mapping in the mapping list for an action it will try to use the Motion Controller mapping.
+
+## SteamVR Internal Keys
+Since SteamVR Input users can rebind what button maps to what action at runtime the traditional Unreal input path is no longer sufficient. As a temporary measure we've created these keys that are used internally to route SteamVR Input actions back through Unreal's input system. You shouldn't have any need to add or remove them. They should get added to your actions automatically.
