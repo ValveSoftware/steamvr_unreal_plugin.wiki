@@ -9,3 +9,6 @@ Since SteamVR Input users can rebind what button maps to what action at runtime 
 
 ## Direct Key Access
 Directly accessing key values will no longer work with this plugin. You'll need to make actions and create mappings any time you want a value from a motion controller. This is to ensure that users can always map actions to their preferred buttons.
+
+## Action Sets
+SteamVR has a concept of groupings of actions called Action Sets. This is not yet implemented into the SteamVR Input Unreal Plugin. Currently everything is in a single action set called "main".
