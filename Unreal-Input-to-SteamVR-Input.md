@@ -6,3 +6,6 @@ To allow you to easily configure what controller buttons map to what actions we'
 
 ## SteamVR Internal Keys
 Since SteamVR Input users can rebind what button maps to what action at runtime the traditional Unreal input path is no longer sufficient. As a temporary measure we've created these keys that are used internally to route SteamVR Input actions back through Unreal's input system. You shouldn't have any need to add or remove them. They should get added to your actions automatically.
+
+## Direct Key Access
+Directly accessing key values will no longer work with this plugin. You'll need to make actions and create mappings any time you want a value from a motion controller.
