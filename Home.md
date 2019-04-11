@@ -20,4 +20,4 @@ The SteamVR runtime must be installed. This can be downloaded from Steam under t
 ## Support
  If you're having trouble with the plugin the best place to discuss issues is our github here: https://github.com/ValveSoftware/steamvr_unreal_plugin/issues/
 
- If you'd like to discuss features, post guides, and give general feedback please post on the steam forum here: [insert steam community link]
+ If you'd like to discuss features, post guides, and give general feedback please post on the steam forum here: https://steamcommunity.com/app/250820/discussions/7/
