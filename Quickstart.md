@@ -4,6 +4,9 @@ You'll need to have SteamVR installed and a SteamVR compatible headset. If you h
 
 For this alpha release you'll need to have Visual Studio installed as well. You won't have to edit any code but it needs to be able to compile the plugin. You can get Visual Studio Community edition for free from here: [https://visualstudio.microsoft.com/vs/community/](https://visualstudio.microsoft.com/vs/community/)
 
+Make sure to add the Visual Studio C++ support during install as they are not part of the default install:
+[https://docs.microsoft.com/en-us/cpp/build/vscpp-step-0-installation?view=vs-2017]
+
 
 ## Download
 While in alpha the plugin is only available on github. Clone in your favorite client or download from our releases page here: [https://github.com/ValveSoftware/steamvr_unreal_plugin/releases](https://github.com/ValveSoftware/steamvr_unreal_plugin/releases)
