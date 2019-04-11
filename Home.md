@@ -1,10 +1,15 @@
-Valve maintains an Unreal plugin to smoothly interface SteamVR Input with Unreal. This Input specific plugin is built to run along side the existing SteamVR plugin that continues to handle rendering. The goal of the plugin is to integrate SteamVR Input features in an intuitive and ease to use way for existing and future Unreal developers. With SteamVR Input developers can target one API that all the popular VR headsets can connect to and can support many different controllers with little to no code changes. 
+Valve maintains an Unreal plugin to smoothly interface SteamVR Input with Unreal. This Input specific plugin is built to run along side the existing SteamVR plugin that continues to handle rendering. The goal of the plugin is to integrate SteamVR Input features in an intuitive and easy to use way for existing and future Unreal developers. With SteamVR Input, developers can target one API that all the popular VR headsets can connect to and can support many different controllers with little to no code changes. 
 
-The modern SteamVR Input Unreal Plugin manages three main things for developers: Unreal Input Action to SteamVR Input Action mapping, per controller type key bindings, and estimating what your hand looks like while using VR controllers. To show an example of these things there are two sample maps. One showing sample interactions with a SteamVR hand skeleton and one showing sample interactions with the skeleton from the Unreal VR Template. These interactions use different key mappings per controller that the developer - and end user - can rebind at runtime.
+The modern SteamVR Input Unreal Plugin manages three main things for developers: 
+1. Unreal Input Action to SteamVR Input Action mapping
+1. Per controller type key bindings
+1. Estimating what your hand looks like while using VR controllers
+
+To show an example of these, there are two sample maps. One showing sample interactions with a SteamVR hand skeleton and one showing sample interactions with the skeleton from the Unreal VR Template. These interactions use different key mappings per controller that the developer - and end user - can rebind at runtime.
 
 
 ## Requirements
-The SteamVR runtime must be installed. This can be downloaded from Steam under the Tools category. Or by [clicking here](https://store.steampowered.com/app/250820/SteamVR/). As developers we strongly recommend that you opt-in to SteamVR beta so you can test new features and verify your application works with the latest versions of SteamVR.
+The SteamVR runtime must be installed. This can be downloaded from Steam under the Tools category. Or by [clicking here](https://store.steampowered.com/app/250820/SteamVR/). As developers, we strongly recommend that you opt-in to SteamVR beta so you can test new features and verify your application works with the latest versions of SteamVR.
 
 ## Quick Start
 
