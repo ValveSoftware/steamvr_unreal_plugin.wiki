@@ -9,6 +9,8 @@ Another `Anim Graph` node that eases the process of blending between the procedu
 ## Curls and Splays
 Finger curls and finger splays can be useful summary data to use to do simple gesture recognition or even super simple hand animation. We provide a `Get Finger Curls And Splays` blueprint node that will give you structs for curls and splays for the selected hand. You can see an example of this in use by giving JoeJeff the peace sign with your hands in the sample maps. Check BP_JoeJeffCharacter for how this works.
 
+Curls and Splays can be globally turned on and off by using the `Get Curls And Splays State` and `Set Curls And Splays State` nodes.
+
 ## Get Controller Fidelity
 This node gets the current skeletal data fidelity level of the controller on the left or right hand. 
 * Estimated: Body part location can’t be directly determined by the device. Any skeletal pose provided by the device is estimated based on the active buttons, triggers, joysticks, or other input sensors. Examples include the Vive Controller and gamepads.
