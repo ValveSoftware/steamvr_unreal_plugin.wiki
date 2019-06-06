@@ -1,0 +1,208 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="struct_f_anim_node___steam_v_r_set_wrist_transform" kind="struct" language="C++" prot="public">
+    <compoundname>FAnimNode_SteamVRSetWristTransform</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">FAnimNode_Base</basecompoundref>
+    <includes refid="_anim_node___steam_v_r_set_wrist_transform_8h" local="no">AnimNode_SteamVRSetWristTransform.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="struct_f_anim_node___steam_v_r_set_wrist_transform_1a66e7cce9c6f2b3734d7ef40fea923906" prot="public" static="no" mutable="no">
+        <type>FPoseLink</type>
+        <definition>FPoseLink FAnimNode_SteamVRSetWristTransform::ReferencePose</definition>
+        <argsstring></argsstring>
+        <name>ReferencePose</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The pose from where we will get the root and/or wrist transform from </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRSetWristTransform.h" line="49" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRSetWristTransform.h" bodystart="49" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_anim_node___steam_v_r_set_wrist_transform_1a2a867476441f1a28c0528992484bc3af" prot="public" static="no" mutable="no">
+        <type>EHandSkeleton</type>
+        <definition>EHandSkeleton FAnimNode_SteamVRSetWristTransform::HandSkeleton</definition>
+        <argsstring></argsstring>
+        <name>HandSkeleton</name>
+        <initializer>= EHandSkeleton::VR_SteamVRHandSkeleton</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>What kind of skeleton is used in the reference pose </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRSetWristTransform.h" line="53" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRSetWristTransform.h" bodystart="53" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_anim_node___steam_v_r_set_wrist_transform_1acc2357f545dd17c13e53170acef3e64f" prot="public" static="no" mutable="no">
+        <type>FPoseLink</type>
+        <definition>FPoseLink FAnimNode_SteamVRSetWristTransform::TargetPose</definition>
+        <argsstring></argsstring>
+        <name>TargetPose</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The pose to apply the wrist transform to </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRSetWristTransform.h" line="57" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRSetWristTransform.h" bodystart="57" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="struct_f_anim_node___steam_v_r_set_wrist_transform_1a5c46608f83ad248b945526b61021b294" prot="private" static="no" mutable="no">
+        <type>FCompactPoseBoneIndex</type>
+        <definition>FCompactPoseBoneIndex FAnimNode_SteamVRSetWristTransform::RootBoneIndex</definition>
+        <argsstring></argsstring>
+        <name>RootBoneIndex</name>
+        <initializer>= FCompactPoseBoneIndex(0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The root bone index of the SteamVR &amp; UE4 Skeletons </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRSetWristTransform.h" line="72" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRSetWristTransform.h" bodystart="72" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_anim_node___steam_v_r_set_wrist_transform_1acfa45cd0c9b7e990bfd1b328623338d0" prot="private" static="no" mutable="no">
+        <type>FCompactPoseBoneIndex</type>
+        <definition>FCompactPoseBoneIndex FAnimNode_SteamVRSetWristTransform::SteamVRWristBoneIndex</definition>
+        <argsstring></argsstring>
+        <name>SteamVRWristBoneIndex</name>
+        <initializer>= FCompactPoseBoneIndex(1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The wrist bone index of the SteamVR Skeleton </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRSetWristTransform.h" line="75" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRSetWristTransform.h" bodystart="75" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="public-func">
+      <memberdef kind="function" id="struct_f_anim_node___steam_v_r_set_wrist_transform_1a7fd4ca9a68b157f2bfeac012c7f2decb" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void FAnimNode_SteamVRSetWristTransform::Initialize_AnyThread</definition>
+        <argsstring>(const FAnimationInitializeContext &amp;Context) override</argsstring>
+        <name>Initialize_AnyThread</name>
+        <param>
+          <type>const FAnimationInitializeContext &amp;</type>
+          <declname>Context</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRSetWristTransform.h" line="62" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/AnimNode_SteamVRSetWristTransform.cpp" bodystart="42" bodyend="48"/>
+      </memberdef>
+      <memberdef kind="function" id="struct_f_anim_node___steam_v_r_set_wrist_transform_1acae602abd3cd2a0df70a83d0f75f739a" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void FAnimNode_SteamVRSetWristTransform::CacheBones_AnyThread</definition>
+        <argsstring>(const FAnimationCacheBonesContext &amp;Context) override</argsstring>
+        <name>CacheBones_AnyThread</name>
+        <param>
+          <type>const FAnimationCacheBonesContext &amp;</type>
+          <declname>Context</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRSetWristTransform.h" line="63" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/AnimNode_SteamVRSetWristTransform.cpp" bodystart="50" bodyend="53"/>
+      </memberdef>
+      <memberdef kind="function" id="struct_f_anim_node___steam_v_r_set_wrist_transform_1aaeeb51645f506d02e4b6a5854908d3b0" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void FAnimNode_SteamVRSetWristTransform::Update_AnyThread</definition>
+        <argsstring>(const FAnimationUpdateContext &amp;Context) override</argsstring>
+        <name>Update_AnyThread</name>
+        <param>
+          <type>const FAnimationUpdateContext &amp;</type>
+          <declname>Context</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRSetWristTransform.h" line="64" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/AnimNode_SteamVRSetWristTransform.cpp" bodystart="55" bodyend="60"/>
+      </memberdef>
+      <memberdef kind="function" id="struct_f_anim_node___steam_v_r_set_wrist_transform_1a656a500115067970e5ae26cc3cd2a6de" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void FAnimNode_SteamVRSetWristTransform::Evaluate_AnyThread</definition>
+        <argsstring>(FPoseContext &amp;Output) override</argsstring>
+        <name>Evaluate_AnyThread</name>
+        <param>
+          <type>FPoseContext &amp;</type>
+          <declname>Output</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRSetWristTransform.h" line="65" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/AnimNode_SteamVRSetWristTransform.cpp" bodystart="62" bodyend="85"/>
+      </memberdef>
+      <memberdef kind="function" id="struct_f_anim_node___steam_v_r_set_wrist_transform_1aae5963165810fccfdea88ca15a605f78" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>FAnimNode_SteamVRSetWristTransform::FAnimNode_SteamVRSetWristTransform</definition>
+        <argsstring>()</argsstring>
+        <name>FAnimNode_SteamVRSetWristTransform</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRSetWristTransform.h" line="68" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/AnimNode_SteamVRSetWristTransform.cpp" bodystart="38" bodyend="40"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Custom animation node that sets the wrist transform of a target pose from a reference pose </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="11">
+        <label>FAnimNode_SteamVRSetWristTransform</label>
+        <link refid="struct_f_anim_node___steam_v_r_set_wrist_transform"/>
+        <childnode refid="12" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>FAnimNode_Base</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="13">
+        <label>FAnimNode_SteamVRSetWristTransform</label>
+        <link refid="struct_f_anim_node___steam_v_r_set_wrist_transform"/>
+        <childnode refid="14" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>FAnimNode_Base</label>
+      </node>
+    </collaborationgraph>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRSetWristTransform.h" line="44" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRSetWristTransform.h" bodystart="43" bodyend="77"/>
+    <listofallmembers>
+      <member refid="struct_f_anim_node___steam_v_r_set_wrist_transform_1acae602abd3cd2a0df70a83d0f75f739a" prot="public" virt="virtual"><scope>FAnimNode_SteamVRSetWristTransform</scope><name>CacheBones_AnyThread</name></member>
+      <member refid="struct_f_anim_node___steam_v_r_set_wrist_transform_1a656a500115067970e5ae26cc3cd2a6de" prot="public" virt="virtual"><scope>FAnimNode_SteamVRSetWristTransform</scope><name>Evaluate_AnyThread</name></member>
+      <member refid="struct_f_anim_node___steam_v_r_set_wrist_transform_1aae5963165810fccfdea88ca15a605f78" prot="public" virt="non-virtual"><scope>FAnimNode_SteamVRSetWristTransform</scope><name>FAnimNode_SteamVRSetWristTransform</name></member>
+      <member refid="struct_f_anim_node___steam_v_r_set_wrist_transform_1a2a867476441f1a28c0528992484bc3af" prot="public" virt="non-virtual"><scope>FAnimNode_SteamVRSetWristTransform</scope><name>HandSkeleton</name></member>
+      <member refid="struct_f_anim_node___steam_v_r_set_wrist_transform_1a7fd4ca9a68b157f2bfeac012c7f2decb" prot="public" virt="virtual"><scope>FAnimNode_SteamVRSetWristTransform</scope><name>Initialize_AnyThread</name></member>
+      <member refid="struct_f_anim_node___steam_v_r_set_wrist_transform_1a66e7cce9c6f2b3734d7ef40fea923906" prot="public" virt="non-virtual"><scope>FAnimNode_SteamVRSetWristTransform</scope><name>ReferencePose</name></member>
+      <member refid="struct_f_anim_node___steam_v_r_set_wrist_transform_1a5c46608f83ad248b945526b61021b294" prot="private" virt="non-virtual"><scope>FAnimNode_SteamVRSetWristTransform</scope><name>RootBoneIndex</name></member>
+      <member refid="struct_f_anim_node___steam_v_r_set_wrist_transform_1acfa45cd0c9b7e990bfd1b328623338d0" prot="private" virt="non-virtual"><scope>FAnimNode_SteamVRSetWristTransform</scope><name>SteamVRWristBoneIndex</name></member>
+      <member refid="struct_f_anim_node___steam_v_r_set_wrist_transform_1acc2357f545dd17c13e53170acef3e64f" prot="public" virt="non-virtual"><scope>FAnimNode_SteamVRSetWristTransform</scope><name>TargetPose</name></member>
+      <member refid="struct_f_anim_node___steam_v_r_set_wrist_transform_1aaeeb51645f506d02e4b6a5854908d3b0" prot="public" virt="virtual"><scope>FAnimNode_SteamVRSetWristTransform</scope><name>Update_AnyThread</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

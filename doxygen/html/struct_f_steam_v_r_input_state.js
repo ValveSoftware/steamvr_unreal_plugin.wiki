@@ -1,0 +1,26 @@
+var struct_f_steam_v_r_input_state =
+[
+    [ "FSteamVRInputState", "struct_f_steam_v_r_input_state.html#ab62976c4ded16e5f80e33ff5436ca3a8", null ],
+    [ "bIsAppMenu", "struct_f_steam_v_r_input_state.html#ac8d9b5aaad4ffa3efc26256fb449c811", null ],
+    [ "bIsAxis", "struct_f_steam_v_r_input_state.html#a57bb6cb0a915b5d5667880cb966eb9db", null ],
+    [ "bIsAxis2", "struct_f_steam_v_r_input_state.html#a69c406de0273c3d20e05eb125f0be5fa", null ],
+    [ "bIsAxis3", "struct_f_steam_v_r_input_state.html#ad04ea76e628058f568008e0bd5c9c461", null ],
+    [ "bIsCapSense", "struct_f_steam_v_r_input_state.html#a02c9a1107b7e42a3913623747f95f737", null ],
+    [ "bIsDpadDown", "struct_f_steam_v_r_input_state.html#a02450f26e70a46802e0db71d125ed466", null ],
+    [ "bIsDpadLeft", "struct_f_steam_v_r_input_state.html#ae73a1159bd2931c27c501841a49eaa61", null ],
+    [ "bIsDpadRight", "struct_f_steam_v_r_input_state.html#af29c9b8dfee82476d2d9503f21c567d1", null ],
+    [ "bIsDpadUp", "struct_f_steam_v_r_input_state.html#acb5316e84bea07b281d6f49afeb23320", null ],
+    [ "bIsFaceButton1", "struct_f_steam_v_r_input_state.html#a3642e7f8ae62b30e0bb49119caefae94", null ],
+    [ "bIsFaceButton2", "struct_f_steam_v_r_input_state.html#a30bb4d448c636f7d1fd08238be7bc722", null ],
+    [ "bIsGrip", "struct_f_steam_v_r_input_state.html#a8a84ab66255dd0a2e943f2649fec427a", null ],
+    [ "bIsGripGrab", "struct_f_steam_v_r_input_state.html#af5f85b2e5b4f1dcb4bd2159e67eebfa6", null ],
+    [ "bIsJoystick", "struct_f_steam_v_r_input_state.html#a33ac416fd42ed35101ea13ad4f9eb606", null ],
+    [ "bIsLeft", "struct_f_steam_v_r_input_state.html#ab47ffd0693842c6ce8bcd47d6b319245", null ],
+    [ "bIsPinchGrab", "struct_f_steam_v_r_input_state.html#a3cee46ef44cf190e52393eed23739746", null ],
+    [ "bIsPress", "struct_f_steam_v_r_input_state.html#a0bbb082397b4e417b386847f4a2bcd48", null ],
+    [ "bIsThumbstick", "struct_f_steam_v_r_input_state.html#a7d59edaddaf6b7578fad65f0f9177bf6", null ],
+    [ "bIsTrackpad", "struct_f_steam_v_r_input_state.html#addd13d02fe7664d99d90601243e701ac", null ],
+    [ "bIsTrigger", "struct_f_steam_v_r_input_state.html#ab7e314e06b3cc0ead303c508be02af23", null ],
+    [ "bIsXButton", "struct_f_steam_v_r_input_state.html#ab1e593ad3a1fc59a92e7dc0ac292eb1c", null ],
+    [ "bIsYButton", "struct_f_steam_v_r_input_state.html#ad7278dbc01d876ebebe2f1b9d5c719e7", null ]
+];

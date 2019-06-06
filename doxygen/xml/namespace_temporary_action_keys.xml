@@ -1,0 +1,1037 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="namespace_temporary_action_keys" kind="namespace" language="C++">
+    <compoundname>TemporaryActionKeys</compoundname>
+      <sectiondef kind="func">
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1afaf1dd97c8241d9bd9d25691fd0f7e89" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_1</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_1&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_1</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_1&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="36" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a1a7ea0143189f5e31b19ef5313fd3568" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_2</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_2&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_2</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_2&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="37" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a0c0ca07b36e8121340648f217b86b8ce" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_3</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_3&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_3</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_3&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="38" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a637e7604a008ff682dfe2cce4b9584a5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_4</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_4&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_4</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_4&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="39" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ab57330c3e7acbbdd2713908a2acc4fce" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_5</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_5&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_5</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_5&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="40" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a753bfbb852dc823b6a166d3cc6b7d05e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_6</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_6&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_6</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_6&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="41" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a2576c2fc57f50e988870b54305ff3a91" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_7</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_7&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_7</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_7&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="42" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a9afbfcb46ae025fc098dfb6f149e79f3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_8</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_8&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_8</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_8&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="43" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a26693605d3e548468b8f11b256f2ab40" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_9</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_9&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_9</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_9&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="44" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a9c558bb1c4e227b03e1f7997a718abdb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_10</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_10&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_10</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_10&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="45" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a778d2c7ca8d9d7283ebb2d0b59777885" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_11</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_11&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_11</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_11&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="46" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1aac9559389136f827022ca0c297269005" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_12</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_12&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_12</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_12&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="47" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ae183f8dcbf1c8b4e1e7a9ad2963e71ea" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_13</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_13&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_13</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_13&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="48" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a1016167da83fd438fc570de71a4c390a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_14</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_14&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_14</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_14&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="49" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a9d07eff7dc44d88bb4bec33303eca61b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_15</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_15&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_15</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_15&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="50" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a44dbbb30cccf2230d3d0d55ed2d57de0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_16</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_16&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_16</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_16&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="51" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a5ead91b1b2bc8babd298afa0be9b30d6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_17</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_17&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_17</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_17&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="52" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1adc951b7ccac417d5255d2ed7bf266c70" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_18</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_18&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_18</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_18&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="53" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a0638fcdd4760a526ae037f2d566c9b15" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_19</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_19&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_19</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_19&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="54" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a10ac2f6e765952618f27ad06ed62307a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_20</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_20&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_20</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_20&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="55" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a73186ae02998aae56a5ecbf3e893d7dd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_21</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_21&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_21</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_21&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="56" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ab7c3a96670f2a6d3f781de0b0f132f52" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_22</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_22&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_22</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_22&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="57" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a37ddee10ff8ea7645fd71fb668c611fb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_23</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_23&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_23</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_23&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="58" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ac357208cac9ae28f1943916a75c57fce" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_24</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_24&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_24</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_24&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="59" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1af436f80172c71a326a530fb080f9ad6a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_25</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_25&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_25</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_25&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="60" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a1cfa8ad3a1a4a36686c5533fc255b379" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_26</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_26&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_26</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_26&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="61" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a5c86467151df00eb674e87a437ec687b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_27</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_27&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_27</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_27&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="62" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ae1b7186ca81dc040270e9e3285b82133" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_28</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_28&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_28</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_28&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="63" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ae89fe39332a7a98d651c95607ecc1f77" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_29</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_29&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_29</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_29&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="64" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a177a109c39f0109e16903fbfc4fdd771" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_30</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_30&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_30</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_30&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="65" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a0263b9ca3f485a7da93eb3176005ea64" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_31</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_31&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_31</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_31&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="66" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ac707552e4cd54f58b6329d9d1d865470" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_32</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_32&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_32</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_32&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="67" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a27c0a830d86d26c7c3042ca9cae590b3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_33</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_33&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_33</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_33&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="68" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1afbfd074be84579ec94a1317caa4cd3f9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_34</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_34&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_34</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_34&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="69" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a2e12c47802156207f56ee8dd2c04d9b1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_35</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_35&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_35</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_35&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="70" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a26c1b5d258f4b14000daf4026ffa6378" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_36</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_36&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_36</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_36&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="71" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a217237cb6730e7c2c720c3efd282d9f5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_37</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_37&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_37</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_37&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="72" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a42fa06c52c04960e2c2c309c11accd08" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_38</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_38&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_38</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_38&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="73" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a088d2d5df8057e73ceecb0d3da593b90" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_39</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_39&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_39</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_39&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="74" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ace50d166142eae43f45aec14c22a8cc7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_40</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_40&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_40</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_40&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="75" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a2af2302f7fa3d241e81cab7ad4835cb3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_41</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_41&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_41</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_41&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="76" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a326be7bff4a8e787316d2705895a08db" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_42</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_42&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_42</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_42&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="77" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1aa04f1aa0d171408c9e421f98a9b7c137" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_43</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_43&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_43</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_43&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="78" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a2152d82d1efd365e83a48e0834f53840" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_44</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_44&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_44</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_44&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="79" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ae546aebf98c3b3b59e2bcfbeb7635aed" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_45</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_45&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_45</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_45&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="80" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a670953d7b986560590078efb17f97ba5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_46</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_46&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_46</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_46&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="81" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1abedf5b6a6e664a22df1d13c02cc6a932" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_47</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_47&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_47</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_47&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="82" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ab42cb4cdd3c70838a55014700fbf23ac" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_48</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_48&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_48</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_48&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="83" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a9a613b525fe931009affcbf95f2ba86a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_49</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_49&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_49</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_49&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="84" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a7b60da37172be14d265379c9085128d7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_50</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_50&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_50</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_50&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="85" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1abf189c661c95566f6b3ff1c043bc0c1b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_51</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_51&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_51</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_51&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="86" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1acf6da3f73bd7bf33edef9339e2232c2b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_52</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_52&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_52</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_52&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="87" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1aa37912ebb9dd940647586160e3d0245c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_53</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_53&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_53</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_53&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="88" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a0916e4d096fecfd022b27b57751b5c7f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_54</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_54&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_54</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_54&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="89" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1aa6ebb6de3c257865adb4a3353e45ae5f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_55</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_55&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_55</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_55&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="90" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a7aff21035e7575d01b957c77b0a0da9f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_56</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_56&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_56</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_56&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="91" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a8f64a03adbd2b434b57801eb23ccc2bc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_57</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_57&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_57</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_57&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="92" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a6d58e129413b75fe6138de3adc163533" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_58</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_58&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_58</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_58&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="93" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a770eb707220b55488d2bf986c15be098" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_59</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_59&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_59</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_59&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="94" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a9d19ff93dea540e79a24adebdfd59ad9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_60</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_60&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_60</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_60&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="95" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1abfe6e91fa5704d7685caaf35874c376a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_61</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_61&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_61</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_61&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="96" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a219817a5880628a71da6a69b01a6ad84" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_62</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_62&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_62</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_62&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="97" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ae45dfd5d6fec83b10b8a2062ffda225d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_63</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_63&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_63</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_63&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="98" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1afff6288dc21a6228d78cee2f927da4cb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FKey</type>
+        <definition>FKey TemporaryActionKeys::SteamVR_Input_Temporary_Action_64</definition>
+        <argsstring>(&quot;SteamVR_Input_Temporary_Action_64&quot;)</argsstring>
+        <name>SteamVR_Input_Temporary_Action_64</name>
+        <param>
+          <type>&quot;SteamVR_Input_Temporary_Action_64&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="99" column="1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="35" column="1"/>
+  </compounddef>
+</doxygen>

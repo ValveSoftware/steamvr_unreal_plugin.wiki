@@ -1,0 +1,429 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="namespace_vive_controller_keys" kind="namespace" language="C++">
+    <compoundname>ViveControllerKeys</compoundname>
+      <sectiondef kind="func">
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a49be4e18b8d7ccb9184882ed5ed37918" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Application_Press_Left</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Application_Press_Left&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Application_Press_Left</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Application_Press_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="189" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a4e2b19e8439e1d8749c6a394220573ac" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Application_Press_Right</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Application_Press_Right&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Application_Press_Right</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Application_Press_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="190" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a1b465b450273400354996d1f2c5cb6ce" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Grip_Press_Left</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Grip_Press_Left&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Grip_Press_Left</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Grip_Press_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="193" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1aaa37fc130c1018960ce68e6f91ccdc13" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Grip_Press_Right</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Grip_Press_Right&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Grip_Press_Right</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Grip_Press_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="194" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a59822b9d5d2bb75f49970462a33849dd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Trigger_Click_Left</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Trigger_Click_Left&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Trigger_Click_Left</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Trigger_Click_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="197" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a28bfd2b7232cf01771240e049fe668fb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Trigger_Press_Left</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Trigger_Press_Left&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Trigger_Press_Left</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Trigger_Press_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="198" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ac40b5b857e121fd780fdd0b24515d629" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Trigger_Pull_Left</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Trigger_Pull_Left&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Trigger_Pull_Left</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Trigger_Pull_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="199" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a71f0faee944ac29afade507983561029" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Trigger_Click_Right</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Trigger_Click_Right&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Trigger_Click_Right</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Trigger_Click_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="201" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1abf4b9a495504f5f52a1b3194bbb02d4c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Trigger_Press_Right</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Trigger_Press_Right&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Trigger_Press_Right</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Trigger_Press_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="202" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a30e4fddd690d2e4a85f7ed5f49f536ab" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Trigger_Pull_Right</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Trigger_Pull_Right&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Trigger_Pull_Right</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Trigger_Pull_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="203" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a5477a01d83a69e38df787f10c1dc0b4b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Trackpad_Press_Left</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Trackpad_Press_Left&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Trackpad_Press_Left</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Trackpad_Press_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="206" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a81da39b6c37dc6c5a4bfbaab652e91a3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Trackpad_Touch_Left</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Trackpad_Touch_Left&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Trackpad_Touch_Left</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Trackpad_Touch_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="207" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a63e5de1d8bc2ada959527250aa240e5d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Trackpad_X_Left</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Trackpad_X_Left&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Trackpad_X_Left</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Trackpad_X_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="208" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a4dbd9ce4e29bb4818ee2095b606b87cd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Trackpad_Y_Left</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Trackpad_Y_Left&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Trackpad_Y_Left</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Trackpad_Y_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="209" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a0f0cdeb6d722548756bfd94a048d7b6c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Trackpad_Press_Right</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Trackpad_Press_Right&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Trackpad_Press_Right</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Trackpad_Press_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="211" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a114c24a8f26a52876f6cac816e08d9c8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Trackpad_Touch_Right</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Trackpad_Touch_Right&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Trackpad_Touch_Right</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Trackpad_Touch_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="212" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a929476dfd7829907a82fdb088d2dc478" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Trackpad_X_Right</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Trackpad_X_Right&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Trackpad_X_Right</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Trackpad_X_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="213" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a329067378c4d21531de8376589c70be5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Trackpad_Y_Right</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Trackpad_Y_Right&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Trackpad_Y_Right</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Trackpad_Y_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="214" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a5b7c2eae37ff26da7f69fdba5ba611af" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Trackpad_Up_Left</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Trackpad_Up_Left&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Trackpad_Up_Left</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Trackpad_Up_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="217" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a5ec5bff8b31a6cbc6284da3530250da1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Trackpad_Down_Left</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Trackpad_Down_Left&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Trackpad_Down_Left</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Trackpad_Down_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="218" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a77320b022e67a88b927d1f37f887911a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Trackpad_L_Left</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Trackpad_L_Left&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Trackpad_L_Left</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Trackpad_L_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="219" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ae867cea83ac5f16dae4b2c83ea6d193d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Trackpad_R_Left</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Trackpad_R_Left&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Trackpad_R_Left</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Trackpad_R_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="220" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a77f4910348a600d0918e705ec1a53c13" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Trackpad_Up_Right</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Trackpad_Up_Right&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Trackpad_Up_Right</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Trackpad_Up_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="221" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a289dc1027c2e0dc6a6629ed0011af754" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Trackpad_Down_Right</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Trackpad_Down_Right&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Trackpad_Down_Right</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Trackpad_Down_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="222" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a5876fb6d789c27c4b88225986bbdd09b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Trackpad_L_Right</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Trackpad_L_Right&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Trackpad_L_Right</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Trackpad_L_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="223" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ac04e582c293c1c8d970bdf49333251be" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey ViveControllerKeys::SteamVR_Vive_Controller_Trackpad_R_Right</definition>
+        <argsstring>(&quot;SteamVR_Vive_Controller_Trackpad_R_Right&quot;)</argsstring>
+        <name>SteamVR_Vive_Controller_Trackpad_R_Right</name>
+        <param>
+          <type>&quot;SteamVR_Vive_Controller_Trackpad_R_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="224" column="1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="187" column="1"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,589 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="namespace_oculus_touch_keys" kind="namespace" language="C++">
+    <compoundname>OculusTouchKeys</compoundname>
+      <sectiondef kind="func">
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a1fcaff9ec17669548f2dcc8170808d3c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_A_Press</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_A_Press&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_A_Press</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_A_Press&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="230" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ac3e8608c88dafef95ed295d614acdc4f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_A_Touch</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_A_Touch&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_A_Touch</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_A_Touch&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="231" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ab3c70c03c911495f060e652054c41c3f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_B_Press</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_B_Press&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_B_Press</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_B_Press&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="234" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a44a0297386283e60550a97e4900a84f6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_B_Touch</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_B_Touch&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_B_Touch</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_B_Touch&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="235" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1aa48deec276a7c5a55b8fd4bc4905a14f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_X_Press</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_X_Press&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_X_Press</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_X_Press&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="238" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a8b228feed8c02f1b8f577f83c68d1788" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_X_Touch</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_X_Touch&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_X_Touch</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_X_Touch&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="239" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1abc48f12dbb82e4ffe127bc8911a4089a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Y_Press</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Y_Press&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Y_Press</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Y_Press&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="242" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1aa50cb5c2004646f8d21d566f20c7b29f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Y_Touch</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Y_Touch&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Y_Touch</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Y_Touch&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="243" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a6299406521b58ad40478691ccde1b848" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Joystick_Press_Left</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Joystick_Press_Left&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Joystick_Press_Left</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Joystick_Press_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="246" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ab2bbbe60f306cbdaa2ac821993c1d887" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Joystick_Touch_Left</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Joystick_Touch_Left&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Joystick_Touch_Left</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Joystick_Touch_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="247" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a40d9421371b1ca905bb5499557c4f468" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Joystick_Press_Right</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Joystick_Press_Right&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Joystick_Press_Right</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Joystick_Press_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="248" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a2798de87299b07a57e5bc7dad06e3203" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Joystick_Touch_Right</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Joystick_Touch_Right&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Joystick_Touch_Right</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Joystick_Touch_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="249" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a57e0bc193135865aa4ffc53f82a2a11b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Joystick_X_Left</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Joystick_X_Left&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Joystick_X_Left</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Joystick_X_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="251" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a85f7a0a6d8374df66cfb420b3029a34e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Joystick_Y_Left</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Joystick_Y_Left&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Joystick_Y_Left</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Joystick_Y_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="252" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1aeb0dcd4f9c007f901c3788e4cf723676" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Joystick_X_Right</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Joystick_X_Right&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Joystick_X_Right</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Joystick_X_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="253" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a40089173ad9bb05aa733b4a876a5f02c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Joystick_Y_Right</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Joystick_Y_Right&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Joystick_Y_Right</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Joystick_Y_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="254" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ab8ae19daeec9b048346b4c64dc84c378" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Joystick_Up_Left</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Joystick_Up_Left&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Joystick_Up_Left</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Joystick_Up_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="257" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a7f703a55a9cc5c5d4b2beea778e701d1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Joystick_Down_Left</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Joystick_Down_Left&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Joystick_Down_Left</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Joystick_Down_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="258" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a95f4bca75dde01259d7718deb7e6eeb5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Joystick_L_Left</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Joystick_L_Left&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Joystick_L_Left</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Joystick_L_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="259" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a7222014ace24a35bb0d8d2a95a020367" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Joystick_R_Left</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Joystick_R_Left&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Joystick_R_Left</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Joystick_R_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="260" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a886c4468cc8bf8cbaf391d69ac410e4b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Joystick_Up_Right</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Joystick_Up_Right&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Joystick_Up_Right</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Joystick_Up_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="262" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ae8dc34cac0134a3d3075dcf8b745a3ef" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Joystick_Down_Right</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Joystick_Down_Right&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Joystick_Down_Right</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Joystick_Down_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="263" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a809a1f7b4485fc93ff249755d524a833" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Joystick_L_Right</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Joystick_L_Right&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Joystick_L_Right</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Joystick_L_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="264" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a154c2f93e64781c459bd2ae884155775" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Joystick_R_Right</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Joystick_R_Right&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Joystick_R_Right</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Joystick_R_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="265" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a00504bab928cbaf1d47fdb9795a63e83" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Grip_Press_Left</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Grip_Press_Left&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Grip_Press_Left</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Grip_Press_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="268" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a814817d4fa7e467be3e9b34ad6099890" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Grip_Touch_Left</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Grip_Touch_Left&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Grip_Touch_Left</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Grip_Touch_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="269" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a2f5e2c0f846888ce5eba724e8b66a8dd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Grip_Pull_Left</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Grip_Pull_Left&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Grip_Pull_Left</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Grip_Pull_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="270" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a4efb5f91a453aec883a22f21532df325" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Grip_Press_Right</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Grip_Press_Right&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Grip_Press_Right</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Grip_Press_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="272" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a7290493bc08826316c22f1a0a531c642" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Grip_Touch_Right</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Grip_Touch_Right&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Grip_Touch_Right</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Grip_Touch_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="273" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ae5082267058a5151b46db79d6940d883" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Grip_Pull_Right</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Grip_Pull_Right&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Grip_Pull_Right</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Grip_Pull_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="274" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1af051e8a13db7f96304c6a6b6bbddf121" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Trigger_Press_Left</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Trigger_Press_Left&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Trigger_Press_Left</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Trigger_Press_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="277" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1aa3f536fe9e3ae59dd8281e28025c8c8e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Trigger_Touch_Left</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Trigger_Touch_Left&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Trigger_Touch_Left</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Trigger_Touch_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="278" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1aa21a87122bf2e34c6625c9820756bd70" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Trigger_Pull_Left</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Trigger_Pull_Left&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Trigger_Pull_Left</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Trigger_Pull_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="279" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a7b6d8040df99e1dc30e425e5cff7e4c8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Trigger_Press_Right</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Trigger_Press_Right&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Trigger_Press_Right</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Trigger_Press_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="281" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a5db22f057051d2cdfb1aad4f3e476762" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Trigger_Touch_Right</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Trigger_Touch_Right&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Trigger_Touch_Right</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Trigger_Touch_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="282" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a75f7e35b67384b116d359b2de3f56457" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey OculusTouchKeys::SteamVR_Oculus_Touch_Trigger_Pull_Right</definition>
+        <argsstring>(&quot;SteamVR_Oculus_Touch_Trigger_Pull_Right&quot;)</argsstring>
+        <name>SteamVR_Oculus_Touch_Trigger_Pull_Right</name>
+        <param>
+          <type>&quot;SteamVR_Oculus_Touch_Trigger_Pull_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="283" column="1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="228" column="1"/>
+  </compounddef>
+</doxygen>

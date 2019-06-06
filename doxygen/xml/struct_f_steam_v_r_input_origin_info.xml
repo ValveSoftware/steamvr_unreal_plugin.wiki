@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="struct_f_steam_v_r_input_origin_info" kind="struct" language="C++" prot="public">
+    <compoundname>FSteamVRInputOriginInfo</compoundname>
+    <includes refid="_steam_v_r_input_device_function_library_8h" local="no">SteamVRInputDeviceFunctionLibrary.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_origin_info_1a50a571c9e756c8b0670ddb0ee881bbb1" prot="public" static="no" mutable="no">
+        <type>int32</type>
+        <definition>int32 FSteamVRInputOriginInfo::TrackedDeviceIndex</definition>
+        <argsstring></argsstring>
+        <name>TrackedDeviceIndex</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" line="219" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" bodystart="219" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_origin_info_1aeedc64e3a840aacf77a77fee3203142d" prot="public" static="no" mutable="no">
+        <type>FString</type>
+        <definition>FString FSteamVRInputOriginInfo::RenderModelComponentName</definition>
+        <argsstring></argsstring>
+        <name>RenderModelComponentName</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" line="222" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" bodystart="222" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_origin_info_1ad67d0b5f295d38a07c03841c96422c56" prot="public" static="no" mutable="no">
+        <type>FString</type>
+        <definition>FString FSteamVRInputOriginInfo::TrackedDeviceModel</definition>
+        <argsstring></argsstring>
+        <name>TrackedDeviceModel</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" line="225" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" bodystart="225" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="public-func">
+      <memberdef kind="function" id="struct_f_steam_v_r_input_origin_info_1a6995a6902e9b5147bb467c6bbaa4bc70" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>FSteamVRInputOriginInfo::FSteamVRInputOriginInfo</definition>
+        <argsstring>(const int32 InDeviceIndex, const FString InRenderModelComponentName)</argsstring>
+        <name>FSteamVRInputOriginInfo</name>
+        <param>
+          <type>const int32</type>
+          <declname>InDeviceIndex</declname>
+        </param>
+        <param>
+          <type>const FString</type>
+          <declname>InRenderModelComponentName</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" line="227" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" bodystart="227" bodyend="230"/>
+      </memberdef>
+      <memberdef kind="function" id="struct_f_steam_v_r_input_origin_info_1afa16baa6d6c0c0fe8c8a272cb7c0fc3e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>FSteamVRInputOriginInfo::FSteamVRInputOriginInfo</definition>
+        <argsstring>()</argsstring>
+        <name>FSteamVRInputOriginInfo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" line="232" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" bodystart="232" bodyend="235"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Information about the tracked device associated from the input source </para>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" line="215" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" bodystart="214" bodyend="236"/>
+    <listofallmembers>
+      <member refid="struct_f_steam_v_r_input_origin_info_1a6995a6902e9b5147bb467c6bbaa4bc70" prot="public" virt="non-virtual"><scope>FSteamVRInputOriginInfo</scope><name>FSteamVRInputOriginInfo</name></member>
+      <member refid="struct_f_steam_v_r_input_origin_info_1afa16baa6d6c0c0fe8c8a272cb7c0fc3e" prot="public" virt="non-virtual"><scope>FSteamVRInputOriginInfo</scope><name>FSteamVRInputOriginInfo</name></member>
+      <member refid="struct_f_steam_v_r_input_origin_info_1aeedc64e3a840aacf77a77fee3203142d" prot="public" virt="non-virtual"><scope>FSteamVRInputOriginInfo</scope><name>RenderModelComponentName</name></member>
+      <member refid="struct_f_steam_v_r_input_origin_info_1a50a571c9e756c8b0670ddb0ee881bbb1" prot="public" virt="non-virtual"><scope>FSteamVRInputOriginInfo</scope><name>TrackedDeviceIndex</name></member>
+      <member refid="struct_f_steam_v_r_input_origin_info_1ad67d0b5f295d38a07c03841c96422c56" prot="public" virt="non-virtual"><scope>FSteamVRInputOriginInfo</scope><name>TrackedDeviceModel</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

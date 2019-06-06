@@ -1,0 +1,195 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="namespace_u_e4_hand_skeleton" kind="namespace" language="C++">
+    <compoundname>UE4HandSkeleton</compoundname>
+      <sectiondef kind="var">
+      <memberdef kind="variable" id="namespace_u_e4_hand_skeleton_1a322bf4e8da773374d68a5425627d33a1" prot="public" static="yes" mutable="no">
+        <type>const int32</type>
+        <definition>const int32 UE4HandSkeleton::g_BoneParentMap[]</definition>
+        <argsstring>[]</argsstring>
+        <name>g_BoneParentMap</name>
+        <initializer>= {
+		-1,						
+		EUE4HandBone_Wrist, 	
+		EUE4HandBone_Index_01, 	
+		EUE4HandBone_Index_02, 	
+		EUE4HandBone_Wrist, 	
+		EUE4HandBone_Middle_01, 
+		EUE4HandBone_Middle_02, 
+		EUE4HandBone_Wrist, 	
+		EUE4HandBone_Pinky_01, 	
+		EUE4HandBone_Pinky_02, 	
+		EUE4HandBone_Wrist, 	
+		EUE4HandBone_Ring_01, 	
+		EUE4HandBone_Ring_02,	
+		EUE4HandBone_Wrist,		
+		EUE4HandBone_Thumb_01,  
+		EUE4HandBone_Thumb_02,  
+	}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/UE4HandSkeletonDefinition.cpp" line="36" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/UE4HandSkeletonDefinition.cpp" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="namespace_u_e4_hand_skeleton_1ac266ce3505154262bc6e611cd81702f5" prot="public" static="yes" mutable="no">
+        <type>const FName</type>
+        <definition>const FName UE4HandSkeleton::g_BoneNames[]</definition>
+        <argsstring>[]</argsstring>
+        <name>g_BoneNames</name>
+        <initializer>= {
+		TEXT(&quot;hand&quot;),
+		TEXT(&quot;index_01&quot;),
+		TEXT(&quot;index_02&quot;),
+		TEXT(&quot;index_03&quot;),
+		TEXT(&quot;middle_01&quot;),
+		TEXT(&quot;middle_02&quot;),
+		TEXT(&quot;middle_03&quot;),
+		TEXT(&quot;pinky_01&quot;),
+		TEXT(&quot;pinky_02&quot;),
+		TEXT(&quot;pinky_03&quot;),
+		TEXT(&quot;ring_01&quot;),
+		TEXT(&quot;ring_02&quot;),
+		TEXT(&quot;ring_03&quot;),
+		TEXT(&quot;thumb_01&quot;),
+		TEXT(&quot;thumb_02&quot;),
+
+	}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/UE4HandSkeletonDefinition.cpp" line="59" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/UE4HandSkeletonDefinition.cpp" bodystart="59" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="namespace_u_e4_hand_skeleton_1ad55ae30e9bef00065021896378d934ce" prot="public" static="yes" mutable="no">
+        <type>const TArray&lt; TArray&lt; int32 &gt; &gt;</type>
+        <definition>const TArray&lt;TArray&lt;int32&gt; &gt; UE4HandSkeleton::kBoneChildList</definition>
+        <argsstring></argsstring>
+        <name>kBoneChildList</name>
+        <initializer>= CreateChildList()</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/UE4HandSkeletonDefinition.cpp" line="100" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/UE4HandSkeletonDefinition.cpp" bodystart="100" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="func">
+      <memberdef kind="function" id="namespace_u_e4_hand_skeleton_1ae6ad14cc7ce42953f0d4007ab20627d7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>TArray&lt; TArray&lt; int32 &gt; &gt;</type>
+        <definition>TArray&lt;TArray&lt;int32&gt; &gt; UE4HandSkeleton::CreateChildList</definition>
+        <argsstring>()</argsstring>
+        <name>CreateChildList</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/UE4HandSkeletonDefinition.cpp" line="80" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/UE4HandSkeletonDefinition.cpp" bodystart="80" bodyend="98"/>
+      </memberdef>
+      <memberdef kind="function" id="namespace_u_e4_hand_skeleton_1ad327b89a5187dfddf4d9a1243dfc8b18" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FName &amp;</type>
+        <definition>const FName &amp; UE4HandSkeleton::GetBoneName</definition>
+        <argsstring>(int32 nBoneIndex)</argsstring>
+        <name>GetBoneName</name>
+        <param>
+          <type>int32</type>
+          <declname>nBoneIndex</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Returns the name of the bone at the given index </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/UE4HandSkeletonDefinition.cpp" line="103" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/UE4HandSkeletonDefinition.cpp" bodystart="103" bodyend="108"/>
+      </memberdef>
+      <memberdef kind="function" id="namespace_u_e4_hand_skeleton_1a11fcf67be1f829ab6b0466f1d7565366" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32</type>
+        <definition>int32 UE4HandSkeleton::GetParentIndex</definition>
+        <argsstring>(int32 nBoneIndex)</argsstring>
+        <name>GetParentIndex</name>
+        <param>
+          <type>int32</type>
+          <declname>nBoneIndex</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Returns the index of the parent bone of the given bone. Returns -1 if the bone does not have a parent </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/UE4HandSkeletonDefinition.cpp" line="110" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/UE4HandSkeletonDefinition.cpp" bodystart="110" bodyend="115"/>
+      </memberdef>
+      <memberdef kind="function" id="namespace_u_e4_hand_skeleton_1adbe70053e3f18d5f879c93808d77cdde" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32</type>
+        <definition>int32 UE4HandSkeleton::GetChildCount</definition>
+        <argsstring>(int32 nBoneIndex)</argsstring>
+        <name>GetChildCount</name>
+        <param>
+          <type>int32</type>
+          <declname>nBoneIndex</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Returns the number of children of the given bone </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/UE4HandSkeletonDefinition.cpp" line="117" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/UE4HandSkeletonDefinition.cpp" bodystart="117" bodyend="122"/>
+      </memberdef>
+      <memberdef kind="function" id="namespace_u_e4_hand_skeleton_1aa364afe7074f0d45ba48971675936de0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32</type>
+        <definition>int32 UE4HandSkeleton::GetChildIndex</definition>
+        <argsstring>(int32 nBoneIndex, int32 nChildIndex)</argsstring>
+        <name>GetChildIndex</name>
+        <param>
+          <type>int32</type>
+          <declname>nBoneIndex</declname>
+        </param>
+        <param>
+          <type>int32</type>
+          <declname>nChildIndex</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Returns the index of the nth child of the given bone </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/UE4HandSkeletonDefinition.cpp" line="124" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/UE4HandSkeletonDefinition.cpp" bodystart="124" bodyend="130"/>
+      </memberdef>
+      <memberdef kind="function" id="namespace_u_e4_hand_skeleton_1afa2a2f8ee1358a8bd6e89cc755401e50" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int32</type>
+        <definition>int32 UE4HandSkeleton::GetBoneCount</definition>
+        <argsstring>()</argsstring>
+        <name>GetBoneCount</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Returns the number of bones in the skeleton </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/UE4HandSkeletonDefinition.h" line="67" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/UE4HandSkeletonDefinition.h" bodystart="67" bodyend="67"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Convenience functions to access static data as defined by the UE4 VR reference hand skeleton </para>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/UE4HandSkeletonDefinition.cpp" line="34" column="1"/>
+  </compounddef>
+</doxygen>

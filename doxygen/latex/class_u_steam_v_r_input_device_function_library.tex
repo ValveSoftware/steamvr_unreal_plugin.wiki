@@ -1,0 +1,557 @@
+\hypertarget{class_u_steam_v_r_input_device_function_library}{}\section{U\+Steam\+V\+R\+Input\+Device\+Function\+Library Class Reference}
+\label{class_u_steam_v_r_input_device_function_library}\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+Inheritance diagram for U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_u_steam_v_r_input_device_function_library}
+\end{center}
+\end{figure}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{class_f_steam_v_r_input_device}{F\+Steam\+V\+R\+Input\+Device}} $\ast$ \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_a6f333fcdcd076451b78a63b6a6e239cf}{Get\+Steam\+V\+R\+Input\+Device}} ()
+\item 
+static void \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_a191baf22e04471e0affa4c1cf64af8fc}{Get\+Finger\+Curls\+And\+Splays}} (E\+Hand Hand, \mbox{\hyperlink{struct_f_steam_v_r_finger_curls}{F\+Steam\+V\+R\+Finger\+Curls}} \&Finger\+Curls, \mbox{\hyperlink{struct_f_steam_v_r_finger_splays}{F\+Steam\+V\+R\+Finger\+Splays}} \&Finger\+Splays, E\+Skeletal\+Summary\+Data\+Type Summary\+Data\+Type=E\+Skeletal\+Summary\+Data\+Type\+::\+V\+R\+\_\+\+Summary\+Type\+\_\+\+From\+Animation)
+\item 
+static void \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_a0ff823537e44c43a552ffcfa2356f5af}{Play\+Steam\+V\+R\+\_\+\+Haptic\+Feedback}} (E\+Steam\+V\+R\+Hand Hand, float Start\+Seconds\+From\+Now, float Duration\+Seconds=1.f, float Frequency=1.f, float Amplitude=0.\+5f)
+\item 
+static void \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_ada1baf0d8b0711abd605fb32a2b12241}{Get\+Curls\+And\+Splays\+State}} (bool \&Left\+Hand\+State, bool \&Right\+Hand\+State)
+\item 
+static void \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_a3efb3c45d92afd147c761e8cefd66c73}{Get\+Skeletal\+State}} (bool \&Left\+Hand\+State, bool \&Right\+Hand\+State)
+\item 
+static void \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_aa59c2d270814d4d2789d13b67b56e817}{Get\+Controller\+Fidelity}} (E\+Controller\+Fidelity \&Left\+Controller\+Fidelity, E\+Controller\+Fidelity \&Right\+Controller\+Fidelity)
+\item 
+static void \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_a8917d9a7e18cdbcbb1301885fcc823a6}{Set\+Curls\+And\+Splays\+State}} (bool New\+Left\+Hand\+State, bool New\+Right\+Hand\+State)
+\item 
+static void \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_a841c75e76f841a98cbed1d3e3e898aea}{Get\+Pose\+Source}} (bool \&b\+Using\+Skeleton\+Pose)
+\item 
+static void \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_a43ec89dc32dcfc820c033b43b1a7a169}{Set\+Pose\+Source}} (bool b\+Use\+Skeleton\+Pose)
+\item 
+static void \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_a50734ae5a61ac170d360019902342e8b}{Get\+Skeletal\+Transform}} (\mbox{\hyperlink{struct_f_steam_v_r_skeleton_transform}{F\+Steam\+V\+R\+Skeleton\+Transform}} \&Left\+Hand, \mbox{\hyperlink{struct_f_steam_v_r_skeleton_transform}{F\+Steam\+V\+R\+Skeleton\+Transform}} \&Right\+Hand, bool b\+With\+Controller=false)
+\item 
+static void \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_a95a86c4023d4c294688c7e9f7c757841}{Get\+Left\+Hand\+Pose\+Data}} (F\+Vector \&Position, F\+Rotator \&Orientation, F\+Vector \&Angular\+Velocity, F\+Vector \&Velocity)
+\item 
+static void \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_a469b8ff8bc48bd907f1a46a9b0f2e730}{Get\+Right\+Hand\+Pose\+Data}} (F\+Vector \&Position, F\+Rotator \&Orientation, F\+Vector \&Angular\+Velocity, F\+Vector \&Velocity)
+\item 
+static void \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_aa92edf42894826a0832b101a9f73bd45}{Get\+Steam\+V\+R\+\_\+\+Action\+Array}} (T\+Array$<$ \mbox{\hyperlink{struct_f_steam_v_r_action}{F\+Steam\+V\+R\+Action}} $>$ \&Steam\+V\+R\+Actions)
+\item 
+static void \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_aa94cda6e5108d67d24a73308df1b7c69}{Find\+Steam\+V\+R\+\_\+\+Action}} (F\+Name Action\+Name, bool \&b\+Result, \mbox{\hyperlink{struct_f_steam_v_r_action}{F\+Steam\+V\+R\+Action}} \&Found\+Action, \mbox{\hyperlink{struct_f_steam_v_r_action_set}{F\+Steam\+V\+R\+Action\+Set}} \&Found\+Action\+Set, F\+Name Action\+Set=F\+Name(\char`\"{}main\char`\"{}))
+\item 
+static void \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_a0485e8e97da74dd415b6c456ce180ccd}{Get\+Steam\+V\+R\+\_\+\+Action\+Set\+Array}} (T\+Array$<$ \mbox{\hyperlink{struct_f_steam_v_r_action_set}{F\+Steam\+V\+R\+Action\+Set}} $>$ \&Steam\+V\+R\+Action\+Sets)
+\item 
+static bool \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_a59c837018be4740f4b84cd53862badb1}{Get\+Steam\+V\+R\+\_\+\+Origin\+Tracked\+Device\+Info}} (\mbox{\hyperlink{struct_f_steam_v_r_action}{F\+Steam\+V\+R\+Action}} Steam\+V\+R\+Action, \mbox{\hyperlink{struct_f_steam_v_r_input_origin_info}{F\+Steam\+V\+R\+Input\+Origin\+Info}} \&Input\+Origin\+Info)
+\item 
+static void \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_afc2604731c68e178b08c354bf5f5462a}{Find\+Steam\+V\+R\+\_\+\+Origin\+Tracked\+Device\+Info}} (F\+Name Action\+Name, bool \&b\+Result, \mbox{\hyperlink{struct_f_steam_v_r_input_origin_info}{F\+Steam\+V\+R\+Input\+Origin\+Info}} \&Input\+Origin\+Info, F\+Name Action\+Set=F\+Name(\char`\"{}main\char`\"{}))
+\item 
+static void \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_a33b78667622a74216358c8df2286b0a1}{Get\+Steam\+V\+R\+\_\+\+Origin\+Localized\+Name}} (\mbox{\hyperlink{struct_f_steam_v_r_action}{F\+Steam\+V\+R\+Action}} Steam\+V\+R\+Action, T\+Array$<$ E\+Steam\+V\+R\+Input\+String\+Bits $>$ Localized\+Parts, F\+String \&Origin\+Localized\+Name)
+\item 
+static void \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_a4ec9bde8190d74b81f65c6e8d9fa8682}{Show\+Steam\+V\+R\+\_\+\+Action\+Origin}} (\mbox{\hyperlink{struct_f_steam_v_r_action}{F\+Steam\+V\+R\+Action}} Steam\+V\+R\+Action, \mbox{\hyperlink{struct_f_steam_v_r_action_set}{F\+Steam\+V\+R\+Action\+Set}} Steam\+V\+R\+Action\+Set)
+\item 
+static bool \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_a02fdbb25435a9cc52b9970172921e979}{Find\+Steam\+V\+R\+\_\+\+Action\+Origin}} (F\+Name Action\+Name, F\+Name Action\+Set=F\+Name(\char`\"{}main\char`\"{}))
+\item 
+static bool \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_af2cf7df8692cb747e6d3771439998334}{Get\+Steam\+V\+R\+\_\+\+Hand\+Pose\+Relative\+To\+Now}} (F\+Vector \&Position, F\+Rotator \&Orientation, E\+Steam\+V\+R\+Hand Hand=E\+Steam\+V\+R\+Hand\+::\+V\+R\+\_\+\+Left, float Predicted\+Seconds\+From\+Now=0.f)
+\item 
+static float \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_afcecf56e7b13762b0102f56affe2454d}{Get\+Steam\+V\+R\+\_\+\+Global\+Predicted\+Seconds\+From\+Now}} ()
+\item 
+static float \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_af1975dffbe3f0441ab72371d5cfea554}{Set\+Steam\+V\+R\+\_\+\+Global\+Predicted\+Seconds\+From\+Now}} (float New\+Value)
+\item 
+static void \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_a74b9aa526b398656d449391ab48662dc}{Show\+All\+Steam\+V\+R\+\_\+\+Action\+Origins}} ()
+\item 
+static bool \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_a58ec865e840168eeeffe9aa4b7b9dc79}{Reset\+Seated\+Position}} ()
+\item 
+static F\+Transform \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_a2ba5a3f99a810762e478a783043c809c}{Get\+U\+E\+Transform}} (V\+R\+Bone\+Transform\+\_\+t Steam\+Bone\+Transform)
+\item 
+static void \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_aa8a3a09e6a6e20e81e2a97577d4b016a}{Regen\+Action\+Manifest}} ()
+\item 
+static void \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_a9f2d1fa65e9ce7d9c259a9ccbb9b2288}{Regen\+Controller\+Bindings}} ()
+\item 
+static void \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_adefdc7cb82675bf4bd6c53c3030f1fff}{Reload\+Action\+Manifest}} ()
+\item 
+static void \mbox{\hyperlink{class_u_steam_v_r_input_device_function_library_a66386684827611eb2ee0c492becaf332}{Launch\+Bindings\+U\+RL}} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+
+
+Definition at line 312 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+h.
+
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_aa94cda6e5108d67d24a73308df1b7c69}\label{class_u_steam_v_r_input_device_function_library_aa94cda6e5108d67d24a73308df1b7c69}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!FindSteamVR\_Action@{FindSteamVR\_Action}}
+\index{FindSteamVR\_Action@{FindSteamVR\_Action}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{FindSteamVR\_Action()}{FindSteamVR\_Action()}}
+{\footnotesize\ttfamily void U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Find\+Steam\+V\+R\+\_\+\+Action (\begin{DoxyParamCaption}\item[{F\+Name}]{Action\+Name,  }\item[{bool \&}]{b\+Result,  }\item[{\mbox{\hyperlink{struct_f_steam_v_r_action}{F\+Steam\+V\+R\+Action}} \&}]{Found\+Action,  }\item[{\mbox{\hyperlink{struct_f_steam_v_r_action_set}{F\+Steam\+V\+R\+Action\+Set}} \&}]{Found\+Action\+Set,  }\item[{F\+Name}]{Action\+Set = {\ttfamily FName(\char`\"{}main\char`\"{})} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Search for a valid action matching the given action name and action set 
+\begin{DoxyParams}{Parameters}
+{\em Action\+Name} & -\/ The name of the action to look for (e.\+g. Teleport\+Left) \\
+\hline
+{\em Action\+Set} & -\/ The name of the action set that the action belongs to (e.\+g. main). Default is \char`\"{}main\char`\"{} \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+bresult -\/ The result of the search 
+
+Found\+Action -\/ The action if found 
+
+Found\+Action\+Set -\/ The action set if found 
+\end{DoxyReturn}
+
+
+Definition at line 352 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_a02fdbb25435a9cc52b9970172921e979}\label{class_u_steam_v_r_input_device_function_library_a02fdbb25435a9cc52b9970172921e979}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!FindSteamVR\_ActionOrigin@{FindSteamVR\_ActionOrigin}}
+\index{FindSteamVR\_ActionOrigin@{FindSteamVR\_ActionOrigin}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{FindSteamVR\_ActionOrigin()}{FindSteamVR\_ActionOrigin()}}
+{\footnotesize\ttfamily bool U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Find\+Steam\+V\+R\+\_\+\+Action\+Origin (\begin{DoxyParamCaption}\item[{F\+Name}]{Action\+Name,  }\item[{F\+Name}]{Action\+Set = {\ttfamily FName(\char`\"{}main\char`\"{})} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Search and show the current binding of a provided action name and action set in the user\textquotesingle{}s H\+MD 
+\begin{DoxyParams}{Parameters}
+{\em Steam\+V\+R\+Action} & -\/ The action that we will lookup the current binding for \\
+\hline
+{\em Steam\+V\+R\+Action\+Set} & -\/ The action set that the action belongs to. Defaults to \char`\"{}main\char`\"{} \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 510 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_afc2604731c68e178b08c354bf5f5462a}\label{class_u_steam_v_r_input_device_function_library_afc2604731c68e178b08c354bf5f5462a}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!FindSteamVR\_OriginTrackedDeviceInfo@{FindSteamVR\_OriginTrackedDeviceInfo}}
+\index{FindSteamVR\_OriginTrackedDeviceInfo@{FindSteamVR\_OriginTrackedDeviceInfo}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{FindSteamVR\_OriginTrackedDeviceInfo()}{FindSteamVR\_OriginTrackedDeviceInfo()}}
+{\footnotesize\ttfamily void U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Find\+Steam\+V\+R\+\_\+\+Origin\+Tracked\+Device\+Info (\begin{DoxyParamCaption}\item[{F\+Name}]{Action\+Name,  }\item[{bool \&}]{b\+Result,  }\item[{\mbox{\hyperlink{struct_f_steam_v_r_input_origin_info}{F\+Steam\+V\+R\+Input\+Origin\+Info}} \&}]{Input\+Origin\+Info,  }\item[{F\+Name}]{Action\+Set = {\ttfamily FName(\char`\"{}main\char`\"{})} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Find and return information about the tracked device associated from the input source. 
+\begin{DoxyParams}{Parameters}
+{\em Steam\+V\+R\+Action} & -\/ The action that\textquotesingle{}s the source of the input \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Input\+Origin\+Info -\/ The origin info of the action 
+
+bool -\/ whether the operation is successful or not 
+\end{DoxyReturn}
+
+
+Definition at line 430 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_aa59c2d270814d4d2789d13b67b56e817}\label{class_u_steam_v_r_input_device_function_library_aa59c2d270814d4d2789d13b67b56e817}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!GetControllerFidelity@{GetControllerFidelity}}
+\index{GetControllerFidelity@{GetControllerFidelity}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{GetControllerFidelity()}{GetControllerFidelity()}}
+{\footnotesize\ttfamily void U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Get\+Controller\+Fidelity (\begin{DoxyParamCaption}\item[{E\+Controller\+Fidelity \&}]{Left\+Controller\+Fidelity,  }\item[{E\+Controller\+Fidelity \&}]{Right\+Controller\+Fidelity }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Retrieve skeletal tracking level for all controllers \begin{DoxyReturn}{Returns}
+Left\+Controller\+Fidelity -\/ The skeletal tracking level of the left controller 
+
+Right\+Controller\+Fidelity -\/ The skeletal tracking level of the right controller 
+\end{DoxyReturn}
+
+
+Definition at line 133 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_ada1baf0d8b0711abd605fb32a2b12241}\label{class_u_steam_v_r_input_device_function_library_ada1baf0d8b0711abd605fb32a2b12241}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!GetCurlsAndSplaysState@{GetCurlsAndSplaysState}}
+\index{GetCurlsAndSplaysState@{GetCurlsAndSplaysState}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{GetCurlsAndSplaysState()}{GetCurlsAndSplaysState()}}
+{\footnotesize\ttfamily void U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Get\+Curls\+And\+Splays\+State (\begin{DoxyParamCaption}\item[{bool \&}]{Left\+Hand\+State,  }\item[{bool \&}]{Right\+Hand\+State }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Check Whether or not Curls and Splay values are being retrieved per frame from the Steam\+VR Input System \begin{DoxyReturn}{Returns}
+Left\+Hand\+State -\/ Whether or not curls and splay values are being retrieved from the left hand 
+
+Right\+Hand\+State -\/ Whether or not curls and splay values are being retrieved from the right hand 
+\end{DoxyReturn}
+
+
+Definition at line 113 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_a191baf22e04471e0affa4c1cf64af8fc}\label{class_u_steam_v_r_input_device_function_library_a191baf22e04471e0affa4c1cf64af8fc}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!GetFingerCurlsAndSplays@{GetFingerCurlsAndSplays}}
+\index{GetFingerCurlsAndSplays@{GetFingerCurlsAndSplays}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{GetFingerCurlsAndSplays()}{GetFingerCurlsAndSplays()}}
+{\footnotesize\ttfamily void U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Get\+Finger\+Curls\+And\+Splays (\begin{DoxyParamCaption}\item[{E\+Hand}]{Hand,  }\item[{\mbox{\hyperlink{struct_f_steam_v_r_finger_curls}{F\+Steam\+V\+R\+Finger\+Curls}} \&}]{Finger\+Curls,  }\item[{\mbox{\hyperlink{struct_f_steam_v_r_finger_splays}{F\+Steam\+V\+R\+Finger\+Splays}} \&}]{Finger\+Splays,  }\item[{E\+Skeletal\+Summary\+Data\+Type}]{Summary\+Data\+Type = {\ttfamily ESkeletalSummaryDataType\+:\+:VR\+\_\+SummaryType\+\_\+FromAnimation} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Get the finger curl and splay for a give hand in the current frame 
+\begin{DoxyParams}{Parameters}
+{\em Hand} & -\/ Which hand to get the finger curls and splay values for \\
+\hline
+{\em Finger\+Curls} & -\/ Curl values for each finger pair this frame \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 661 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_a95a86c4023d4c294688c7e9f7c757841}\label{class_u_steam_v_r_input_device_function_library_a95a86c4023d4c294688c7e9f7c757841}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!GetLeftHandPoseData@{GetLeftHandPoseData}}
+\index{GetLeftHandPoseData@{GetLeftHandPoseData}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{GetLeftHandPoseData()}{GetLeftHandPoseData()}}
+{\footnotesize\ttfamily void U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Get\+Left\+Hand\+Pose\+Data (\begin{DoxyParamCaption}\item[{F\+Vector \&}]{Position,  }\item[{F\+Rotator \&}]{Orientation,  }\item[{F\+Vector \&}]{Angular\+Velocity,  }\item[{F\+Vector \&}]{Velocity }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Retrieve the left hand pose information -\/ position, orientation and velocities \begin{DoxyReturn}{Returns}
+Position -\/ Translation from the pose data matrix in UE coordinates 
+
+Orientation -\/ Orientation derived from the pose data matrix in UE coordinates 
+
+Angular\+Velocity -\/ The angular velocity of the hand this frame 
+
+Velocity -\/ The velocity of the hand this frame 
+\end{DoxyReturn}
+
+
+Definition at line 305 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_a841c75e76f841a98cbed1d3e3e898aea}\label{class_u_steam_v_r_input_device_function_library_a841c75e76f841a98cbed1d3e3e898aea}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!GetPoseSource@{GetPoseSource}}
+\index{GetPoseSource@{GetPoseSource}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{GetPoseSource()}{GetPoseSource()}}
+{\footnotesize\ttfamily void U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Get\+Pose\+Source (\begin{DoxyParamCaption}\item[{bool \&}]{b\+Using\+Skeleton\+Pose }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Check whether we are using a skeleton pose or the raw controller pose for the orientation and position of the motion controller 
+\begin{DoxyParams}{Parameters}
+{\em b\+Use\+Skeleton\+Pose} & -\/ Whether or not we are using the skeleton pose instead of the controller raw pose \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 189 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_a469b8ff8bc48bd907f1a46a9b0f2e730}\label{class_u_steam_v_r_input_device_function_library_a469b8ff8bc48bd907f1a46a9b0f2e730}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!GetRightHandPoseData@{GetRightHandPoseData}}
+\index{GetRightHandPoseData@{GetRightHandPoseData}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{GetRightHandPoseData()}{GetRightHandPoseData()}}
+{\footnotesize\ttfamily void U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Get\+Right\+Hand\+Pose\+Data (\begin{DoxyParamCaption}\item[{F\+Vector \&}]{Position,  }\item[{F\+Rotator \&}]{Orientation,  }\item[{F\+Vector \&}]{Angular\+Velocity,  }\item[{F\+Vector \&}]{Velocity }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Retrieve the right hand pose information -\/ position, orientation and velocities \begin{DoxyReturn}{Returns}
+Position -\/ Translation from the pose data matrix in UE coordinates 
+
+Orientation -\/ Orientation derived from the pose data matrix in UE coordinates 
+
+Angular\+Velocity -\/ The angular velocity of the hand this frame 
+
+Velocity -\/ The velocity of the hand this frame 
+\end{DoxyReturn}
+
+
+Definition at line 314 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_a3efb3c45d92afd147c761e8cefd66c73}\label{class_u_steam_v_r_input_device_function_library_a3efb3c45d92afd147c761e8cefd66c73}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!GetSkeletalState@{GetSkeletalState}}
+\index{GetSkeletalState@{GetSkeletalState}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{GetSkeletalState()}{GetSkeletalState()}}
+{\footnotesize\ttfamily void U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Get\+Skeletal\+State (\begin{DoxyParamCaption}\item[{bool \&}]{Left\+Hand\+State,  }\item[{bool \&}]{Right\+Hand\+State }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Check Whether or not controllers attached to either hand have Skeletal Input support \begin{DoxyReturn}{Returns}
+Left\+Hand\+State -\/ Whether or not the controller attached to the player\textquotesingle{}s left hand have skeletal input support 
+
+Right\+Hand\+State -\/ Whether or not the controller attached to the player\textquotesingle{}s right hand have skeletal input support 
+\end{DoxyReturn}
+
+
+Definition at line 123 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_a50734ae5a61ac170d360019902342e8b}\label{class_u_steam_v_r_input_device_function_library_a50734ae5a61ac170d360019902342e8b}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!GetSkeletalTransform@{GetSkeletalTransform}}
+\index{GetSkeletalTransform@{GetSkeletalTransform}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{GetSkeletalTransform()}{GetSkeletalTransform()}}
+{\footnotesize\ttfamily void U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Get\+Skeletal\+Transform (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_f_steam_v_r_skeleton_transform}{F\+Steam\+V\+R\+Skeleton\+Transform}} \&}]{Left\+Hand,  }\item[{\mbox{\hyperlink{struct_f_steam_v_r_skeleton_transform}{F\+Steam\+V\+R\+Skeleton\+Transform}} \&}]{Right\+Hand,  }\item[{bool}]{b\+With\+Controller = {\ttfamily false} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Retrieve the live skeletal input bone values from Steam\+VR \begin{DoxyReturn}{Returns}
+Left\+Hand -\/ Per bone transform values for the left hand skeleton 
+
+Right\+Hand -\/ Per bone transform values for the right hand skeleton 
+\end{DoxyReturn}
+
+\begin{DoxyParams}{Parameters}
+{\em b\+With\+Controller} & -\/ Whether or not retrieve skeletal input values with controller \\
+\hline
+{\em b\+X\+Axis\+Forward} & -\/ Whether or not the Skeleton has the X axis facing forward \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 207 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_aa92edf42894826a0832b101a9f73bd45}\label{class_u_steam_v_r_input_device_function_library_aa92edf42894826a0832b101a9f73bd45}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!GetSteamVR\_ActionArray@{GetSteamVR\_ActionArray}}
+\index{GetSteamVR\_ActionArray@{GetSteamVR\_ActionArray}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{GetSteamVR\_ActionArray()}{GetSteamVR\_ActionArray()}}
+{\footnotesize\ttfamily void U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Get\+Steam\+V\+R\+\_\+\+Action\+Array (\begin{DoxyParamCaption}\item[{T\+Array$<$ \mbox{\hyperlink{struct_f_steam_v_r_action}{F\+Steam\+V\+R\+Action}} $>$ \&}]{Steam\+V\+R\+Actions }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Retrieve the input actions for this project \begin{DoxyReturn}{Returns}
+Steam\+V\+R\+Actions -\/ Input actions defined in this project 
+\end{DoxyReturn}
+
+
+Definition at line 323 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_a0485e8e97da74dd415b6c456ce180ccd}\label{class_u_steam_v_r_input_device_function_library_a0485e8e97da74dd415b6c456ce180ccd}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!GetSteamVR\_ActionSetArray@{GetSteamVR\_ActionSetArray}}
+\index{GetSteamVR\_ActionSetArray@{GetSteamVR\_ActionSetArray}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{GetSteamVR\_ActionSetArray()}{GetSteamVR\_ActionSetArray()}}
+{\footnotesize\ttfamily void U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Get\+Steam\+V\+R\+\_\+\+Action\+Set\+Array (\begin{DoxyParamCaption}\item[{T\+Array$<$ \mbox{\hyperlink{struct_f_steam_v_r_action_set}{F\+Steam\+V\+R\+Action\+Set}} $>$ \&}]{Steam\+V\+R\+Action\+Sets }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Retrieve the input action sets for this project \begin{DoxyReturn}{Returns}
+Steam\+V\+R\+Action\+Sets -\/ Input action sets defined in this project 
+\end{DoxyReturn}
+
+
+Definition at line 392 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_afcecf56e7b13762b0102f56affe2454d}\label{class_u_steam_v_r_input_device_function_library_afcecf56e7b13762b0102f56affe2454d}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!GetSteamVR\_GlobalPredictedSecondsFromNow@{GetSteamVR\_GlobalPredictedSecondsFromNow}}
+\index{GetSteamVR\_GlobalPredictedSecondsFromNow@{GetSteamVR\_GlobalPredictedSecondsFromNow}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{GetSteamVR\_GlobalPredictedSecondsFromNow()}{GetSteamVR\_GlobalPredictedSecondsFromNow()}}
+{\footnotesize\ttfamily float U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Get\+Steam\+V\+R\+\_\+\+Global\+Predicted\+Seconds\+From\+Now (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Returns the the current value of the global Predicted\+Seconds\+From\+Now use in any Get Pose Action Data calls (i.\+e. Getting controller transform) A value of -\/9999.\+f triggers a Get\+Pose\+Action\+Data\+For\+Next\+Frame, otherwise Get\+Pose\+Action\+Relative\+To\+Now is called with this value \begin{DoxyReturn}{Returns}
+float -\/ The current Predicted Seconds From Now from the Steam\+V\+R\+Input device 
+\end{DoxyReturn}
+
+
+Definition at line 580 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_af2cf7df8692cb747e6d3771439998334}\label{class_u_steam_v_r_input_device_function_library_af2cf7df8692cb747e6d3771439998334}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!GetSteamVR\_HandPoseRelativeToNow@{GetSteamVR\_HandPoseRelativeToNow}}
+\index{GetSteamVR\_HandPoseRelativeToNow@{GetSteamVR\_HandPoseRelativeToNow}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{GetSteamVR\_HandPoseRelativeToNow()}{GetSteamVR\_HandPoseRelativeToNow()}}
+{\footnotesize\ttfamily bool U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Get\+Steam\+V\+R\+\_\+\+Hand\+Pose\+Relative\+To\+Now (\begin{DoxyParamCaption}\item[{F\+Vector \&}]{Position,  }\item[{F\+Rotator \&}]{Orientation,  }\item[{E\+Steam\+V\+R\+Hand}]{Hand = {\ttfamily ESteamVRHand\+:\+:VR\+\_\+Left},  }\item[{float}]{Predicted\+Seconds\+From\+Now = {\ttfamily 0.f} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Returns the data for the hand transform at any point in time from current time, given a relative number of seconds 
+\begin{DoxyParams}{Parameters}
+{\em Hand} & -\/ The hand that we\textquotesingle{}re going to retrieve the transform for \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Position -\/ The position of the hand at the point in time, given a relative number of seconds, from the current time 
+
+Orientation -\/ The rotation of the hand at the point in time, given a relative number of seconds, from the current time 
+
+bool -\/ Whether or not the call was succesful 
+\end{DoxyReturn}
+
+
+Definition at line 528 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_a33b78667622a74216358c8df2286b0a1}\label{class_u_steam_v_r_input_device_function_library_a33b78667622a74216358c8df2286b0a1}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!GetSteamVR\_OriginLocalizedName@{GetSteamVR\_OriginLocalizedName}}
+\index{GetSteamVR\_OriginLocalizedName@{GetSteamVR\_OriginLocalizedName}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{GetSteamVR\_OriginLocalizedName()}{GetSteamVR\_OriginLocalizedName()}}
+{\footnotesize\ttfamily void U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Get\+Steam\+V\+R\+\_\+\+Origin\+Localized\+Name (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_f_steam_v_r_action}{F\+Steam\+V\+R\+Action}}}]{Steam\+V\+R\+Action,  }\item[{T\+Array$<$ E\+Steam\+V\+R\+Input\+String\+Bits $>$}]{Localized\+Parts,  }\item[{F\+String \&}]{Origin\+Localized\+Name }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Retrieve the localized name of the origin of a given action (e.\+g. \char`\"{}\+Left Hand Index Controller Trackpad\char`\"{}) 
+\begin{DoxyParams}{Parameters}
+{\em Steam\+V\+R\+Action} & -\/ The action that we will lookup the last active origin for \\
+\hline
+{\em Localized\+Parts} & -\/ Bitfields to specify which origin parts to return \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Origin\+Localized\+Name -\/ The localized name of the origin of a given action (e.\+g. \char`\"{}\+Left Hand Index Controller Trackpad\char`\"{}) 
+\end{DoxyReturn}
+
+
+Definition at line 444 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_a59c837018be4740f4b84cd53862badb1}\label{class_u_steam_v_r_input_device_function_library_a59c837018be4740f4b84cd53862badb1}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!GetSteamVR\_OriginTrackedDeviceInfo@{GetSteamVR\_OriginTrackedDeviceInfo}}
+\index{GetSteamVR\_OriginTrackedDeviceInfo@{GetSteamVR\_OriginTrackedDeviceInfo}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{GetSteamVR\_OriginTrackedDeviceInfo()}{GetSteamVR\_OriginTrackedDeviceInfo()}}
+{\footnotesize\ttfamily bool U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Get\+Steam\+V\+R\+\_\+\+Origin\+Tracked\+Device\+Info (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_f_steam_v_r_action}{F\+Steam\+V\+R\+Action}}}]{Steam\+V\+R\+Action,  }\item[{\mbox{\hyperlink{struct_f_steam_v_r_input_origin_info}{F\+Steam\+V\+R\+Input\+Origin\+Info}} \&}]{Input\+Origin\+Info }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Returns information about the tracked device associated from the input source. 
+\begin{DoxyParams}{Parameters}
+{\em Steam\+V\+R\+Action} & -\/ The action that\textquotesingle{}s the source of the input \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Input\+Origin\+Info -\/ The origin info of the action 
+
+bool -\/ whether the operation is successful or not 
+\end{DoxyReturn}
+
+
+Definition at line 402 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_a6f333fcdcd076451b78a63b6a6e239cf}\label{class_u_steam_v_r_input_device_function_library_a6f333fcdcd076451b78a63b6a6e239cf}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!GetSteamVRInputDevice@{GetSteamVRInputDevice}}
+\index{GetSteamVRInputDevice@{GetSteamVRInputDevice}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{GetSteamVRInputDevice()}{GetSteamVRInputDevice()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{class_f_steam_v_r_input_device}{F\+Steam\+V\+R\+Input\+Device}} $\ast$ U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Get\+Steam\+V\+R\+Input\+Device (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Retrieve the first available Steam\+VR Input device currently active in a game 
+
+Definition at line 759 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_a2ba5a3f99a810762e478a783043c809c}\label{class_u_steam_v_r_input_device_function_library_a2ba5a3f99a810762e478a783043c809c}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!GetUETransform@{GetUETransform}}
+\index{GetUETransform@{GetUETransform}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{GetUETransform()}{GetUETransform()}}
+{\footnotesize\ttfamily F\+Transform U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Get\+U\+E\+Transform (\begin{DoxyParamCaption}\item[{V\+R\+Bone\+Transform\+\_\+t}]{Steam\+Bone\+Transform }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Get the Steam\+VR Bone Transform value in UE coordinates 
+\begin{DoxyParams}{Parameters}
+{\em Steam\+Bone\+Transform} & -\/ The Steam\+VR Bone Transform value to get the UE coordinates for \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 633 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_a66386684827611eb2ee0c492becaf332}\label{class_u_steam_v_r_input_device_function_library_a66386684827611eb2ee0c492becaf332}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!LaunchBindingsURL@{LaunchBindingsURL}}
+\index{LaunchBindingsURL@{LaunchBindingsURL}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{LaunchBindingsURL()}{LaunchBindingsURL()}}
+{\footnotesize\ttfamily void U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Launch\+Bindings\+U\+RL (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Open the Steam\+VR Controller Input Dashboard in the user\+::s default browser 
+
+Definition at line 650 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_a0ff823537e44c43a552ffcfa2356f5af}\label{class_u_steam_v_r_input_device_function_library_a0ff823537e44c43a552ffcfa2356f5af}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!PlaySteamVR\_HapticFeedback@{PlaySteamVR\_HapticFeedback}}
+\index{PlaySteamVR\_HapticFeedback@{PlaySteamVR\_HapticFeedback}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{PlaySteamVR\_HapticFeedback()}{PlaySteamVR\_HapticFeedback()}}
+{\footnotesize\ttfamily void U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Play\+Steam\+V\+R\+\_\+\+Haptic\+Feedback (\begin{DoxyParamCaption}\item[{E\+Steam\+V\+R\+Hand}]{Hand,  }\item[{float}]{Start\+Seconds\+From\+Now,  }\item[{float}]{Duration\+Seconds = {\ttfamily 1.f},  }\item[{float}]{Frequency = {\ttfamily 1.f},  }\item[{float}]{Amplitude = {\ttfamily 0.5f} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Generate haptic feedback in the requested controller 
+\begin{DoxyParams}{Parameters}
+{\em Hand} & -\/ Which hand to send the controller feedback to \\
+\hline
+{\em Start\+Seconds\+From\+Now} & -\/ When to start the haptic feedback \\
+\hline
+{\em Duration\+Seconds} & -\/ How long to have the haptic feedback active \\
+\hline
+{\em Frequency} & -\/ Frequency used in the haptic feedback \\
+\hline
+{\em Amplitude} & -\/ Amplitude used in the haptic feedback \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 40 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_aa8a3a09e6a6e20e81e2a97577d4b016a}\label{class_u_steam_v_r_input_device_function_library_aa8a3a09e6a6e20e81e2a97577d4b016a}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!RegenActionManifest@{RegenActionManifest}}
+\index{RegenActionManifest@{RegenActionManifest}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{RegenActionManifest()}{RegenActionManifest()}}
+{\footnotesize\ttfamily void U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Regen\+Action\+Manifest (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Regenerate the action manifest used by Steam\+VR Input System 
+
+Definition at line 80 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_a9f2d1fa65e9ce7d9c259a9ccbb9b2288}\label{class_u_steam_v_r_input_device_function_library_a9f2d1fa65e9ce7d9c259a9ccbb9b2288}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!RegenControllerBindings@{RegenControllerBindings}}
+\index{RegenControllerBindings@{RegenControllerBindings}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{RegenControllerBindings()}{RegenControllerBindings()}}
+{\footnotesize\ttfamily void U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Regen\+Controller\+Bindings (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Regenerate Controller Bindings for supported Steam\+VR Controller types 
+
+Definition at line 91 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_adefdc7cb82675bf4bd6c53c3030f1fff}\label{class_u_steam_v_r_input_device_function_library_adefdc7cb82675bf4bd6c53c3030f1fff}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!ReloadActionManifest@{ReloadActionManifest}}
+\index{ReloadActionManifest@{ReloadActionManifest}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{ReloadActionManifest()}{ReloadActionManifest()}}
+{\footnotesize\ttfamily void U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Reload\+Action\+Manifest (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Live reload the action manifest and register it to the Steam\+VR Input System 
+
+Definition at line 102 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_a58ec865e840168eeeffe9aa4b7b9dc79}\label{class_u_steam_v_r_input_device_function_library_a58ec865e840168eeeffe9aa4b7b9dc79}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!ResetSeatedPosition@{ResetSeatedPosition}}
+\index{ResetSeatedPosition@{ResetSeatedPosition}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{ResetSeatedPosition()}{ResetSeatedPosition()}}
+{\footnotesize\ttfamily bool U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Reset\+Seated\+Position (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Sets the zero pose for the seated tracker coordinate system to the current position and yaw of the H\+MD. After this call, calls that pass Tracking\+Universe\+Seated as the origin will be relative to this new zero pose.
+
+N\+O\+TE\+: This function overrides the user\textquotesingle{}s previously saved seated zero pose and should only be called as the result of a user action. Users are also able to set their seated zero pose via the Steam\+VR Dashboard. 
+
+Definition at line 615 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_a8917d9a7e18cdbcbb1301885fcc823a6}\label{class_u_steam_v_r_input_device_function_library_a8917d9a7e18cdbcbb1301885fcc823a6}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!SetCurlsAndSplaysState@{SetCurlsAndSplaysState}}
+\index{SetCurlsAndSplaysState@{SetCurlsAndSplaysState}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{SetCurlsAndSplaysState()}{SetCurlsAndSplaysState()}}
+{\footnotesize\ttfamily void U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Set\+Curls\+And\+Splays\+State (\begin{DoxyParamCaption}\item[{bool}]{New\+Left\+Hand\+State,  }\item[{bool}]{New\+Right\+Hand\+State }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Tell Steam\+VR Whether or not to retrieve Curls and Splay values per frame 
+\begin{DoxyParams}{Parameters}
+{\em New\+Left\+Hand\+State} & -\/ Whether or not curls and splay values will be retrieved for the left hand \\
+\hline
+{\em New\+Right\+Hand\+State} & -\/ Whether or not curls and splay values will be retrieved for the right hand \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 179 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_a43ec89dc32dcfc820c033b43b1a7a169}\label{class_u_steam_v_r_input_device_function_library_a43ec89dc32dcfc820c033b43b1a7a169}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!SetPoseSource@{SetPoseSource}}
+\index{SetPoseSource@{SetPoseSource}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{SetPoseSource()}{SetPoseSource()}}
+{\footnotesize\ttfamily void U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Set\+Pose\+Source (\begin{DoxyParamCaption}\item[{bool}]{b\+Use\+Skeleton\+Pose }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Set whether to use skeleton pose or the raw controller pose for the orientation and position of the motion controller 
+\begin{DoxyParams}{Parameters}
+{\em b\+Use\+Skeleton\+Pose} & -\/ Whether or not to use the skeleton pose instead of the controller raw pose \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 198 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_af1975dffbe3f0441ab72371d5cfea554}\label{class_u_steam_v_r_input_device_function_library_af1975dffbe3f0441ab72371d5cfea554}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!SetSteamVR\_GlobalPredictedSecondsFromNow@{SetSteamVR\_GlobalPredictedSecondsFromNow}}
+\index{SetSteamVR\_GlobalPredictedSecondsFromNow@{SetSteamVR\_GlobalPredictedSecondsFromNow}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{SetSteamVR\_GlobalPredictedSecondsFromNow()}{SetSteamVR\_GlobalPredictedSecondsFromNow()}}
+{\footnotesize\ttfamily float U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Set\+Steam\+V\+R\+\_\+\+Global\+Predicted\+Seconds\+From\+Now (\begin{DoxyParamCaption}\item[{float}]{New\+Value }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Sets the the current value of the global Predicted\+Seconds\+From\+Now to use in any Get Pose Action Data calls (i.\+e. Getting controller transform) A value of -\/9999.\+f will trigger a Get\+Pose\+Action\+Data\+For\+Next\+Frame, otherwise Get\+Pose\+Action\+Relative\+To\+Now will be called with this value 
+\begin{DoxyParams}{Parameters}
+{\em New\+Value} & -\/ The value for Predicted\+Seconds\+From\+Now that will be used by the Steam\+V\+R\+Input device for Get Action Pose Data calls \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+float -\/ The current Predicted Seconds From Now from the Steam\+V\+R\+Input device 
+\end{DoxyReturn}
+
+
+Definition at line 594 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_a74b9aa526b398656d449391ab48662dc}\label{class_u_steam_v_r_input_device_function_library_a74b9aa526b398656d449391ab48662dc}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!ShowAllSteamVR\_ActionOrigins@{ShowAllSteamVR\_ActionOrigins}}
+\index{ShowAllSteamVR\_ActionOrigins@{ShowAllSteamVR\_ActionOrigins}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{ShowAllSteamVR\_ActionOrigins()}{ShowAllSteamVR\_ActionOrigins()}}
+{\footnotesize\ttfamily void U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Show\+All\+Steam\+V\+R\+\_\+\+Action\+Origins (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Shows all current bindings for the current controller in the user\textquotesingle{}s headset 
+
+Definition at line 609 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+
+\mbox{\Hypertarget{class_u_steam_v_r_input_device_function_library_a4ec9bde8190d74b81f65c6e8d9fa8682}\label{class_u_steam_v_r_input_device_function_library_a4ec9bde8190d74b81f65c6e8d9fa8682}} 
+\index{USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}!ShowSteamVR\_ActionOrigin@{ShowSteamVR\_ActionOrigin}}
+\index{ShowSteamVR\_ActionOrigin@{ShowSteamVR\_ActionOrigin}!USteamVRInputDeviceFunctionLibrary@{USteamVRInputDeviceFunctionLibrary}}
+\subsubsection{\texorpdfstring{ShowSteamVR\_ActionOrigin()}{ShowSteamVR\_ActionOrigin()}}
+{\footnotesize\ttfamily void U\+Steam\+V\+R\+Input\+Device\+Function\+Library\+::\+Show\+Steam\+V\+R\+\_\+\+Action\+Origin (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{struct_f_steam_v_r_action}{F\+Steam\+V\+R\+Action}}}]{Steam\+V\+R\+Action,  }\item[{\mbox{\hyperlink{struct_f_steam_v_r_action_set}{F\+Steam\+V\+R\+Action\+Set}}}]{Steam\+V\+R\+Action\+Set }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Show the current binding of a given action in the user\textquotesingle{}s H\+MD 
+\begin{DoxyParams}{Parameters}
+{\em Steam\+V\+R\+Action} & -\/ The action that we will lookup the current binding for \\
+\hline
+{\em Steam\+V\+R\+Action\+Set} & -\/ The action set that the action belongs to \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line 491 of file Steam\+V\+R\+Input\+Device\+Function\+Library.\+cpp.
+

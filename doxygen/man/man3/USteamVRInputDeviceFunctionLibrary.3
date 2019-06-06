@@ -1,0 +1,485 @@
+.TH "USteamVRInputDeviceFunctionLibrary" 3 "Fri Jun 7 2019" "SteamVR Input Plugin" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+USteamVRInputDeviceFunctionLibrary
+.SH SYNOPSIS
+.br
+.PP
+.PP
+Inherits UBlueprintFunctionLibrary\&.
+.SS "Static Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "static \fBFSteamVRInputDevice\fP * \fBGetSteamVRInputDevice\fP ()"
+.br
+.ti -1c
+.RI "static void \fBGetFingerCurlsAndSplays\fP (EHand Hand, \fBFSteamVRFingerCurls\fP &FingerCurls, \fBFSteamVRFingerSplays\fP &FingerSplays, ESkeletalSummaryDataType SummaryDataType=ESkeletalSummaryDataType::VR_SummaryType_FromAnimation)"
+.br
+.ti -1c
+.RI "static void \fBPlaySteamVR_HapticFeedback\fP (ESteamVRHand Hand, float StartSecondsFromNow, float DurationSeconds=1\&.f, float Frequency=1\&.f, float Amplitude=0\&.5f)"
+.br
+.ti -1c
+.RI "static void \fBGetCurlsAndSplaysState\fP (bool &LeftHandState, bool &RightHandState)"
+.br
+.ti -1c
+.RI "static void \fBGetSkeletalState\fP (bool &LeftHandState, bool &RightHandState)"
+.br
+.ti -1c
+.RI "static void \fBGetControllerFidelity\fP (EControllerFidelity &LeftControllerFidelity, EControllerFidelity &RightControllerFidelity)"
+.br
+.ti -1c
+.RI "static void \fBSetCurlsAndSplaysState\fP (bool NewLeftHandState, bool NewRightHandState)"
+.br
+.ti -1c
+.RI "static void \fBGetPoseSource\fP (bool &bUsingSkeletonPose)"
+.br
+.ti -1c
+.RI "static void \fBSetPoseSource\fP (bool bUseSkeletonPose)"
+.br
+.ti -1c
+.RI "static void \fBGetSkeletalTransform\fP (\fBFSteamVRSkeletonTransform\fP &LeftHand, \fBFSteamVRSkeletonTransform\fP &RightHand, bool bWithController=false)"
+.br
+.ti -1c
+.RI "static void \fBGetLeftHandPoseData\fP (FVector &Position, FRotator &Orientation, FVector &AngularVelocity, FVector &Velocity)"
+.br
+.ti -1c
+.RI "static void \fBGetRightHandPoseData\fP (FVector &Position, FRotator &Orientation, FVector &AngularVelocity, FVector &Velocity)"
+.br
+.ti -1c
+.RI "static void \fBGetSteamVR_ActionArray\fP (TArray< \fBFSteamVRAction\fP > &SteamVRActions)"
+.br
+.ti -1c
+.RI "static void \fBFindSteamVR_Action\fP (FName ActionName, bool &bResult, \fBFSteamVRAction\fP &FoundAction, \fBFSteamVRActionSet\fP &FoundActionSet, FName ActionSet=FName('main'))"
+.br
+.ti -1c
+.RI "static void \fBGetSteamVR_ActionSetArray\fP (TArray< \fBFSteamVRActionSet\fP > &SteamVRActionSets)"
+.br
+.ti -1c
+.RI "static bool \fBGetSteamVR_OriginTrackedDeviceInfo\fP (\fBFSteamVRAction\fP SteamVRAction, \fBFSteamVRInputOriginInfo\fP &InputOriginInfo)"
+.br
+.ti -1c
+.RI "static void \fBFindSteamVR_OriginTrackedDeviceInfo\fP (FName ActionName, bool &bResult, \fBFSteamVRInputOriginInfo\fP &InputOriginInfo, FName ActionSet=FName('main'))"
+.br
+.ti -1c
+.RI "static void \fBGetSteamVR_OriginLocalizedName\fP (\fBFSteamVRAction\fP SteamVRAction, TArray< ESteamVRInputStringBits > LocalizedParts, FString &OriginLocalizedName)"
+.br
+.ti -1c
+.RI "static void \fBShowSteamVR_ActionOrigin\fP (\fBFSteamVRAction\fP SteamVRAction, \fBFSteamVRActionSet\fP SteamVRActionSet)"
+.br
+.ti -1c
+.RI "static bool \fBFindSteamVR_ActionOrigin\fP (FName ActionName, FName ActionSet=FName('main'))"
+.br
+.ti -1c
+.RI "static bool \fBGetSteamVR_HandPoseRelativeToNow\fP (FVector &Position, FRotator &Orientation, ESteamVRHand Hand=ESteamVRHand::VR_Left, float PredictedSecondsFromNow=0\&.f)"
+.br
+.ti -1c
+.RI "static float \fBGetSteamVR_GlobalPredictedSecondsFromNow\fP ()"
+.br
+.ti -1c
+.RI "static float \fBSetSteamVR_GlobalPredictedSecondsFromNow\fP (float NewValue)"
+.br
+.ti -1c
+.RI "static void \fBShowAllSteamVR_ActionOrigins\fP ()"
+.br
+.ti -1c
+.RI "static bool \fBResetSeatedPosition\fP ()"
+.br
+.ti -1c
+.RI "static FTransform \fBGetUETransform\fP (VRBoneTransform_t SteamBoneTransform)"
+.br
+.ti -1c
+.RI "static void \fBRegenActionManifest\fP ()"
+.br
+.ti -1c
+.RI "static void \fBRegenControllerBindings\fP ()"
+.br
+.ti -1c
+.RI "static void \fBReloadActionManifest\fP ()"
+.br
+.ti -1c
+.RI "static void \fBLaunchBindingsURL\fP ()"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Definition at line 312 of file SteamVRInputDeviceFunctionLibrary\&.h\&.
+.SH "Member Function Documentation"
+.PP 
+.SS "void USteamVRInputDeviceFunctionLibrary::FindSteamVR_Action (FName ActionName, bool & bResult, \fBFSteamVRAction\fP & FoundAction, \fBFSteamVRActionSet\fP & FoundActionSet, FName ActionSet = \fCFName('main')\fP)\fC [static]\fP"
+Search for a valid action matching the given action name and action set 
+.PP
+\fBParameters:\fP
+.RS 4
+\fIActionName\fP - The name of the action to look for (e\&.g\&. TeleportLeft) 
+.br
+\fIActionSet\fP - The name of the action set that the action belongs to (e\&.g\&. main)\&. Default is 'main' 
+.RE
+.PP
+\fBReturns:\fP
+.RS 4
+bresult - The result of the search 
+.PP
+FoundAction - The action if found 
+.PP
+FoundActionSet - The action set if found 
+.RE
+.PP
+
+.PP
+Definition at line 352 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "bool USteamVRInputDeviceFunctionLibrary::FindSteamVR_ActionOrigin (FName ActionName, FName ActionSet = \fCFName('main')\fP)\fC [static]\fP"
+Search and show the current binding of a provided action name and action set in the user's HMD 
+.PP
+\fBParameters:\fP
+.RS 4
+\fISteamVRAction\fP - The action that we will lookup the current binding for 
+.br
+\fISteamVRActionSet\fP - The action set that the action belongs to\&. Defaults to 'main' 
+.RE
+.PP
+
+.PP
+Definition at line 510 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "void USteamVRInputDeviceFunctionLibrary::FindSteamVR_OriginTrackedDeviceInfo (FName ActionName, bool & bResult, \fBFSteamVRInputOriginInfo\fP & InputOriginInfo, FName ActionSet = \fCFName('main')\fP)\fC [static]\fP"
+Find and return information about the tracked device associated from the input source\&. 
+.PP
+\fBParameters:\fP
+.RS 4
+\fISteamVRAction\fP - The action that's the source of the input 
+.RE
+.PP
+\fBReturns:\fP
+.RS 4
+InputOriginInfo - The origin info of the action 
+.PP
+bool - whether the operation is successful or not 
+.RE
+.PP
+
+.PP
+Definition at line 430 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "void USteamVRInputDeviceFunctionLibrary::GetControllerFidelity (EControllerFidelity & LeftControllerFidelity, EControllerFidelity & RightControllerFidelity)\fC [static]\fP"
+Retrieve skeletal tracking level for all controllers 
+.PP
+\fBReturns:\fP
+.RS 4
+LeftControllerFidelity - The skeletal tracking level of the left controller 
+.PP
+RightControllerFidelity - The skeletal tracking level of the right controller 
+.RE
+.PP
+
+.PP
+Definition at line 133 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "void USteamVRInputDeviceFunctionLibrary::GetCurlsAndSplaysState (bool & LeftHandState, bool & RightHandState)\fC [static]\fP"
+Check Whether or not Curls and Splay values are being retrieved per frame from the SteamVR Input System 
+.PP
+\fBReturns:\fP
+.RS 4
+LeftHandState - Whether or not curls and splay values are being retrieved from the left hand 
+.PP
+RightHandState - Whether or not curls and splay values are being retrieved from the right hand 
+.RE
+.PP
+
+.PP
+Definition at line 113 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "void USteamVRInputDeviceFunctionLibrary::GetFingerCurlsAndSplays (EHand Hand, \fBFSteamVRFingerCurls\fP & FingerCurls, \fBFSteamVRFingerSplays\fP & FingerSplays, ESkeletalSummaryDataType SummaryDataType = \fCESkeletalSummaryDataType::VR_SummaryType_FromAnimation\fP)\fC [static]\fP"
+Get the finger curl and splay for a give hand in the current frame 
+.PP
+\fBParameters:\fP
+.RS 4
+\fIHand\fP - Which hand to get the finger curls and splay values for 
+.br
+\fIFingerCurls\fP - Curl values for each finger pair this frame 
+.RE
+.PP
+
+.PP
+Definition at line 661 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "void USteamVRInputDeviceFunctionLibrary::GetLeftHandPoseData (FVector & Position, FRotator & Orientation, FVector & AngularVelocity, FVector & Velocity)\fC [static]\fP"
+Retrieve the left hand pose information - position, orientation and velocities 
+.PP
+\fBReturns:\fP
+.RS 4
+Position - Translation from the pose data matrix in UE coordinates 
+.PP
+Orientation - Orientation derived from the pose data matrix in UE coordinates 
+.PP
+AngularVelocity - The angular velocity of the hand this frame 
+.PP
+Velocity - The velocity of the hand this frame 
+.RE
+.PP
+
+.PP
+Definition at line 305 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "void USteamVRInputDeviceFunctionLibrary::GetPoseSource (bool & bUsingSkeletonPose)\fC [static]\fP"
+Check whether we are using a skeleton pose or the raw controller pose for the orientation and position of the motion controller 
+.PP
+\fBParameters:\fP
+.RS 4
+\fIbUseSkeletonPose\fP - Whether or not we are using the skeleton pose instead of the controller raw pose 
+.RE
+.PP
+
+.PP
+Definition at line 189 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "void USteamVRInputDeviceFunctionLibrary::GetRightHandPoseData (FVector & Position, FRotator & Orientation, FVector & AngularVelocity, FVector & Velocity)\fC [static]\fP"
+Retrieve the right hand pose information - position, orientation and velocities 
+.PP
+\fBReturns:\fP
+.RS 4
+Position - Translation from the pose data matrix in UE coordinates 
+.PP
+Orientation - Orientation derived from the pose data matrix in UE coordinates 
+.PP
+AngularVelocity - The angular velocity of the hand this frame 
+.PP
+Velocity - The velocity of the hand this frame 
+.RE
+.PP
+
+.PP
+Definition at line 314 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "void USteamVRInputDeviceFunctionLibrary::GetSkeletalState (bool & LeftHandState, bool & RightHandState)\fC [static]\fP"
+Check Whether or not controllers attached to either hand have Skeletal Input support 
+.PP
+\fBReturns:\fP
+.RS 4
+LeftHandState - Whether or not the controller attached to the player's left hand have skeletal input support 
+.PP
+RightHandState - Whether or not the controller attached to the player's right hand have skeletal input support 
+.RE
+.PP
+
+.PP
+Definition at line 123 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "void USteamVRInputDeviceFunctionLibrary::GetSkeletalTransform (\fBFSteamVRSkeletonTransform\fP & LeftHand, \fBFSteamVRSkeletonTransform\fP & RightHand, bool bWithController = \fCfalse\fP)\fC [static]\fP"
+Retrieve the live skeletal input bone values from SteamVR 
+.PP
+\fBReturns:\fP
+.RS 4
+LeftHand - Per bone transform values for the left hand skeleton 
+.PP
+RightHand - Per bone transform values for the right hand skeleton 
+.RE
+.PP
+\fBParameters:\fP
+.RS 4
+\fIbWithController\fP - Whether or not retrieve skeletal input values with controller 
+.br
+\fIbXAxisForward\fP - Whether or not the Skeleton has the X axis facing forward 
+.RE
+.PP
+
+.PP
+Definition at line 207 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "void USteamVRInputDeviceFunctionLibrary::GetSteamVR_ActionArray (TArray< \fBFSteamVRAction\fP > & SteamVRActions)\fC [static]\fP"
+Retrieve the input actions for this project 
+.PP
+\fBReturns:\fP
+.RS 4
+SteamVRActions - Input actions defined in this project 
+.RE
+.PP
+
+.PP
+Definition at line 323 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "void USteamVRInputDeviceFunctionLibrary::GetSteamVR_ActionSetArray (TArray< \fBFSteamVRActionSet\fP > & SteamVRActionSets)\fC [static]\fP"
+Retrieve the input action sets for this project 
+.PP
+\fBReturns:\fP
+.RS 4
+SteamVRActionSets - Input action sets defined in this project 
+.RE
+.PP
+
+.PP
+Definition at line 392 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "float USteamVRInputDeviceFunctionLibrary::GetSteamVR_GlobalPredictedSecondsFromNow ()\fC [static]\fP"
+Returns the the current value of the global PredictedSecondsFromNow use in any Get Pose Action Data calls (i\&.e\&. Getting controller transform) A value of -9999\&.f triggers a GetPoseActionDataForNextFrame, otherwise GetPoseActionRelativeToNow is called with this value 
+.PP
+\fBReturns:\fP
+.RS 4
+float - The current Predicted Seconds From Now from the SteamVRInput device 
+.RE
+.PP
+
+.PP
+Definition at line 580 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "bool USteamVRInputDeviceFunctionLibrary::GetSteamVR_HandPoseRelativeToNow (FVector & Position, FRotator & Orientation, ESteamVRHand Hand = \fCESteamVRHand::VR_Left\fP, float PredictedSecondsFromNow = \fC0\&.f\fP)\fC [static]\fP"
+Returns the data for the hand transform at any point in time from current time, given a relative number of seconds 
+.PP
+\fBParameters:\fP
+.RS 4
+\fIHand\fP - The hand that we're going to retrieve the transform for 
+.RE
+.PP
+\fBReturns:\fP
+.RS 4
+Position - The position of the hand at the point in time, given a relative number of seconds, from the current time 
+.PP
+Orientation - The rotation of the hand at the point in time, given a relative number of seconds, from the current time 
+.PP
+bool - Whether or not the call was succesful 
+.RE
+.PP
+
+.PP
+Definition at line 528 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "void USteamVRInputDeviceFunctionLibrary::GetSteamVR_OriginLocalizedName (\fBFSteamVRAction\fP SteamVRAction, TArray< ESteamVRInputStringBits > LocalizedParts, FString & OriginLocalizedName)\fC [static]\fP"
+Retrieve the localized name of the origin of a given action (e\&.g\&. 'Left Hand Index Controller Trackpad') 
+.PP
+\fBParameters:\fP
+.RS 4
+\fISteamVRAction\fP - The action that we will lookup the last active origin for 
+.br
+\fILocalizedParts\fP - Bitfields to specify which origin parts to return 
+.RE
+.PP
+\fBReturns:\fP
+.RS 4
+OriginLocalizedName - The localized name of the origin of a given action (e\&.g\&. 'Left Hand Index Controller Trackpad') 
+.RE
+.PP
+
+.PP
+Definition at line 444 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "bool USteamVRInputDeviceFunctionLibrary::GetSteamVR_OriginTrackedDeviceInfo (\fBFSteamVRAction\fP SteamVRAction, \fBFSteamVRInputOriginInfo\fP & InputOriginInfo)\fC [static]\fP"
+Returns information about the tracked device associated from the input source\&. 
+.PP
+\fBParameters:\fP
+.RS 4
+\fISteamVRAction\fP - The action that's the source of the input 
+.RE
+.PP
+\fBReturns:\fP
+.RS 4
+InputOriginInfo - The origin info of the action 
+.PP
+bool - whether the operation is successful or not 
+.RE
+.PP
+
+.PP
+Definition at line 402 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "\fBFSteamVRInputDevice\fP * USteamVRInputDeviceFunctionLibrary::GetSteamVRInputDevice ()\fC [static]\fP"
+Retrieve the first available SteamVR Input device currently active in a game 
+.PP
+Definition at line 759 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "FTransform USteamVRInputDeviceFunctionLibrary::GetUETransform (VRBoneTransform_t SteamBoneTransform)\fC [static]\fP"
+Get the SteamVR Bone Transform value in UE coordinates 
+.PP
+\fBParameters:\fP
+.RS 4
+\fISteamBoneTransform\fP - The SteamVR Bone Transform value to get the UE coordinates for 
+.RE
+.PP
+
+.PP
+Definition at line 633 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "void USteamVRInputDeviceFunctionLibrary::LaunchBindingsURL ()\fC [static]\fP"
+Open the SteamVR Controller Input Dashboard in the user::s default browser 
+.PP
+Definition at line 650 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "void USteamVRInputDeviceFunctionLibrary::PlaySteamVR_HapticFeedback (ESteamVRHand Hand, float StartSecondsFromNow, float DurationSeconds = \fC1\&.f\fP, float Frequency = \fC1\&.f\fP, float Amplitude = \fC0\&.5f\fP)\fC [static]\fP"
+Generate haptic feedback in the requested controller 
+.PP
+\fBParameters:\fP
+.RS 4
+\fIHand\fP - Which hand to send the controller feedback to 
+.br
+\fIStartSecondsFromNow\fP - When to start the haptic feedback 
+.br
+\fIDurationSeconds\fP - How long to have the haptic feedback active 
+.br
+\fIFrequency\fP - Frequency used in the haptic feedback 
+.br
+\fIAmplitude\fP - Amplitude used in the haptic feedback 
+.RE
+.PP
+
+.PP
+Definition at line 40 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "void USteamVRInputDeviceFunctionLibrary::RegenActionManifest ()\fC [static]\fP"
+Regenerate the action manifest used by SteamVR Input System 
+.PP
+Definition at line 80 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "void USteamVRInputDeviceFunctionLibrary::RegenControllerBindings ()\fC [static]\fP"
+Regenerate Controller Bindings for supported SteamVR Controller types 
+.PP
+Definition at line 91 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "void USteamVRInputDeviceFunctionLibrary::ReloadActionManifest ()\fC [static]\fP"
+Live reload the action manifest and register it to the SteamVR Input System 
+.PP
+Definition at line 102 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "bool USteamVRInputDeviceFunctionLibrary::ResetSeatedPosition ()\fC [static]\fP"
+Sets the zero pose for the seated tracker coordinate system to the current position and yaw of the HMD\&. After this call, calls that pass TrackingUniverseSeated as the origin will be relative to this new zero pose\&.
+.PP
+NOTE: This function overrides the user's previously saved seated zero pose and should only be called as the result of a user action\&. Users are also able to set their seated zero pose via the SteamVR Dashboard\&. 
+.PP
+Definition at line 615 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "void USteamVRInputDeviceFunctionLibrary::SetCurlsAndSplaysState (bool NewLeftHandState, bool NewRightHandState)\fC [static]\fP"
+Tell SteamVR Whether or not to retrieve Curls and Splay values per frame 
+.PP
+\fBParameters:\fP
+.RS 4
+\fINewLeftHandState\fP - Whether or not curls and splay values will be retrieved for the left hand 
+.br
+\fINewRightHandState\fP - Whether or not curls and splay values will be retrieved for the right hand 
+.RE
+.PP
+
+.PP
+Definition at line 179 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "void USteamVRInputDeviceFunctionLibrary::SetPoseSource (bool bUseSkeletonPose)\fC [static]\fP"
+Set whether to use skeleton pose or the raw controller pose for the orientation and position of the motion controller 
+.PP
+\fBParameters:\fP
+.RS 4
+\fIbUseSkeletonPose\fP - Whether or not to use the skeleton pose instead of the controller raw pose 
+.RE
+.PP
+
+.PP
+Definition at line 198 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "float USteamVRInputDeviceFunctionLibrary::SetSteamVR_GlobalPredictedSecondsFromNow (float NewValue)\fC [static]\fP"
+Sets the the current value of the global PredictedSecondsFromNow to use in any Get Pose Action Data calls (i\&.e\&. Getting controller transform) A value of -9999\&.f will trigger a GetPoseActionDataForNextFrame, otherwise GetPoseActionRelativeToNow will be called with this value 
+.PP
+\fBParameters:\fP
+.RS 4
+\fINewValue\fP - The value for PredictedSecondsFromNow that will be used by the SteamVRInput device for Get Action Pose Data calls 
+.RE
+.PP
+\fBReturns:\fP
+.RS 4
+float - The current Predicted Seconds From Now from the SteamVRInput device 
+.RE
+.PP
+
+.PP
+Definition at line 594 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "void USteamVRInputDeviceFunctionLibrary::ShowAllSteamVR_ActionOrigins ()\fC [static]\fP"
+Shows all current bindings for the current controller in the user's headset 
+.PP
+Definition at line 609 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+.SS "void USteamVRInputDeviceFunctionLibrary::ShowSteamVR_ActionOrigin (\fBFSteamVRAction\fP SteamVRAction, \fBFSteamVRActionSet\fP SteamVRActionSet)\fC [static]\fP"
+Show the current binding of a given action in the user's HMD 
+.PP
+\fBParameters:\fP
+.RS 4
+\fISteamVRAction\fP - The action that we will lookup the current binding for 
+.br
+\fISteamVRActionSet\fP - The action set that the action belongs to 
+.RE
+.PP
+
+.PP
+Definition at line 491 of file SteamVRInputDeviceFunctionLibrary\&.cpp\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for SteamVR Input Plugin from the source code\&.

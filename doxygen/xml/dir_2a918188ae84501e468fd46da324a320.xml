@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="dir_2a918188ae84501e468fd46da324a320" kind="dir">
+    <compoundname>C:/GitHub/SteamVRTemplate</compoundname>
+    <innerdir refid="dir_3a647397df86faada0782c3889117cf8">C:/GitHub/SteamVRTemplate/Plugins</innerdir>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/"/>
+  </compounddef>
+</doxygen>

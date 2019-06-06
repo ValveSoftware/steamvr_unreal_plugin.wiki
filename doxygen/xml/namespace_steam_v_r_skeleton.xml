@@ -1,0 +1,159 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="namespace_steam_v_r_skeleton" kind="namespace" language="C++">
+    <compoundname>SteamVRSkeleton</compoundname>
+      <sectiondef kind="var">
+      <memberdef kind="variable" id="namespace_steam_v_r_skeleton_1a46c501d3f4afa752984c8871c36bbdee" prot="public" static="yes" mutable="no">
+        <type>const int32</type>
+        <definition>const int32 SteamVRSkeleton::g_BoneParentMap[]</definition>
+        <argsstring>[]</argsstring>
+        <name>g_BoneParentMap</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRSkeletonDefinition.cpp" line="36" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRSkeletonDefinition.cpp" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="namespace_steam_v_r_skeleton_1a7a5f4eeed609439cc62f27befb3f289a" prot="public" static="yes" mutable="no">
+        <type>const FName</type>
+        <definition>const FName SteamVRSkeleton::g_BoneNames[]</definition>
+        <argsstring>[]</argsstring>
+        <name>g_BoneNames</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRSkeletonDefinition.cpp" line="74" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRSkeletonDefinition.cpp" bodystart="74" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="namespace_steam_v_r_skeleton_1ae89a056221b7b38f01eebd605102f2e1" prot="public" static="yes" mutable="no">
+        <type>const TArray&lt; TArray&lt; int32 &gt; &gt;</type>
+        <definition>const TArray&lt;TArray&lt;int32&gt; &gt; SteamVRSkeleton::kBoneChildList</definition>
+        <argsstring></argsstring>
+        <name>kBoneChildList</name>
+        <initializer>= CreateChildList()</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRSkeletonDefinition.cpp" line="130" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRSkeletonDefinition.cpp" bodystart="130" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="func">
+      <memberdef kind="function" id="namespace_steam_v_r_skeleton_1a1040c5e99ec86638acd5e2b1bdf2160b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>TArray&lt; TArray&lt; int32 &gt; &gt;</type>
+        <definition>TArray&lt;TArray&lt;int32&gt; &gt; SteamVRSkeleton::CreateChildList</definition>
+        <argsstring>()</argsstring>
+        <name>CreateChildList</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRSkeletonDefinition.cpp" line="110" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRSkeletonDefinition.cpp" bodystart="110" bodyend="128"/>
+      </memberdef>
+      <memberdef kind="function" id="namespace_steam_v_r_skeleton_1a308fa1b3cad94df7eb672f0ecaafbbdd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FName &amp;</type>
+        <definition>const FName &amp; SteamVRSkeleton::GetBoneName</definition>
+        <argsstring>(int32 nBoneIndex)</argsstring>
+        <name>GetBoneName</name>
+        <param>
+          <type>int32</type>
+          <declname>nBoneIndex</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Returns the name of the bone at the given index </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRSkeletonDefinition.cpp" line="133" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRSkeletonDefinition.cpp" bodystart="133" bodyend="138"/>
+      </memberdef>
+      <memberdef kind="function" id="namespace_steam_v_r_skeleton_1a609bc8056e343aab60c372c4cc2cbbc4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32</type>
+        <definition>int32 SteamVRSkeleton::GetParentIndex</definition>
+        <argsstring>(int32 nBoneIndex)</argsstring>
+        <name>GetParentIndex</name>
+        <param>
+          <type>int32</type>
+          <declname>nBoneIndex</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Returns the index of the parent bone of the given bone. Returns -1 if the bone does not have a parent </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRSkeletonDefinition.cpp" line="140" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRSkeletonDefinition.cpp" bodystart="140" bodyend="145"/>
+      </memberdef>
+      <memberdef kind="function" id="namespace_steam_v_r_skeleton_1af32395ea2e1cc9a010a92011983a55e9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32</type>
+        <definition>int32 SteamVRSkeleton::GetChildCount</definition>
+        <argsstring>(int32 nBoneIndex)</argsstring>
+        <name>GetChildCount</name>
+        <param>
+          <type>int32</type>
+          <declname>nBoneIndex</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Returns the number of children of the given bone </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRSkeletonDefinition.cpp" line="147" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRSkeletonDefinition.cpp" bodystart="147" bodyend="152"/>
+      </memberdef>
+      <memberdef kind="function" id="namespace_steam_v_r_skeleton_1a937c3d4f9b8ff4065edaa7e406c31040" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32</type>
+        <definition>int32 SteamVRSkeleton::GetChildIndex</definition>
+        <argsstring>(int32 nBoneIndex, int32 nChildIndex)</argsstring>
+        <name>GetChildIndex</name>
+        <param>
+          <type>int32</type>
+          <declname>nBoneIndex</declname>
+        </param>
+        <param>
+          <type>int32</type>
+          <declname>nChildIndex</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Returns the index of the nth child of the given bone </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRSkeletonDefinition.cpp" line="154" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRSkeletonDefinition.cpp" bodystart="154" bodyend="160"/>
+      </memberdef>
+      <memberdef kind="function" id="namespace_steam_v_r_skeleton_1a4696330774f60301c80ba47b29f3aae8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int32</type>
+        <definition>int32 SteamVRSkeleton::GetBoneCount</definition>
+        <argsstring>()</argsstring>
+        <name>GetBoneCount</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Returns the number of bones in the skeleton </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRSkeletonDefinition.h" line="82" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRSkeletonDefinition.h" bodystart="82" bodyend="82"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Convenience functions to access static data as defined by the SteamVR Skeletal Input skeleton </para>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRSkeletonDefinition.cpp" line="34" column="1"/>
+  </compounddef>
+</doxygen>

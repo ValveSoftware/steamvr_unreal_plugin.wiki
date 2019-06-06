@@ -1,0 +1,101 @@
+.TH "FAnimNode_SteamVRInputAnimPose" 3 "Fri Jun 7 2019" "SteamVR Input Plugin" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+FAnimNode_SteamVRInputAnimPose
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fC#include <AnimNode_SteamVRInputAnimPose\&.h>\fP
+.PP
+Inherits FAnimNode_Base\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "virtual void \fBInitialize_AnyThread\fP (const FAnimationInitializeContext &Context) override"
+.br
+.ti -1c
+.RI "virtual void \fBCacheBones_AnyThread\fP (const FAnimationCacheBonesContext &Context) override"
+.br
+.ti -1c
+.RI "virtual void \fBUpdate_AnyThread\fP (const FAnimationUpdateContext &Context) override"
+.br
+.ti -1c
+.RI "virtual void \fBEvaluate_AnyThread\fP (FPoseContext &Output) override"
+.br
+.ti -1c
+.RI "void \fBPoseUE4HandSkeleton\fP (FCompactPose &Pose, const FTransform *BoneTransformsLS, int32 BoneTransformCount) const"
+.br
+.ti -1c
+.RI "\fBFSteamVRInputDevice\fP * \fBGetSteamVRInputDevice\fP ()"
+.br
+.ti -1c
+.RI "FTransform \fBCalcModelSpaceTransform\fP (const FCompactPose &Pose, FCompactPoseBoneIndex BoneIndex) const"
+.br
+.in -1c
+.SS "Public Attributes"
+
+.in +1c
+.ti -1c
+.RI "EMotionRange \fBMotionRange\fP = EMotionRange::VR_WithoutController"
+.br
+.ti -1c
+.RI "EHand \fBHand\fP = EHand::VR_LeftHand"
+.br
+.ti -1c
+.RI "EHandSkeleton \fBHandSkeleton\fP = EHandSkeleton::VR_SteamVRHandSkeleton"
+.br
+.ti -1c
+.RI "bool \fBMirror\fP = false"
+.br
+.ti -1c
+.RI "\fBFSteamVRSkeletonTransform\fP \fBSteamVRSkeletalTransform\fP"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Custom animation node to retrieve poses from the Skeletal Input System 
+.PP
+Definition at line 43 of file AnimNode_SteamVRInputAnimPose\&.h\&.
+.SH "Member Function Documentation"
+.PP 
+.SS "FTransform FAnimNode_SteamVRInputAnimPose::CalcModelSpaceTransform (const FCompactPose & Pose, FCompactPoseBoneIndex BoneIndex) const"
+Recursively calculate the model-space transform of the given bone from the local-space transforms on the given pose 
+.PP
+Definition at line 316 of file AnimNode_SteamVRInputAnimPose\&.cpp\&.
+.SS "\fBFSteamVRInputDevice\fP * FAnimNode_SteamVRInputAnimPose::GetSteamVRInputDevice ()"
+Retrieve the first active SteamVRInput device present in this game 
+.PP
+Definition at line 301 of file AnimNode_SteamVRInputAnimPose\&.cpp\&.
+.SS "void FAnimNode_SteamVRInputAnimPose::PoseUE4HandSkeleton (FCompactPose & Pose, const FTransform * BoneTransformsLS, int32 BoneTransformCount) const"
+Retarget the given array of bone transforms for the SteamVR skeleton to the UE4 hand skeleton and apply it to the given FPoseContext\&. The bone transforms are in the bone's local space\&. Assumes that PoseContest\&.Pose has already been set to its reference pose 
+.PP
+Definition at line 146 of file AnimNode_SteamVRInputAnimPose\&.cpp\&.
+.SH "Member Data Documentation"
+.PP 
+.SS "EHand FAnimNode_SteamVRInputAnimPose::Hand = EHand::VR_LeftHand"
+Which hand should the animation node retrieve skeletal input values for 
+.PP
+Definition at line 53 of file AnimNode_SteamVRInputAnimPose\&.h\&.
+.SS "EHandSkeleton FAnimNode_SteamVRInputAnimPose::HandSkeleton = EHandSkeleton::VR_SteamVRHandSkeleton"
+What kind of skeleton are we dealing with 
+.PP
+Definition at line 57 of file AnimNode_SteamVRInputAnimPose\&.h\&.
+.SS "bool FAnimNode_SteamVRInputAnimPose::Mirror = false"
+Should the pose be mirrored so it can be applied to the opposite hand 
+.PP
+Definition at line 61 of file AnimNode_SteamVRInputAnimPose\&.h\&.
+.SS "EMotionRange FAnimNode_SteamVRInputAnimPose::MotionRange = EMotionRange::VR_WithoutController"
+Range of motion for the skeletal input values 
+.PP
+Definition at line 49 of file AnimNode_SteamVRInputAnimPose\&.h\&.
+.SS "\fBFSteamVRSkeletonTransform\fP FAnimNode_SteamVRInputAnimPose::SteamVRSkeletalTransform"
+The UE4 equivalent of the SteamVR Transform values per bone 
+.PP
+Definition at line 65 of file AnimNode_SteamVRInputAnimPose\&.h\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for SteamVR Input Plugin from the source code\&.

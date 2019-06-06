@@ -1,0 +1,279 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="struct_f_anim_node___steam_v_r_input_anim_pose" kind="struct" language="C++" prot="public">
+    <compoundname>FAnimNode_SteamVRInputAnimPose</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">FAnimNode_Base</basecompoundref>
+    <includes refid="_anim_node___steam_v_r_input_anim_pose_8h" local="no">AnimNode_SteamVRInputAnimPose.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="struct_f_anim_node___steam_v_r_input_anim_pose_1a4235f27589e9e9f0e59768fbc1f52157" prot="public" static="no" mutable="no">
+        <type>EMotionRange</type>
+        <definition>EMotionRange FAnimNode_SteamVRInputAnimPose::MotionRange</definition>
+        <argsstring></argsstring>
+        <name>MotionRange</name>
+        <initializer>= EMotionRange::VR_WithoutController</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Range of motion for the skeletal input values </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h" line="49" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h" bodystart="49" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_anim_node___steam_v_r_input_anim_pose_1a5af0a858a32d69e746206aecd858c719" prot="public" static="no" mutable="no">
+        <type>EHand</type>
+        <definition>EHand FAnimNode_SteamVRInputAnimPose::Hand</definition>
+        <argsstring></argsstring>
+        <name>Hand</name>
+        <initializer>= EHand::VR_LeftHand</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Which hand should the animation node retrieve skeletal input values for </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h" line="53" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h" bodystart="53" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_anim_node___steam_v_r_input_anim_pose_1ae6d1fae27833e397a3d2128dc89812bb" prot="public" static="no" mutable="no">
+        <type>EHandSkeleton</type>
+        <definition>EHandSkeleton FAnimNode_SteamVRInputAnimPose::HandSkeleton</definition>
+        <argsstring></argsstring>
+        <name>HandSkeleton</name>
+        <initializer>= EHandSkeleton::VR_SteamVRHandSkeleton</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>What kind of skeleton are we dealing with </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h" line="57" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h" bodystart="57" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_anim_node___steam_v_r_input_anim_pose_1a8f01bb75bf55244170c1a2d7079bf8df" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FAnimNode_SteamVRInputAnimPose::Mirror</definition>
+        <argsstring></argsstring>
+        <name>Mirror</name>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Should the pose be mirrored so it can be applied to the opposite hand </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h" line="61" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h" bodystart="61" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_anim_node___steam_v_r_input_anim_pose_1a96bfa7ad540b817a0614c9619e2e33cb" prot="public" static="no" mutable="no">
+        <type><ref refid="struct_f_steam_v_r_skeleton_transform" kindref="compound">FSteamVRSkeletonTransform</ref></type>
+        <definition>FSteamVRSkeletonTransform FAnimNode_SteamVRInputAnimPose::SteamVRSkeletalTransform</definition>
+        <argsstring></argsstring>
+        <name>SteamVRSkeletalTransform</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The UE4 equivalent of the SteamVR Transform values per bone </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h" line="65" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h" bodystart="65" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="public-func">
+      <memberdef kind="function" id="struct_f_anim_node___steam_v_r_input_anim_pose_1a2fd82d5d2da1303cc5b01bd81383ccc9" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void FAnimNode_SteamVRInputAnimPose::Initialize_AnyThread</definition>
+        <argsstring>(const FAnimationInitializeContext &amp;Context) override</argsstring>
+        <name>Initialize_AnyThread</name>
+        <param>
+          <type>const FAnimationInitializeContext &amp;</type>
+          <declname>Context</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h" line="70" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/AnimNode_SteamVRInputAnimPose.cpp" bodystart="83" bodyend="85"/>
+      </memberdef>
+      <memberdef kind="function" id="struct_f_anim_node___steam_v_r_input_anim_pose_1aa2095f3cae139e7cb74b6d5980dc80de" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void FAnimNode_SteamVRInputAnimPose::CacheBones_AnyThread</definition>
+        <argsstring>(const FAnimationCacheBonesContext &amp;Context) override</argsstring>
+        <name>CacheBones_AnyThread</name>
+        <param>
+          <type>const FAnimationCacheBonesContext &amp;</type>
+          <declname>Context</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h" line="71" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/AnimNode_SteamVRInputAnimPose.cpp" bodystart="87" bodyend="89"/>
+      </memberdef>
+      <memberdef kind="function" id="struct_f_anim_node___steam_v_r_input_anim_pose_1af851c36aabd453c99ab7d0e8ca40e75f" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void FAnimNode_SteamVRInputAnimPose::Update_AnyThread</definition>
+        <argsstring>(const FAnimationUpdateContext &amp;Context) override</argsstring>
+        <name>Update_AnyThread</name>
+        <param>
+          <type>const FAnimationUpdateContext &amp;</type>
+          <declname>Context</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h" line="72" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/AnimNode_SteamVRInputAnimPose.cpp" bodystart="91" bodyend="95"/>
+      </memberdef>
+      <memberdef kind="function" id="struct_f_anim_node___steam_v_r_input_anim_pose_1aa45b8c5ac007066030bdedf002a206a0" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void FAnimNode_SteamVRInputAnimPose::Evaluate_AnyThread</definition>
+        <argsstring>(FPoseContext &amp;Output) override</argsstring>
+        <name>Evaluate_AnyThread</name>
+        <param>
+          <type>FPoseContext &amp;</type>
+          <declname>Output</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h" line="73" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/AnimNode_SteamVRInputAnimPose.cpp" bodystart="97" bodyend="134"/>
+      </memberdef>
+      <memberdef kind="function" id="struct_f_anim_node___steam_v_r_input_anim_pose_1ab34ef7b4a8e4418a7a628b2d5d47cb88" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>FAnimNode_SteamVRInputAnimPose::FAnimNode_SteamVRInputAnimPose</definition>
+        <argsstring>()</argsstring>
+        <name>FAnimNode_SteamVRInputAnimPose</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h" line="76" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/AnimNode_SteamVRInputAnimPose.cpp" bodystart="79" bodyend="81"/>
+      </memberdef>
+      <memberdef kind="function" id="struct_f_anim_node___steam_v_r_input_anim_pose_1a17f9bca782880c761d84b00ffd6a033d" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void FAnimNode_SteamVRInputAnimPose::PoseUE4HandSkeleton</definition>
+        <argsstring>(FCompactPose &amp;Pose, const FTransform *BoneTransformsLS, int32 BoneTransformCount) const</argsstring>
+        <name>PoseUE4HandSkeleton</name>
+        <param>
+          <type>FCompactPose &amp;</type>
+          <declname>Pose</declname>
+        </param>
+        <param>
+          <type>const FTransform *</type>
+          <declname>BoneTransformsLS</declname>
+        </param>
+        <param>
+          <type>int32</type>
+          <declname>BoneTransformCount</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Retarget the given array of bone transforms for the SteamVR skeleton to the UE4 hand skeleton and apply it to the given FPoseContext. The bone transforms are in the bone&apos;s local space. Assumes that PoseContest.Pose has already been set to its reference pose </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h" line="82" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/AnimNode_SteamVRInputAnimPose.cpp" bodystart="146" bodyend="298"/>
+      </memberdef>
+      <memberdef kind="function" id="struct_f_anim_node___steam_v_r_input_anim_pose_1a3c873ea00650531f0a22c622133c9c32" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="class_f_steam_v_r_input_device" kindref="compound">FSteamVRInputDevice</ref> *</type>
+        <definition>FSteamVRInputDevice * FAnimNode_SteamVRInputAnimPose::GetSteamVRInputDevice</definition>
+        <argsstring>()</argsstring>
+        <name>GetSteamVRInputDevice</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Retrieve the first active SteamVRInput device present in this game </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h" line="85" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/AnimNode_SteamVRInputAnimPose.cpp" bodystart="301" bodyend="313"/>
+      </memberdef>
+      <memberdef kind="function" id="struct_f_anim_node___steam_v_r_input_anim_pose_1ac5a6b42ed65e5465030f33c5f024b7e6" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>FTransform</type>
+        <definition>FTransform FAnimNode_SteamVRInputAnimPose::CalcModelSpaceTransform</definition>
+        <argsstring>(const FCompactPose &amp;Pose, FCompactPoseBoneIndex BoneIndex) const</argsstring>
+        <name>CalcModelSpaceTransform</name>
+        <param>
+          <type>const FCompactPose &amp;</type>
+          <declname>Pose</declname>
+        </param>
+        <param>
+          <type>FCompactPoseBoneIndex</type>
+          <declname>BoneIndex</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Recursively calculate the model-space transform of the given bone from the local-space transforms on the given pose </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h" line="88" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/AnimNode_SteamVRInputAnimPose.cpp" bodystart="316" bodyend="327"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Custom animation node to retrieve poses from the Skeletal Input System </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="7">
+        <label>FAnimNode_Base</label>
+      </node>
+      <node id="6">
+        <label>FAnimNode_SteamVRInputAnimPose</label>
+        <link refid="struct_f_anim_node___steam_v_r_input_anim_pose"/>
+        <childnode refid="7" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="9">
+        <label>FAnimNode_Base</label>
+      </node>
+      <node id="8">
+        <label>FAnimNode_SteamVRInputAnimPose</label>
+        <link refid="struct_f_anim_node___steam_v_r_input_anim_pose"/>
+        <childnode refid="9" relation="public-inheritance">
+        </childnode>
+        <childnode refid="10" relation="usage">
+          <edgelabel>SteamVRSkeletalTransform</edgelabel>
+        </childnode>
+      </node>
+      <node id="10">
+        <label>FSteamVRSkeletonTransform</label>
+        <link refid="struct_f_steam_v_r_skeleton_transform"/>
+      </node>
+    </collaborationgraph>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h" line="44" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h" bodystart="43" bodyend="89"/>
+    <listofallmembers>
+      <member refid="struct_f_anim_node___steam_v_r_input_anim_pose_1aa2095f3cae139e7cb74b6d5980dc80de" prot="public" virt="virtual"><scope>FAnimNode_SteamVRInputAnimPose</scope><name>CacheBones_AnyThread</name></member>
+      <member refid="struct_f_anim_node___steam_v_r_input_anim_pose_1ac5a6b42ed65e5465030f33c5f024b7e6" prot="public" virt="non-virtual"><scope>FAnimNode_SteamVRInputAnimPose</scope><name>CalcModelSpaceTransform</name></member>
+      <member refid="struct_f_anim_node___steam_v_r_input_anim_pose_1aa45b8c5ac007066030bdedf002a206a0" prot="public" virt="virtual"><scope>FAnimNode_SteamVRInputAnimPose</scope><name>Evaluate_AnyThread</name></member>
+      <member refid="struct_f_anim_node___steam_v_r_input_anim_pose_1ab34ef7b4a8e4418a7a628b2d5d47cb88" prot="public" virt="non-virtual"><scope>FAnimNode_SteamVRInputAnimPose</scope><name>FAnimNode_SteamVRInputAnimPose</name></member>
+      <member refid="struct_f_anim_node___steam_v_r_input_anim_pose_1a3c873ea00650531f0a22c622133c9c32" prot="public" virt="non-virtual"><scope>FAnimNode_SteamVRInputAnimPose</scope><name>GetSteamVRInputDevice</name></member>
+      <member refid="struct_f_anim_node___steam_v_r_input_anim_pose_1a5af0a858a32d69e746206aecd858c719" prot="public" virt="non-virtual"><scope>FAnimNode_SteamVRInputAnimPose</scope><name>Hand</name></member>
+      <member refid="struct_f_anim_node___steam_v_r_input_anim_pose_1ae6d1fae27833e397a3d2128dc89812bb" prot="public" virt="non-virtual"><scope>FAnimNode_SteamVRInputAnimPose</scope><name>HandSkeleton</name></member>
+      <member refid="struct_f_anim_node___steam_v_r_input_anim_pose_1a2fd82d5d2da1303cc5b01bd81383ccc9" prot="public" virt="virtual"><scope>FAnimNode_SteamVRInputAnimPose</scope><name>Initialize_AnyThread</name></member>
+      <member refid="struct_f_anim_node___steam_v_r_input_anim_pose_1a8f01bb75bf55244170c1a2d7079bf8df" prot="public" virt="non-virtual"><scope>FAnimNode_SteamVRInputAnimPose</scope><name>Mirror</name></member>
+      <member refid="struct_f_anim_node___steam_v_r_input_anim_pose_1a4235f27589e9e9f0e59768fbc1f52157" prot="public" virt="non-virtual"><scope>FAnimNode_SteamVRInputAnimPose</scope><name>MotionRange</name></member>
+      <member refid="struct_f_anim_node___steam_v_r_input_anim_pose_1a17f9bca782880c761d84b00ffd6a033d" prot="public" virt="non-virtual"><scope>FAnimNode_SteamVRInputAnimPose</scope><name>PoseUE4HandSkeleton</name></member>
+      <member refid="struct_f_anim_node___steam_v_r_input_anim_pose_1a96bfa7ad540b817a0614c9619e2e33cb" prot="public" virt="non-virtual"><scope>FAnimNode_SteamVRInputAnimPose</scope><name>SteamVRSkeletalTransform</name></member>
+      <member refid="struct_f_anim_node___steam_v_r_input_anim_pose_1af851c36aabd453c99ab7d0e8ca40e75f" prot="public" virt="virtual"><scope>FAnimNode_SteamVRInputAnimPose</scope><name>Update_AnyThread</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

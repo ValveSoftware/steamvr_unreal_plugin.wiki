@@ -1,0 +1,301 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="namespace_knuckles_controller_key_names" kind="namespace" language="C++">
+    <compoundname>KnucklesControllerKeyNames</compoundname>
+      <sectiondef kind="func">
+      <memberdef kind="function" id="_steam_v_r_knuckles_keys_8h_1ae9f2d066b905fd34aedb7e9776221041" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FGamepadKeyNames::Type</type>
+        <definition>const FGamepadKeyNames::Type KnucklesControllerKeyNames::SteamVR_Knuckles_Left_Finger_Index_Curl</definition>
+        <argsstring>(&quot;Knuckles_Left_Finger_Index_Curl&quot;)</argsstring>
+        <name>SteamVR_Knuckles_Left_Finger_Index_Curl</name>
+        <param>
+          <type>&quot;Knuckles_Left_Finger_Index_Curl&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRKnucklesKeys.h" line="37" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_knuckles_keys_8h_1acdd057ea974e247e8257fbf6acd3f7c7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FGamepadKeyNames::Type</type>
+        <definition>const FGamepadKeyNames::Type KnucklesControllerKeyNames::SteamVR_Knuckles_Right_Finger_Index_Curl</definition>
+        <argsstring>(&quot;Knuckles_Right_Finger_Index_Curl&quot;)</argsstring>
+        <name>SteamVR_Knuckles_Right_Finger_Index_Curl</name>
+        <param>
+          <type>&quot;Knuckles_Right_Finger_Index_Curl&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRKnucklesKeys.h" line="38" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_knuckles_keys_8h_1a2acddf9b090aaa584d82c9842a098b74" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FGamepadKeyNames::Type</type>
+        <definition>const FGamepadKeyNames::Type KnucklesControllerKeyNames::SteamVR_Knuckles_Left_Finger_Middle_Curl</definition>
+        <argsstring>(&quot;Knuckles_Left_Finger_Middle_Curl&quot;)</argsstring>
+        <name>SteamVR_Knuckles_Left_Finger_Middle_Curl</name>
+        <param>
+          <type>&quot;Knuckles_Left_Finger_Middle_Curl&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRKnucklesKeys.h" line="40" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_knuckles_keys_8h_1a6258b8c135d11e8cba3e2cb6746420f4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FGamepadKeyNames::Type</type>
+        <definition>const FGamepadKeyNames::Type KnucklesControllerKeyNames::SteamVR_Knuckles_Right_Finger_Middle_Curl</definition>
+        <argsstring>(&quot;Knuckles_Right_Finger_Middle_Curl&quot;)</argsstring>
+        <name>SteamVR_Knuckles_Right_Finger_Middle_Curl</name>
+        <param>
+          <type>&quot;Knuckles_Right_Finger_Middle_Curl&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRKnucklesKeys.h" line="41" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_knuckles_keys_8h_1aada037532c94790ca71571aa57783cf0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FGamepadKeyNames::Type</type>
+        <definition>const FGamepadKeyNames::Type KnucklesControllerKeyNames::SteamVR_Knuckles_Left_Finger_Ring_Curl</definition>
+        <argsstring>(&quot;Knuckles_Left_Finger_Ring_Curl&quot;)</argsstring>
+        <name>SteamVR_Knuckles_Left_Finger_Ring_Curl</name>
+        <param>
+          <type>&quot;Knuckles_Left_Finger_Ring_Curl&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRKnucklesKeys.h" line="43" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_knuckles_keys_8h_1a783e305f5b9362963c4dd2a5d02b9620" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FGamepadKeyNames::Type</type>
+        <definition>const FGamepadKeyNames::Type KnucklesControllerKeyNames::SteamVR_Knuckles_Right_Finger_Ring_Curl</definition>
+        <argsstring>(&quot;Knuckles_Right_Finger_Ring_Curl&quot;)</argsstring>
+        <name>SteamVR_Knuckles_Right_Finger_Ring_Curl</name>
+        <param>
+          <type>&quot;Knuckles_Right_Finger_Ring_Curl&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRKnucklesKeys.h" line="44" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_knuckles_keys_8h_1ace1e22aa27eb1feb339ce6f2c76ce7d4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FGamepadKeyNames::Type</type>
+        <definition>const FGamepadKeyNames::Type KnucklesControllerKeyNames::SteamVR_Knuckles_Left_Finger_Pinky_Curl</definition>
+        <argsstring>(&quot;Knuckles_Left_Finger_Pinky_Curl&quot;)</argsstring>
+        <name>SteamVR_Knuckles_Left_Finger_Pinky_Curl</name>
+        <param>
+          <type>&quot;Knuckles_Left_Finger_Pinky_Curl&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRKnucklesKeys.h" line="46" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_knuckles_keys_8h_1a610eb17301fed32bb4e552124438e73c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FGamepadKeyNames::Type</type>
+        <definition>const FGamepadKeyNames::Type KnucklesControllerKeyNames::SteamVR_Knuckles_Right_Finger_Pinky_Curl</definition>
+        <argsstring>(&quot;Knuckles_Right_Finger_Pinky_Curl&quot;)</argsstring>
+        <name>SteamVR_Knuckles_Right_Finger_Pinky_Curl</name>
+        <param>
+          <type>&quot;Knuckles_Right_Finger_Pinky_Curl&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRKnucklesKeys.h" line="47" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_knuckles_keys_8h_1a6a9dd41bd4957396f167161d55f81438" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FGamepadKeyNames::Type</type>
+        <definition>const FGamepadKeyNames::Type KnucklesControllerKeyNames::SteamVR_Knuckles_Left_Finger_Thumb_Curl</definition>
+        <argsstring>(&quot;Knuckles_Left_Finger_Thumb_Curl&quot;)</argsstring>
+        <name>SteamVR_Knuckles_Left_Finger_Thumb_Curl</name>
+        <param>
+          <type>&quot;Knuckles_Left_Finger_Thumb_Curl&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRKnucklesKeys.h" line="49" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_knuckles_keys_8h_1a3d55b3a080ff8d3127702591ef32a328" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FGamepadKeyNames::Type</type>
+        <definition>const FGamepadKeyNames::Type KnucklesControllerKeyNames::SteamVR_Knuckles_Right_Finger_Thumb_Curl</definition>
+        <argsstring>(&quot;Knuckles_Right_Finger_Thumb_Curl&quot;)</argsstring>
+        <name>SteamVR_Knuckles_Right_Finger_Thumb_Curl</name>
+        <param>
+          <type>&quot;Knuckles_Right_Finger_Thumb_Curl&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRKnucklesKeys.h" line="50" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_knuckles_keys_8h_1af329dbbe23d82e521516f71b8877bead" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FGamepadKeyNames::Type</type>
+        <definition>const FGamepadKeyNames::Type KnucklesControllerKeyNames::SteamVR_Knuckles_Left_Finger_ThumbIndex_Splay</definition>
+        <argsstring>(&quot;Knuckles_Left_Finger_ThumbIndex_Splay&quot;)</argsstring>
+        <name>SteamVR_Knuckles_Left_Finger_ThumbIndex_Splay</name>
+        <param>
+          <type>&quot;Knuckles_Left_Finger_ThumbIndex_Splay&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRKnucklesKeys.h" line="53" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_knuckles_keys_8h_1ae0ad9c4325f75993168869cac8d2870f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FGamepadKeyNames::Type</type>
+        <definition>const FGamepadKeyNames::Type KnucklesControllerKeyNames::SteamVR_Knuckles_Right_Finger_ThumbIndex_Splay</definition>
+        <argsstring>(&quot;Knuckles_Right_Finger_ThumbIndex_Splay&quot;)</argsstring>
+        <name>SteamVR_Knuckles_Right_Finger_ThumbIndex_Splay</name>
+        <param>
+          <type>&quot;Knuckles_Right_Finger_ThumbIndex_Splay&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRKnucklesKeys.h" line="54" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_knuckles_keys_8h_1a6752faaa53900cc91700bb36f5d32c2b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FGamepadKeyNames::Type</type>
+        <definition>const FGamepadKeyNames::Type KnucklesControllerKeyNames::SteamVR_Knuckles_Left_Finger_IndexMiddle_Splay</definition>
+        <argsstring>(&quot;Knuckles_Left_Finger_IndexMiddle_Splay&quot;)</argsstring>
+        <name>SteamVR_Knuckles_Left_Finger_IndexMiddle_Splay</name>
+        <param>
+          <type>&quot;Knuckles_Left_Finger_IndexMiddle_Splay&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRKnucklesKeys.h" line="56" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_knuckles_keys_8h_1aafb940e0f12a6cc2be2b1364773141fe" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FGamepadKeyNames::Type</type>
+        <definition>const FGamepadKeyNames::Type KnucklesControllerKeyNames::SteamVR_Knuckles_Right_Finger_IndexMiddle_Splay</definition>
+        <argsstring>(&quot;Knuckles_Right_Finger_IndexMiddle_Splay&quot;)</argsstring>
+        <name>SteamVR_Knuckles_Right_Finger_IndexMiddle_Splay</name>
+        <param>
+          <type>&quot;Knuckles_Right_Finger_IndexMiddle_Splay&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRKnucklesKeys.h" line="57" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_knuckles_keys_8h_1a0a5dece59c02148181b7e6b86f3e645f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FGamepadKeyNames::Type</type>
+        <definition>const FGamepadKeyNames::Type KnucklesControllerKeyNames::SteamVR_Knuckles_Left_Finger_MiddleRing_Splay</definition>
+        <argsstring>(&quot;Knuckles_Left_Finger_MiddleRing_Splay&quot;)</argsstring>
+        <name>SteamVR_Knuckles_Left_Finger_MiddleRing_Splay</name>
+        <param>
+          <type>&quot;Knuckles_Left_Finger_MiddleRing_Splay&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRKnucklesKeys.h" line="59" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_knuckles_keys_8h_1a805f25d39f0060c1367cb77f3bc95bab" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FGamepadKeyNames::Type</type>
+        <definition>const FGamepadKeyNames::Type KnucklesControllerKeyNames::SteamVR_Knuckles_Right_Finger_MiddleRing_Splay</definition>
+        <argsstring>(&quot;Knuckles_Right_Finger_MiddleRing_Splay&quot;)</argsstring>
+        <name>SteamVR_Knuckles_Right_Finger_MiddleRing_Splay</name>
+        <param>
+          <type>&quot;Knuckles_Right_Finger_MiddleRing_Splay&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRKnucklesKeys.h" line="60" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_knuckles_keys_8h_1ab5e76e0590c4957b7908e9f66ddc2803" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FGamepadKeyNames::Type</type>
+        <definition>const FGamepadKeyNames::Type KnucklesControllerKeyNames::SteamVR_Knuckles_Left_Finger_RingPinky_Splay</definition>
+        <argsstring>(&quot;Knuckles_Left_Finger_RingPinky_Splay&quot;)</argsstring>
+        <name>SteamVR_Knuckles_Left_Finger_RingPinky_Splay</name>
+        <param>
+          <type>&quot;Knuckles_Left_Finger_RingPinky_Splay&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRKnucklesKeys.h" line="62" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_knuckles_keys_8h_1abea22c4ea63b79dd9cba1f3f091c7718" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FGamepadKeyNames::Type</type>
+        <definition>const FGamepadKeyNames::Type KnucklesControllerKeyNames::SteamVR_Knuckles_Right_Finger_RingPinky_Splay</definition>
+        <argsstring>(&quot;Knuckles_Right_Finger_RingPinky_Splay&quot;)</argsstring>
+        <name>SteamVR_Knuckles_Right_Finger_RingPinky_Splay</name>
+        <param>
+          <type>&quot;Knuckles_Right_Finger_RingPinky_Splay&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRKnucklesKeys.h" line="63" column="1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRKnucklesKeys.h" line="35" column="1"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,487 @@
+.TH "FSteamVRInputDevice" 3 "Fri Jun 7 2019" "SteamVR Input Plugin" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+FSteamVRInputDevice
+.SH SYNOPSIS
+.br
+.PP
+.PP
+Inherits IInputDevice, IMotionController, and IHapticDevice\&.
+.SS "Classes"
+
+.in +1c
+.ti -1c
+.RI "struct \fBFInputDeviceState\fP"
+.br
+.in -1c
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "\fBFSteamVRInputDevice\fP (const TSharedRef< FGenericApplicationMessageHandler > &InMessageHandler)"
+.br
+.ti -1c
+.RI "virtual void \fBTick\fP (float DeltaTime) override"
+.br
+.ti -1c
+.RI "virtual void \fBSendControllerEvents\fP () override"
+.br
+.ti -1c
+.RI "virtual void \fBSetMessageHandler\fP (const TSharedRef< FGenericApplicationMessageHandler > &InMessageHandler) override"
+.br
+.ti -1c
+.RI "virtual void \fBSetChannelValue\fP (int32 ControllerId, FForceFeedbackChannelType ChannelType, float Value) override"
+.br
+.ti -1c
+.RI "virtual void \fBSetChannelValues\fP (int32 ControllerId, const FForceFeedbackValues &values) override"
+.br
+.ti -1c
+.RI "virtual bool \fBExec\fP (UWorld *InWorld, const TCHAR *Cmd, FOutputDevice &Ar) override"
+.br
+.ti -1c
+.RI "virtual bool \fBGetControllerOrientationAndPosition\fP (const int32 ControllerIndex, const FName MotionSource, FRotator &OutOrientation, FVector &OutPosition, float WorldToMetersScale) const"
+.br
+.ti -1c
+.RI "virtual ETrackingStatus \fBGetControllerTrackingStatus\fP (const int32 ControllerIndex, const FName MotionSource) const"
+.br
+.ti -1c
+.RI "virtual void \fBEnumerateSources\fP (TArray< FMotionControllerSource > &SourcesOut) const"
+.br
+.ti -1c
+.RI "virtual float \fBGetCustomParameterValue\fP (const FName MotionSource, FName ParameterName, bool &bValueFound) const"
+.br
+.ti -1c
+.RI "virtual FName \fBGetMotionControllerDeviceTypeName\fP () const override"
+.br
+.ti -1c
+.RI "IHapticDevice * \fBGetHapticDevice\fP () override"
+.br
+.ti -1c
+.RI "virtual void \fBSetHapticFeedbackValues\fP (int32 ControllerId, int32 Hand, const FHapticFeedbackValues &Values) override"
+.br
+.ti -1c
+.RI "virtual void \fBGetHapticFrequencyRange\fP (float &MinFrequency, float &MaxFrequency) const override"
+.br
+.ti -1c
+.RI "virtual float \fBGetHapticAmplitudeScale\fP () const override"
+.br
+.ti -1c
+.RI "void \fBInitSteamVRSystem\fP ()"
+.br
+.ti -1c
+.RI "bool \fBGetSkeletalData\fP (bool bLeftHand, bool bMirror, EVRSkeletalMotionRange MotionRange, FTransform *OutBoneTransform, int32 OutBoneTransformCount)"
+.br
+.ti -1c
+.RI "void \fBGetLeftHandPoseData\fP (FVector &Position, FRotator &Orientation, FVector &AngularVelocity, FVector &Velocity)"
+.br
+.ti -1c
+.RI "void \fBGetRightHandPoseData\fP (FVector &Position, FRotator &Orientation, FVector &AngularVelocity, FVector &Velocity)"
+.br
+.ti -1c
+.RI "void \fBGetUETransform\fP (InputPoseActionData_t PoseData, FVector &OutPosition, FRotator &OutOrientation)"
+.br
+.ti -1c
+.RI "void \fBGetControllerFidelity\fP ()"
+.br
+.in -1c
+.SS "Public Attributes"
+
+.in +1c
+.ti -1c
+.RI "bool \fBbCurlsAndSplaysEnabled_L\fP = true"
+.br
+.ti -1c
+.RI "bool \fBbCurlsAndSplaysEnabled_R\fP = true"
+.br
+.ti -1c
+.RI "int32 \fBNumControllersMapped\fP"
+.br
+.ti -1c
+.RI "int32 \fBNumTrackersMapped\fP"
+.br
+.ti -1c
+.RI "int32 \fBDeviceToControllerMap\fP [k_unMaxTrackedDeviceCount]"
+.br
+.ti -1c
+.RI "int32 \fBUnrealControllerIdAndHandToDeviceIdMap\fP [SteamVRInputDeviceConstants::MaxUnrealControllers][k_unMaxTrackedDeviceCount]"
+.br
+.ti -1c
+.RI "int32 \fBMaxUEHandCount\fP [CONTROLLERS_PER_PLAYER]"
+.br
+.ti -1c
+.RI "\fBFInputDeviceState\fP \fBControllerStates\fP [SteamVRInputDeviceConstants::MaxControllers]"
+.br
+.ti -1c
+.RI "TArray< \fBFSteamVRInputAction\fP > \fBActions\fP"
+.br
+.ti -1c
+.RI "TArray< \fBFSteamVRInputAction\fP > \fBActionEvents\fP"
+.br
+.ti -1c
+.RI "TArray< \fBFControllerType\fP > \fBControllerTypes\fP"
+.br
+.ti -1c
+.RI "VRActionSetHandle_t \fBMainActionSet\fP"
+.br
+.ti -1c
+.RI "VRActionHandle_t \fBVRControllerHandleLeft\fP"
+.br
+.ti -1c
+.RI "VRActionHandle_t \fBVRControllerHandleRight\fP"
+.br
+.ti -1c
+.RI "VRActionHandle_t \fBVRSpecial1\fP"
+.br
+.ti -1c
+.RI "VRActionHandle_t \fBVRSpecial2\fP"
+.br
+.ti -1c
+.RI "VRActionHandle_t \fBVRSpecial3\fP"
+.br
+.ti -1c
+.RI "VRActionHandle_t \fBVRSpecial4\fP"
+.br
+.ti -1c
+.RI "VRActionHandle_t \fBVRSpecial5\fP"
+.br
+.ti -1c
+.RI "VRActionHandle_t \fBVRSpecial6\fP"
+.br
+.ti -1c
+.RI "VRActionHandle_t \fBVRSpecial7\fP"
+.br
+.ti -1c
+.RI "VRActionHandle_t \fBVRSpecial8\fP"
+.br
+.ti -1c
+.RI "VRActionHandle_t \fBVRSkeletalHandleLeft\fP"
+.br
+.ti -1c
+.RI "VRActionHandle_t \fBVRSkeletalHandleRight\fP"
+.br
+.ti -1c
+.RI "VRActionHandle_t \fBVRVibrationLeft\fP"
+.br
+.ti -1c
+.RI "VRActionHandle_t \fBVRVibrationRight\fP"
+.br
+.ti -1c
+.RI "VRSkeletalSummaryData_t \fBVRSkeletalSummaryDataLeft\fP"
+.br
+.ti -1c
+.RI "VRSkeletalSummaryData_t \fBVRSkeletalSummaryDataRight\fP"
+.br
+.ti -1c
+.RI "EVRInputError \fBLastInputError\fP = VRInputError_None"
+.br
+.ti -1c
+.RI "float \fBInitialButtonRepeatDelay\fP"
+.br
+.ti -1c
+.RI "float \fBButtonRepeatDelay\fP"
+.br
+.ti -1c
+.RI "FGamepadKeyNames::Type \fBButtons\fP [k_unMaxTrackedDeviceCount][ESteamVRInputButton::TotalButtonCount]"
+.br
+.ti -1c
+.RI "FString \fBGameFileName\fP"
+.br
+.ti -1c
+.RI "FString \fBGameProjectName\fP"
+.br
+.ti -1c
+.RI "FString \fBGameProjectVersion\fP"
+.br
+.ti -1c
+.RI "FString \fBEditorAppKey\fP"
+.br
+.ti -1c
+.RI "bool \fBbIsSkeletalControllerLeftPresent\fP = false"
+.br
+.ti -1c
+.RI "bool \fBbIsSkeletalControllerRightPresent\fP = false"
+.br
+.ti -1c
+.RI "bool \fBbUseSkeletonPose\fP = false"
+.br
+.ti -1c
+.RI "float \fBGlobalPredictedSecondsFromNow\fP = \-9999\&.f"
+.br
+.ti -1c
+.RI "EVRSkeletalTrackingLevel \fBLeftControllerFidelity\fP"
+.br
+.ti -1c
+.RI "EVRSkeletalTrackingLevel \fBRightControllerFidelity\fP"
+.br
+.ti -1c
+.RI "int32 \fBDeviceSignature\fP = 0"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Definition at line 46 of file SteamVRInputDevice\&.h\&.
+.SH "Member Function Documentation"
+.PP 
+.SS "void FSteamVRInputDevice::GetControllerFidelity ()"
+Retrieve skeletal tracking level for all controllers 
+.PP
+Definition at line 959 of file SteamVRInputDevice\&.cpp\&.
+.SS "void FSteamVRInputDevice::GetLeftHandPoseData (FVector & Position, FRotator & Orientation, FVector & AngularVelocity, FVector & Velocity)"
+Retrieve the left hand pose information - position, orientation and velocities 
+.PP
+\fBReturns:\fP
+.RS 4
+Position - Translation from the pose data matrix in UE coordinates 
+.PP
+Orientation - Orientation derived from the pose data matrix in UE coordinates 
+.PP
+AngularVelocity - The angular velocity of the hand this frame 
+.PP
+Velocity - The velocity of the hand this frame 
+.RE
+.PP
+
+.PP
+Definition at line 1030 of file SteamVRInputDevice\&.cpp\&.
+.SS "void FSteamVRInputDevice::GetRightHandPoseData (FVector & Position, FRotator & Orientation, FVector & AngularVelocity, FVector & Velocity)"
+Retrieve the right hand pose information - position, orientation and velocities 
+.PP
+\fBReturns:\fP
+.RS 4
+Position - Translation from the pose data matrix in UE coordinates 
+.PP
+Orientation - Orientation derived from the pose data matrix in UE coordinates 
+.PP
+AngularVelocity - The angular velocity of the hand this frame 
+.PP
+Velocity - The velocity of the hand this frame 
+.RE
+.PP
+
+.PP
+Definition at line 1066 of file SteamVRInputDevice\&.cpp\&.
+.SS "bool FSteamVRInputDevice::GetSkeletalData (bool bLeftHand, bool bMirror, EVRSkeletalMotionRange MotionRange, FTransform * OutBoneTransform, int32 OutBoneTransformCount)"
+Retrieve the skeletal input from SteamVR 
+.PP
+\fBParameters:\fP
+.RS 4
+\fIbLeftHand\fP - Whether or not retrieve values for the Left Hand instead of the Right Hand 
+.br
+\fIbMirror\fP - Will mirror the pose read from SteamVR to fit the skeleton of the opposite hand 
+.br
+\fIMotionRange\fP - Whether to retrieve skeletal anim values with or without controllers 
+.br
+\fIOutBoneTransform\fP - The transform for each bone as defined in the SteamVR Skeleton 
+.br
+\fIOutBoneTransformCount\fP - The number of bones in the SteamVR Skeleton as reported by the SteamVR Input system 
+.RE
+.PP
+\fBReturns:\fP
+.RS 4
+Whether or not we successfully retrieved the transform values 
+.RE
+.PP
+
+.PP
+Definition at line 263 of file SteamVRInputDevice\&.cpp\&.
+.SS "void FSteamVRInputDevice::GetUETransform (InputPoseActionData_t PoseData, FVector & OutPosition, FRotator & OutOrientation)"
+Calculate the UE equivalent orientation and position from a SteamVR PoseData matrix 
+.PP
+\fBParameters:\fP
+.RS 4
+\fIPoseData\fP - The pose data returned by SteamVR 
+.RE
+.PP
+\fBReturns:\fP
+.RS 4
+OutPosition - Translation from the pose data 
+.PP
+OutOrientation - Orientation from the pose data 
+.RE
+.PP
+
+.PP
+Definition at line 1102 of file SteamVRInputDevice\&.cpp\&.
+.SS "void FSteamVRInputDevice::InitSteamVRSystem ()"
+Initialize the SteamVR System\&. Will cause a reconnect if one is already active 
+.PP
+Definition at line 136 of file SteamVRInputDevice\&.cpp\&.
+.SH "Member Data Documentation"
+.PP 
+.SS "TArray<\fBFSteamVRInputAction\fP> FSteamVRInputDevice::ActionEvents"
+Holds the actions that will be handled by the SteamVR Input System 
+.PP
+Definition at line 183 of file SteamVRInputDevice\&.h\&.
+.SS "TArray<\fBFSteamVRInputAction\fP> FSteamVRInputDevice::Actions"
+Holds the actions that will be handled by the SteamVR Input System 
+.PP
+Definition at line 180 of file SteamVRInputDevice\&.h\&.
+.SS "bool FSteamVRInputDevice::bCurlsAndSplaysEnabled_L = true"
+Whether or not Curls and Splay values for the LEFT HAND are fed to the game every frame 
+.PP
+Definition at line 132 of file SteamVRInputDevice\&.h\&.
+.SS "bool FSteamVRInputDevice::bCurlsAndSplaysEnabled_R = true"
+Whether or not Curls and Splay values for the RIGHT HAND are fed to the game every frame 
+.PP
+Definition at line 135 of file SteamVRInputDevice\&.h\&.
+.SS "bool FSteamVRInputDevice::bIsSkeletalControllerLeftPresent = false"
+Whether or not skeletal input is supported and present in the controller in the player's left hand 
+.PP
+Definition at line 264 of file SteamVRInputDevice\&.h\&.
+.SS "bool FSteamVRInputDevice::bIsSkeletalControllerRightPresent = false"
+Whether or not skeletal input is supported and present in the controller in the player's right hand 
+.PP
+Definition at line 267 of file SteamVRInputDevice\&.h\&.
+.SS "bool FSteamVRInputDevice::bUseSkeletonPose = false"
+Whether to use the Skeleton Pose for the Orientation and Position of the motion controller 
+.PP
+Definition at line 270 of file SteamVRInputDevice\&.h\&.
+.SS "float FSteamVRInputDevice::ButtonRepeatDelay"
+Delay that will be applied to detect button press repeats 
+.PP
+Definition at line 246 of file SteamVRInputDevice\&.h\&.
+.SS "FGamepadKeyNames::Type FSteamVRInputDevice::Buttons[k_unMaxTrackedDeviceCount][ESteamVRInputButton::TotalButtonCount]"
+Mapping of buttons and controllers 
+.PP
+Definition at line 249 of file SteamVRInputDevice\&.h\&.
+.SS "\fBFInputDeviceState\fP FSteamVRInputDevice::ControllerStates[SteamVRInputDeviceConstants::MaxControllers]"
+Current input values of the active player controllers 
+.PP
+Definition at line 177 of file SteamVRInputDevice\&.h\&.
+.SS "TArray<\fBFControllerType\fP> FSteamVRInputDevice::ControllerTypes"
+A list of supported controller types that Controller Binding files will be generated for 
+.PP
+Definition at line 186 of file SteamVRInputDevice\&.h\&.
+.SS "int32 FSteamVRInputDevice::DeviceSignature = 0"
+Device identifier used to check for class validity 
+.PP
+Definition at line 285 of file SteamVRInputDevice\&.h\&.
+.SS "int32 FSteamVRInputDevice::DeviceToControllerMap[k_unMaxTrackedDeviceCount]"
+
+.PP
+Definition at line 144 of file SteamVRInputDevice\&.h\&.
+.SS "FString FSteamVRInputDevice::EditorAppKey"
+The unique app key used by SteamVR to distinguish an Editor Session 
+.PP
+Definition at line 261 of file SteamVRInputDevice\&.h\&.
+.SS "FString FSteamVRInputDevice::GameFileName"
+The filename for this project 
+.PP
+Definition at line 252 of file SteamVRInputDevice\&.h\&.
+.SS "FString FSteamVRInputDevice::GameProjectName"
+The name of the project as defined in the Project Settings' Title field 
+.PP
+Definition at line 255 of file SteamVRInputDevice\&.h\&.
+.SS "FString FSteamVRInputDevice::GameProjectVersion"
+The version of this project as defined in the Project Settings' Version field 
+.PP
+Definition at line 258 of file SteamVRInputDevice\&.h\&.
+.SS "float FSteamVRInputDevice::GlobalPredictedSecondsFromNow = \-9999\&.f"
+The PredictedSecondsFromNow parameter for calls to Get Pose Action A value of -9999\&.f will trigger a GetPoseActionDataForNextFrame, otherwise a GetPoseActionRelativeToNow will be called 
+.PP
+Definition at line 276 of file SteamVRInputDevice\&.h\&.
+.SS "float FSteamVRInputDevice::InitialButtonRepeatDelay"
+Delay that will be applied for buttons 
+.PP
+Definition at line 243 of file SteamVRInputDevice\&.h\&.
+.SS "EVRInputError FSteamVRInputDevice::LastInputError = VRInputError_None"
+The last input error that was encountered\&. Used for preventing spamming the output log 
+.PP
+Definition at line 240 of file SteamVRInputDevice\&.h\&.
+.SS "EVRSkeletalTrackingLevel FSteamVRInputDevice::LeftControllerFidelity"
+The skeletal tracking level for the controller in the player's left hand 
+.PP
+Definition at line 279 of file SteamVRInputDevice\&.h\&.
+.SS "VRActionSetHandle_t FSteamVRInputDevice::MainActionSet"
+The handle to the action set that will be used in generating the Action Manifest and Controller Bindings 
+.PP
+Definition at line 189 of file SteamVRInputDevice\&.h\&.
+.SS "int32 FSteamVRInputDevice::MaxUEHandCount[CONTROLLERS_PER_PLAYER]"
+
+.PP
+Definition at line 150 of file SteamVRInputDevice\&.h\&.
+.SS "int32 FSteamVRInputDevice::NumControllersMapped"
+
+.PP
+Definition at line 138 of file SteamVRInputDevice\&.h\&.
+.SS "int32 FSteamVRInputDevice::NumTrackersMapped"
+
+.PP
+Definition at line 141 of file SteamVRInputDevice\&.h\&.
+.SS "EVRSkeletalTrackingLevel FSteamVRInputDevice::RightControllerFidelity"
+The skeletal tracking level for the controller in the player's right hand 
+.PP
+Definition at line 282 of file SteamVRInputDevice\&.h\&.
+.SS "int32 FSteamVRInputDevice::UnrealControllerIdAndHandToDeviceIdMap[SteamVRInputDeviceConstants::MaxUnrealControllers][k_unMaxTrackedDeviceCount]"
+
+.PP
+Definition at line 147 of file SteamVRInputDevice\&.h\&.
+.SS "VRActionHandle_t FSteamVRInputDevice::VRControllerHandleLeft"
+The raw pose handle for the left controller 
+.PP
+Definition at line 192 of file SteamVRInputDevice\&.h\&.
+.SS "VRActionHandle_t FSteamVRInputDevice::VRControllerHandleRight"
+The raw pose handle for the right controller 
+.PP
+Definition at line 195 of file SteamVRInputDevice\&.h\&.
+.SS "VRActionHandle_t FSteamVRInputDevice::VRSkeletalHandleLeft"
+The handle for the skeletal input of the left hand 
+.PP
+Definition at line 222 of file SteamVRInputDevice\&.h\&.
+.SS "VRActionHandle_t FSteamVRInputDevice::VRSkeletalHandleRight"
+The handle for the skeletal input of the right hand 
+.PP
+Definition at line 225 of file SteamVRInputDevice\&.h\&.
+.SS "VRSkeletalSummaryData_t FSteamVRInputDevice::VRSkeletalSummaryDataLeft"
+Current skeletal summary input values of the left hand 
+.PP
+Definition at line 234 of file SteamVRInputDevice\&.h\&.
+.SS "VRSkeletalSummaryData_t FSteamVRInputDevice::VRSkeletalSummaryDataRight"
+Current skeletal summary input values of the right hand 
+.PP
+Definition at line 237 of file SteamVRInputDevice\&.h\&.
+.SS "VRActionHandle_t FSteamVRInputDevice::VRSpecial1"
+The tracker pose tagged as Special1 in UE 
+.PP
+Definition at line 198 of file SteamVRInputDevice\&.h\&.
+.SS "VRActionHandle_t FSteamVRInputDevice::VRSpecial2"
+The tracker pose tagged as Special2 in UE 
+.PP
+Definition at line 201 of file SteamVRInputDevice\&.h\&.
+.SS "VRActionHandle_t FSteamVRInputDevice::VRSpecial3"
+The tracker pose tagged as Special3 in UE 
+.PP
+Definition at line 204 of file SteamVRInputDevice\&.h\&.
+.SS "VRActionHandle_t FSteamVRInputDevice::VRSpecial4"
+The tracker pose tagged as Special4 in UE 
+.PP
+Definition at line 207 of file SteamVRInputDevice\&.h\&.
+.SS "VRActionHandle_t FSteamVRInputDevice::VRSpecial5"
+The tracker pose tagged as Special5 in UE 
+.PP
+Definition at line 210 of file SteamVRInputDevice\&.h\&.
+.SS "VRActionHandle_t FSteamVRInputDevice::VRSpecial6"
+The tracker pose tagged as Special6 in UE 
+.PP
+Definition at line 213 of file SteamVRInputDevice\&.h\&.
+.SS "VRActionHandle_t FSteamVRInputDevice::VRSpecial7"
+The tracker pose tagged as Special7 in UE 
+.PP
+Definition at line 216 of file SteamVRInputDevice\&.h\&.
+.SS "VRActionHandle_t FSteamVRInputDevice::VRSpecial8"
+The tracker pose tagged as Special8 in UE 
+.PP
+Definition at line 219 of file SteamVRInputDevice\&.h\&.
+.SS "VRActionHandle_t FSteamVRInputDevice::VRVibrationLeft"
+The handle for the vibration of the right hand 
+.PP
+Definition at line 228 of file SteamVRInputDevice\&.h\&.
+.SS "VRActionHandle_t FSteamVRInputDevice::VRVibrationRight"
+The handle for the vibration of the right hand 
+.PP
+Definition at line 231 of file SteamVRInputDevice\&.h\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for SteamVR Input Plugin from the source code\&.

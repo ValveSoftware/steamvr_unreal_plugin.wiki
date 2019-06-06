@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="struct_f_controller_type" kind="struct" language="C++" prot="public">
+    <compoundname>FControllerType</compoundname>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="struct_f_controller_type_1a6d75c6a123ed32e3ae8bfaa935376606" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FControllerType::bIsGenerated</definition>
+        <argsstring></argsstring>
+        <name>bIsGenerated</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="233" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="233" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_controller_type_1a4d4c1d48f3786efb0783c7b787eb1646" prot="public" static="no" mutable="no">
+        <type>FName</type>
+        <definition>FName FControllerType::Name</definition>
+        <argsstring></argsstring>
+        <name>Name</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="234" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="234" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_controller_type_1a9424aaf08a6eda092f9224bec076017e" prot="public" static="no" mutable="no">
+        <type>FString</type>
+        <definition>FString FControllerType::Description</definition>
+        <argsstring></argsstring>
+        <name>Description</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="235" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="235" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_controller_type_1a8e32a71719504ebf405770b5028e27bc" prot="public" static="no" mutable="no">
+        <type>FString</type>
+        <definition>FString FControllerType::KeyEquivalent</definition>
+        <argsstring></argsstring>
+        <name>KeyEquivalent</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="236" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="236" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_controller_type_1a59812bcd104fdff5ba069cdc224a6b2e" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FControllerType::bIsActive</definition>
+        <argsstring></argsstring>
+        <name>bIsActive</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="237" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="237" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="public-func">
+      <memberdef kind="function" id="struct_f_controller_type_1a10aa3bc84608c8101120765d5212130a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>FControllerType::FControllerType</definition>
+        <argsstring>()</argsstring>
+        <name>FControllerType</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="239" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="239" bodyend="239"/>
+      </memberdef>
+      <memberdef kind="function" id="struct_f_controller_type_1ada93e8b24dab5a771810264f39912185" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>FControllerType::FControllerType</definition>
+        <argsstring>(const FName &amp;inName, const FString &amp;inDescription, const FString &amp;inKeyEquivalent)</argsstring>
+        <name>FControllerType</name>
+        <param>
+          <type>const FName &amp;</type>
+          <declname>inName</declname>
+        </param>
+        <param>
+          <type>const FString &amp;</type>
+          <declname>inDescription</declname>
+        </param>
+        <param>
+          <type>const FString &amp;</type>
+          <declname>inKeyEquivalent</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="240" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="240" bodyend="247"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="232" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="231" bodyend="248"/>
+    <listofallmembers>
+      <member refid="struct_f_controller_type_1a59812bcd104fdff5ba069cdc224a6b2e" prot="public" virt="non-virtual"><scope>FControllerType</scope><name>bIsActive</name></member>
+      <member refid="struct_f_controller_type_1a6d75c6a123ed32e3ae8bfaa935376606" prot="public" virt="non-virtual"><scope>FControllerType</scope><name>bIsGenerated</name></member>
+      <member refid="struct_f_controller_type_1a9424aaf08a6eda092f9224bec076017e" prot="public" virt="non-virtual"><scope>FControllerType</scope><name>Description</name></member>
+      <member refid="struct_f_controller_type_1a10aa3bc84608c8101120765d5212130a" prot="public" virt="non-virtual"><scope>FControllerType</scope><name>FControllerType</name></member>
+      <member refid="struct_f_controller_type_1ada93e8b24dab5a771810264f39912185" prot="public" virt="non-virtual"><scope>FControllerType</scope><name>FControllerType</name></member>
+      <member refid="struct_f_controller_type_1a8e32a71719504ebf405770b5028e27bc" prot="public" virt="non-virtual"><scope>FControllerType</scope><name>KeyEquivalent</name></member>
+      <member refid="struct_f_controller_type_1a4d4c1d48f3786efb0783c7b787eb1646" prot="public" virt="non-virtual"><scope>FControllerType</scope><name>Name</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

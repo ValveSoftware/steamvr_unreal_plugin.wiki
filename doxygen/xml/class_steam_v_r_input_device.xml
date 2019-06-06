@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="class_steam_v_r_input_device" kind="class" language="C#" prot="public">
+    <compoundname>SteamVRInputDevice</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">ModuleRules</basecompoundref>
+      <sectiondef kind="public-func">
+      <memberdef kind="function" id="class_steam_v_r_input_device_1a543464f34036c7c92e9c1d8a3b6340f1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>SteamVRInputDevice.SteamVRInputDevice</definition>
+        <argsstring>(ReadOnlyTargetRules Target)</argsstring>
+        <name>SteamVRInputDevice</name>
+        <param>
+          <type>ReadOnlyTargetRules</type>
+          <declname>Target</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/SteamVRInputDevice.Build.cs" line="6" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/SteamVRInputDevice.Build.cs" bodystart="6" bodyend="59"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="66">
+        <label>ModuleRules</label>
+      </node>
+      <node id="65">
+        <label>SteamVRInputDevice</label>
+        <link refid="class_steam_v_r_input_device"/>
+        <childnode refid="66" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="68">
+        <label>ModuleRules</label>
+      </node>
+      <node id="67">
+        <label>SteamVRInputDevice</label>
+        <link refid="class_steam_v_r_input_device"/>
+        <childnode refid="68" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/SteamVRInputDevice.Build.cs" line="5" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/SteamVRInputDevice.Build.cs" bodystart="4" bodyend="60"/>
+    <listofallmembers>
+      <member refid="class_steam_v_r_input_device_1a543464f34036c7c92e9c1d8a3b6340f1" prot="public" virt="non-virtual"><scope>SteamVRInputDevice</scope><name>SteamVRInputDevice</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

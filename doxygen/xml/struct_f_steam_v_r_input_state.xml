@@ -1,0 +1,339 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="struct_f_steam_v_r_input_state" kind="struct" language="C++" prot="public">
+    <compoundname>FSteamVRInputState</compoundname>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_state_1a57bb6cb0a915b5d5667880cb966eb9db" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputState::bIsAxis</definition>
+        <argsstring></argsstring>
+        <name>bIsAxis</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="401" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="401" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_state_1a69c406de0273c3d20e05eb125f0be5fa" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputState::bIsAxis2</definition>
+        <argsstring></argsstring>
+        <name>bIsAxis2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="402" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="402" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_state_1ad04ea76e628058f568008e0bd5c9c461" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputState::bIsAxis3</definition>
+        <argsstring></argsstring>
+        <name>bIsAxis3</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="403" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="403" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_state_1ab7e314e06b3cc0ead303c508be02af23" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputState::bIsTrigger</definition>
+        <argsstring></argsstring>
+        <name>bIsTrigger</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="404" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="404" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_state_1a7d59edaddaf6b7578fad65f0f9177bf6" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputState::bIsThumbstick</definition>
+        <argsstring></argsstring>
+        <name>bIsThumbstick</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="405" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="405" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_state_1a33ac416fd42ed35101ea13ad4f9eb606" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputState::bIsJoystick</definition>
+        <argsstring></argsstring>
+        <name>bIsJoystick</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="406" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="406" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_state_1addd13d02fe7664d99d90601243e701ac" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputState::bIsTrackpad</definition>
+        <argsstring></argsstring>
+        <name>bIsTrackpad</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="407" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="407" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_state_1acb5316e84bea07b281d6f49afeb23320" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputState::bIsDpadUp</definition>
+        <argsstring></argsstring>
+        <name>bIsDpadUp</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="408" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="408" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_state_1a02450f26e70a46802e0db71d125ed466" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputState::bIsDpadDown</definition>
+        <argsstring></argsstring>
+        <name>bIsDpadDown</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="409" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="409" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_state_1ae73a1159bd2931c27c501841a49eaa61" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputState::bIsDpadLeft</definition>
+        <argsstring></argsstring>
+        <name>bIsDpadLeft</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="410" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="410" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_state_1af29c9b8dfee82476d2d9503f21c567d1" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputState::bIsDpadRight</definition>
+        <argsstring></argsstring>
+        <name>bIsDpadRight</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="411" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="411" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_state_1a8a84ab66255dd0a2e943f2649fec427a" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputState::bIsGrip</definition>
+        <argsstring></argsstring>
+        <name>bIsGrip</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="412" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="412" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_state_1a02c9a1107b7e42a3913623747f95f737" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputState::bIsCapSense</definition>
+        <argsstring></argsstring>
+        <name>bIsCapSense</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="413" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="413" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_state_1ab47ffd0693842c6ce8bcd47d6b319245" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputState::bIsLeft</definition>
+        <argsstring></argsstring>
+        <name>bIsLeft</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="414" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="414" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_state_1a3642e7f8ae62b30e0bb49119caefae94" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputState::bIsFaceButton1</definition>
+        <argsstring></argsstring>
+        <name>bIsFaceButton1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="415" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="415" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_state_1a30bb4d448c636f7d1fd08238be7bc722" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputState::bIsFaceButton2</definition>
+        <argsstring></argsstring>
+        <name>bIsFaceButton2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="416" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="416" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_state_1ab1e593ad3a1fc59a92e7dc0ac292eb1c" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputState::bIsXButton</definition>
+        <argsstring></argsstring>
+        <name>bIsXButton</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="417" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="417" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_state_1ad7278dbc01d876ebebe2f1b9d5c719e7" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputState::bIsYButton</definition>
+        <argsstring></argsstring>
+        <name>bIsYButton</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="418" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="418" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_state_1af5f85b2e5b4f1dcb4bd2159e67eebfa6" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputState::bIsGripGrab</definition>
+        <argsstring></argsstring>
+        <name>bIsGripGrab</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="419" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="419" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_state_1a3cee46ef44cf190e52393eed23739746" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputState::bIsPinchGrab</definition>
+        <argsstring></argsstring>
+        <name>bIsPinchGrab</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="420" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="420" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_state_1a0bbb082397b4e417b386847f4a2bcd48" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputState::bIsPress</definition>
+        <argsstring></argsstring>
+        <name>bIsPress</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="421" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="421" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_state_1ac8d9b5aaad4ffa3efc26256fb449c811" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputState::bIsAppMenu</definition>
+        <argsstring></argsstring>
+        <name>bIsAppMenu</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="422" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="422" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="public-func">
+      <memberdef kind="function" id="struct_f_steam_v_r_input_state_1ab62976c4ded16e5f80e33ff5436ca3a8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>FSteamVRInputState::FSteamVRInputState</definition>
+        <argsstring>()</argsstring>
+        <name>FSteamVRInputState</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="424" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="424" bodyend="424"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="400" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="399" bodyend="425"/>
+    <listofallmembers>
+      <member refid="struct_f_steam_v_r_input_state_1ac8d9b5aaad4ffa3efc26256fb449c811" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>bIsAppMenu</name></member>
+      <member refid="struct_f_steam_v_r_input_state_1a57bb6cb0a915b5d5667880cb966eb9db" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>bIsAxis</name></member>
+      <member refid="struct_f_steam_v_r_input_state_1a69c406de0273c3d20e05eb125f0be5fa" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>bIsAxis2</name></member>
+      <member refid="struct_f_steam_v_r_input_state_1ad04ea76e628058f568008e0bd5c9c461" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>bIsAxis3</name></member>
+      <member refid="struct_f_steam_v_r_input_state_1a02c9a1107b7e42a3913623747f95f737" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>bIsCapSense</name></member>
+      <member refid="struct_f_steam_v_r_input_state_1a02450f26e70a46802e0db71d125ed466" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>bIsDpadDown</name></member>
+      <member refid="struct_f_steam_v_r_input_state_1ae73a1159bd2931c27c501841a49eaa61" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>bIsDpadLeft</name></member>
+      <member refid="struct_f_steam_v_r_input_state_1af29c9b8dfee82476d2d9503f21c567d1" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>bIsDpadRight</name></member>
+      <member refid="struct_f_steam_v_r_input_state_1acb5316e84bea07b281d6f49afeb23320" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>bIsDpadUp</name></member>
+      <member refid="struct_f_steam_v_r_input_state_1a3642e7f8ae62b30e0bb49119caefae94" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>bIsFaceButton1</name></member>
+      <member refid="struct_f_steam_v_r_input_state_1a30bb4d448c636f7d1fd08238be7bc722" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>bIsFaceButton2</name></member>
+      <member refid="struct_f_steam_v_r_input_state_1a8a84ab66255dd0a2e943f2649fec427a" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>bIsGrip</name></member>
+      <member refid="struct_f_steam_v_r_input_state_1af5f85b2e5b4f1dcb4bd2159e67eebfa6" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>bIsGripGrab</name></member>
+      <member refid="struct_f_steam_v_r_input_state_1a33ac416fd42ed35101ea13ad4f9eb606" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>bIsJoystick</name></member>
+      <member refid="struct_f_steam_v_r_input_state_1ab47ffd0693842c6ce8bcd47d6b319245" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>bIsLeft</name></member>
+      <member refid="struct_f_steam_v_r_input_state_1a3cee46ef44cf190e52393eed23739746" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>bIsPinchGrab</name></member>
+      <member refid="struct_f_steam_v_r_input_state_1a0bbb082397b4e417b386847f4a2bcd48" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>bIsPress</name></member>
+      <member refid="struct_f_steam_v_r_input_state_1a7d59edaddaf6b7578fad65f0f9177bf6" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>bIsThumbstick</name></member>
+      <member refid="struct_f_steam_v_r_input_state_1addd13d02fe7664d99d90601243e701ac" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>bIsTrackpad</name></member>
+      <member refid="struct_f_steam_v_r_input_state_1ab7e314e06b3cc0ead303c508be02af23" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>bIsTrigger</name></member>
+      <member refid="struct_f_steam_v_r_input_state_1ab1e593ad3a1fc59a92e7dc0ac292eb1c" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>bIsXButton</name></member>
+      <member refid="struct_f_steam_v_r_input_state_1ad7278dbc01d876ebebe2f1b9d5c719e7" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>bIsYButton</name></member>
+      <member refid="struct_f_steam_v_r_input_state_1ab62976c4ded16e5f80e33ff5436ca3a8" prot="public" virt="non-virtual"><scope>FSteamVRInputState</scope><name>FSteamVRInputState</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

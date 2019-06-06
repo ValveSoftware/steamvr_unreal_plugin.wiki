@@ -1,0 +1,86 @@
+.TH "FSteamVRInputAction" 3 "Fri Jun 7 2019" "SteamVR Input Plugin" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+FSteamVRInputAction
+.SH SYNOPSIS
+.br
+.PP
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "FString \fBGetActionTypeName\fP ()"
+.br
+.ti -1c
+.RI "\fBFSteamVRInputAction\fP (const FString &inPath, EActionType inType, bool inRequirement, const FName &inName, const FString &inStringPath)"
+.br
+.ti -1c
+.RI "\fBFSteamVRInputAction\fP (const FString &inPath, const FName &inName, const FName &inKeyName, bool inState)"
+.br
+.ti -1c
+.RI "\fBFSteamVRInputAction\fP (const FString &inPath, const FName &inName, bool inRequirement, const FName &inKeyName, bool inState)"
+.br
+.ti -1c
+.RI "\fBFSteamVRInputAction\fP (const FString &inPath, const FName &inName, const FName &inKeyName, float inValue1D)"
+.br
+.ti -1c
+.RI "\fBFSteamVRInputAction\fP (const FString &inPath, const FName &inName, const FName &inKeyName_X, const FName &inKeyName_Y, const FVector2D &inValue2D)"
+.br
+.ti -1c
+.RI "\fBFSteamVRInputAction\fP (const FString &inPath, const FName &inName, const FName &inKeyName_X, const FName &inKeyName_Y, const FName &inKeyName_Z, const FVector &inValue3D)"
+.br
+.ti -1c
+.RI "\fBFSteamVRInputAction\fP (const FString &inPath, const EActionType &inActionType, const bool &inRequirement, const FName &inName)"
+.br
+.in -1c
+.SS "Public Attributes"
+
+.in +1c
+.ti -1c
+.RI "FString \fBPath\fP"
+.br
+.ti -1c
+.RI "FName \fBName\fP"
+.br
+.ti -1c
+.RI "EActionType \fBType\fP"
+.br
+.ti -1c
+.RI "FName \fBKeyX\fP"
+.br
+.ti -1c
+.RI "FName \fBKeyY\fP"
+.br
+.ti -1c
+.RI "FName \fBKeyZ\fP"
+.br
+.ti -1c
+.RI "FVector \fBValue\fP"
+.br
+.ti -1c
+.RI "FString \fBStringPath\fP"
+.br
+.ti -1c
+.RI "bool \fBbState\fP"
+.br
+.ti -1c
+.RI "bool \fBbRequirement\fP"
+.br
+.ti -1c
+.RI "VRActionHandle_t \fBHandle\fP"
+.br
+.ti -1c
+.RI "VRInputValueHandle_t \fBActiveOrigin\fP = 0"
+.br
+.ti -1c
+.RI "EVRInputError \fBLastError\fP"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Definition at line 280 of file SteamVRInputTypes\&.h\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for SteamVR Input Plugin from the source code\&.

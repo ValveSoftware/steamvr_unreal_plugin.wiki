@@ -1,0 +1,74 @@
+\hypertarget{namespace_u_e4_hand_skeleton}{}\section{U\+E4\+Hand\+Skeleton Namespace Reference}
+\label{namespace_u_e4_hand_skeleton}\index{UE4HandSkeleton@{UE4HandSkeleton}}
+\subsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{namespace_u_e4_hand_skeleton_ae6ad14cc7ce42953f0d4007ab20627d7}\label{namespace_u_e4_hand_skeleton_ae6ad14cc7ce42953f0d4007ab20627d7}} 
+T\+Array$<$ T\+Array$<$ int32 $>$ $>$ {\bfseries Create\+Child\+List} ()
+\item 
+const F\+Name \& \mbox{\hyperlink{namespace_u_e4_hand_skeleton_ad327b89a5187dfddf4d9a1243dfc8b18}{Get\+Bone\+Name}} (int32 n\+Bone\+Index)
+\item 
+int32 \mbox{\hyperlink{namespace_u_e4_hand_skeleton_a11fcf67be1f829ab6b0466f1d7565366}{Get\+Parent\+Index}} (int32 n\+Bone\+Index)
+\item 
+int32 \mbox{\hyperlink{namespace_u_e4_hand_skeleton_adbe70053e3f18d5f879c93808d77cdde}{Get\+Child\+Count}} (int32 n\+Bone\+Index)
+\item 
+int32 \mbox{\hyperlink{namespace_u_e4_hand_skeleton_aa364afe7074f0d45ba48971675936de0}{Get\+Child\+Index}} (int32 n\+Bone\+Index, int32 n\+Child\+Index)
+\item 
+int32 \mbox{\hyperlink{namespace_u_e4_hand_skeleton_afa2a2f8ee1358a8bd6e89cc755401e50}{Get\+Bone\+Count}} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Convenience functions to access static data as defined by the U\+E4 VR reference hand skeleton 
+
+\subsection{Function Documentation}
+\mbox{\Hypertarget{namespace_u_e4_hand_skeleton_afa2a2f8ee1358a8bd6e89cc755401e50}\label{namespace_u_e4_hand_skeleton_afa2a2f8ee1358a8bd6e89cc755401e50}} 
+\index{UE4HandSkeleton@{UE4HandSkeleton}!GetBoneCount@{GetBoneCount}}
+\index{GetBoneCount@{GetBoneCount}!UE4HandSkeleton@{UE4HandSkeleton}}
+\subsubsection{\texorpdfstring{GetBoneCount()}{GetBoneCount()}}
+{\footnotesize\ttfamily int32 U\+E4\+Hand\+Skeleton\+::\+Get\+Bone\+Count (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+Returns the number of bones in the skeleton 
+
+Definition at line 67 of file U\+E4\+Hand\+Skeleton\+Definition.\+h.
+
+\mbox{\Hypertarget{namespace_u_e4_hand_skeleton_ad327b89a5187dfddf4d9a1243dfc8b18}\label{namespace_u_e4_hand_skeleton_ad327b89a5187dfddf4d9a1243dfc8b18}} 
+\index{UE4HandSkeleton@{UE4HandSkeleton}!GetBoneName@{GetBoneName}}
+\index{GetBoneName@{GetBoneName}!UE4HandSkeleton@{UE4HandSkeleton}}
+\subsubsection{\texorpdfstring{GetBoneName()}{GetBoneName()}}
+{\footnotesize\ttfamily const F\+Name \& U\+E4\+Hand\+Skeleton\+::\+Get\+Bone\+Name (\begin{DoxyParamCaption}\item[{int32}]{n\+Bone\+Index }\end{DoxyParamCaption})}
+
+Returns the name of the bone at the given index 
+
+Definition at line 103 of file U\+E4\+Hand\+Skeleton\+Definition.\+cpp.
+
+\mbox{\Hypertarget{namespace_u_e4_hand_skeleton_adbe70053e3f18d5f879c93808d77cdde}\label{namespace_u_e4_hand_skeleton_adbe70053e3f18d5f879c93808d77cdde}} 
+\index{UE4HandSkeleton@{UE4HandSkeleton}!GetChildCount@{GetChildCount}}
+\index{GetChildCount@{GetChildCount}!UE4HandSkeleton@{UE4HandSkeleton}}
+\subsubsection{\texorpdfstring{GetChildCount()}{GetChildCount()}}
+{\footnotesize\ttfamily int32 U\+E4\+Hand\+Skeleton\+::\+Get\+Child\+Count (\begin{DoxyParamCaption}\item[{int32}]{n\+Bone\+Index }\end{DoxyParamCaption})}
+
+Returns the number of children of the given bone 
+
+Definition at line 117 of file U\+E4\+Hand\+Skeleton\+Definition.\+cpp.
+
+\mbox{\Hypertarget{namespace_u_e4_hand_skeleton_aa364afe7074f0d45ba48971675936de0}\label{namespace_u_e4_hand_skeleton_aa364afe7074f0d45ba48971675936de0}} 
+\index{UE4HandSkeleton@{UE4HandSkeleton}!GetChildIndex@{GetChildIndex}}
+\index{GetChildIndex@{GetChildIndex}!UE4HandSkeleton@{UE4HandSkeleton}}
+\subsubsection{\texorpdfstring{GetChildIndex()}{GetChildIndex()}}
+{\footnotesize\ttfamily int32 U\+E4\+Hand\+Skeleton\+::\+Get\+Child\+Index (\begin{DoxyParamCaption}\item[{int32}]{n\+Bone\+Index,  }\item[{int32}]{n\+Child\+Index }\end{DoxyParamCaption})}
+
+Returns the index of the nth child of the given bone 
+
+Definition at line 124 of file U\+E4\+Hand\+Skeleton\+Definition.\+cpp.
+
+\mbox{\Hypertarget{namespace_u_e4_hand_skeleton_a11fcf67be1f829ab6b0466f1d7565366}\label{namespace_u_e4_hand_skeleton_a11fcf67be1f829ab6b0466f1d7565366}} 
+\index{UE4HandSkeleton@{UE4HandSkeleton}!GetParentIndex@{GetParentIndex}}
+\index{GetParentIndex@{GetParentIndex}!UE4HandSkeleton@{UE4HandSkeleton}}
+\subsubsection{\texorpdfstring{GetParentIndex()}{GetParentIndex()}}
+{\footnotesize\ttfamily int32 U\+E4\+Hand\+Skeleton\+::\+Get\+Parent\+Index (\begin{DoxyParamCaption}\item[{int32}]{n\+Bone\+Index }\end{DoxyParamCaption})}
+
+Returns the index of the parent bone of the given bone. Returns -\/1 if the bone does not have a parent 
+
+Definition at line 110 of file U\+E4\+Hand\+Skeleton\+Definition.\+cpp.
+

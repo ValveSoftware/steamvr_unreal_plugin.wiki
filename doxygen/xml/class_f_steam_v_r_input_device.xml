@@ -1,0 +1,2414 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="class_f_steam_v_r_input_device" kind="class" language="C++" prot="public">
+    <compoundname>FSteamVRInputDevice</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">IInputDevice</basecompoundref>
+    <basecompoundref prot="public" virt="non-virtual">IMotionController</basecompoundref>
+    <basecompoundref prot="public" virt="non-virtual">IHapticDevice</basecompoundref>
+    <innerclass refid="struct_f_steam_v_r_input_device_1_1_f_input_device_state" prot="public">FSteamVRInputDevice::FInputDeviceState</innerclass>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1aaee8f62803685e5ff6b3180576b0360f" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputDevice::bCurlsAndSplaysEnabled_L</definition>
+        <argsstring></argsstring>
+        <name>bCurlsAndSplaysEnabled_L</name>
+        <initializer>= true</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Whether or not Curls and Splay values for the LEFT HAND are fed to the game every frame </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="132" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="132" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a04e9a5bc865bbd9570f84bffed53b203" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputDevice::bCurlsAndSplaysEnabled_R</definition>
+        <argsstring></argsstring>
+        <name>bCurlsAndSplaysEnabled_R</name>
+        <initializer>= true</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Whether or not Curls and Splay values for the RIGHT HAND are fed to the game every frame </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="135" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="135" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1afcc696b677a566abc7d9b03bb28bdc25" prot="public" static="no" mutable="no">
+        <type>int32</type>
+        <definition>int32 FSteamVRInputDevice::NumControllersMapped</definition>
+        <argsstring></argsstring>
+        <name>NumControllersMapped</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="138" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="138" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a58c91a2aae1f798b0969070b3aa1a5d5" prot="public" static="no" mutable="no">
+        <type>int32</type>
+        <definition>int32 FSteamVRInputDevice::NumTrackersMapped</definition>
+        <argsstring></argsstring>
+        <name>NumTrackersMapped</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="141" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="141" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a9a2091f13bd23e5c5a0d4aaae316aaf3" prot="public" static="no" mutable="no">
+        <type>int32</type>
+        <definition>int32 FSteamVRInputDevice::DeviceToControllerMap[k_unMaxTrackedDeviceCount]</definition>
+        <argsstring>[k_unMaxTrackedDeviceCount]</argsstring>
+        <name>DeviceToControllerMap</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="144" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="144" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a326a377b848dc88405b502d58188dea3" prot="public" static="no" mutable="no">
+        <type>int32</type>
+        <definition>int32 FSteamVRInputDevice::UnrealControllerIdAndHandToDeviceIdMap[SteamVRInputDeviceConstants::MaxUnrealControllers][k_unMaxTrackedDeviceCount]</definition>
+        <argsstring>[SteamVRInputDeviceConstants::MaxUnrealControllers][k_unMaxTrackedDeviceCount]</argsstring>
+        <name>UnrealControllerIdAndHandToDeviceIdMap</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="147" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="147" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1ae19123c3d7381e995a642d4c9eade5bf" prot="public" static="no" mutable="no">
+        <type>int32</type>
+        <definition>int32 FSteamVRInputDevice::MaxUEHandCount[CONTROLLERS_PER_PLAYER]</definition>
+        <argsstring>[CONTROLLERS_PER_PLAYER]</argsstring>
+        <name>MaxUEHandCount</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="150" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="150" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a8b11c0d1dbd0cc19eb785b95f28d8617" prot="public" static="no" mutable="no">
+        <type><ref refid="struct_f_steam_v_r_input_device_1_1_f_input_device_state" kindref="compound">FInputDeviceState</ref></type>
+        <definition>FInputDeviceState FSteamVRInputDevice::ControllerStates[SteamVRInputDeviceConstants::MaxControllers]</definition>
+        <argsstring>[SteamVRInputDeviceConstants::MaxControllers]</argsstring>
+        <name>ControllerStates</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Current input values of the active player controllers </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="177" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="177" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a4be92900db1149bebcc77b4a12c0afd6" prot="public" static="no" mutable="no">
+        <type>TArray&lt; <ref refid="struct_f_steam_v_r_input_action" kindref="compound">FSteamVRInputAction</ref> &gt;</type>
+        <definition>TArray&lt;FSteamVRInputAction&gt; FSteamVRInputDevice::Actions</definition>
+        <argsstring></argsstring>
+        <name>Actions</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Holds the actions that will be handled by the SteamVR Input System </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="180" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="180" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a805eb80b0daac6ce507f90fa557797d3" prot="public" static="no" mutable="no">
+        <type>TArray&lt; <ref refid="struct_f_steam_v_r_input_action" kindref="compound">FSteamVRInputAction</ref> &gt;</type>
+        <definition>TArray&lt;FSteamVRInputAction&gt; FSteamVRInputDevice::ActionEvents</definition>
+        <argsstring></argsstring>
+        <name>ActionEvents</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Holds the actions that will be handled by the SteamVR Input System </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="183" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="183" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1ad232ae33413f990332bf89439b6d98a3" prot="public" static="no" mutable="no">
+        <type>TArray&lt; <ref refid="struct_f_controller_type" kindref="compound">FControllerType</ref> &gt;</type>
+        <definition>TArray&lt;FControllerType&gt; FSteamVRInputDevice::ControllerTypes</definition>
+        <argsstring></argsstring>
+        <name>ControllerTypes</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A list of supported controller types that Controller Binding files will be generated for </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="186" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="186" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1afc56445b4489e2c948c5cb4dbe177ef0" prot="public" static="no" mutable="no">
+        <type>VRActionSetHandle_t</type>
+        <definition>VRActionSetHandle_t FSteamVRInputDevice::MainActionSet</definition>
+        <argsstring></argsstring>
+        <name>MainActionSet</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The handle to the action set that will be used in generating the Action Manifest and Controller Bindings </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="189" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="189" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1aff69e15daeef28d805a35b480f29b321" prot="public" static="no" mutable="no">
+        <type>VRActionHandle_t</type>
+        <definition>VRActionHandle_t FSteamVRInputDevice::VRControllerHandleLeft</definition>
+        <argsstring></argsstring>
+        <name>VRControllerHandleLeft</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The raw pose handle for the left controller </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="192" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="192" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a67a1369152b51eefcc88a304e7462863" prot="public" static="no" mutable="no">
+        <type>VRActionHandle_t</type>
+        <definition>VRActionHandle_t FSteamVRInputDevice::VRControllerHandleRight</definition>
+        <argsstring></argsstring>
+        <name>VRControllerHandleRight</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The raw pose handle for the right controller </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="195" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="195" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a096be3b462fc9f7e595983891c1d54ee" prot="public" static="no" mutable="no">
+        <type>VRActionHandle_t</type>
+        <definition>VRActionHandle_t FSteamVRInputDevice::VRSpecial1</definition>
+        <argsstring></argsstring>
+        <name>VRSpecial1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The tracker pose tagged as Special1 in UE </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="198" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="198" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1ac09747a0f6d3e8d37fd6edd2ca004986" prot="public" static="no" mutable="no">
+        <type>VRActionHandle_t</type>
+        <definition>VRActionHandle_t FSteamVRInputDevice::VRSpecial2</definition>
+        <argsstring></argsstring>
+        <name>VRSpecial2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The tracker pose tagged as Special2 in UE </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="201" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="201" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1af6a5e67ca7dc5c0cbdefb78528b7ef56" prot="public" static="no" mutable="no">
+        <type>VRActionHandle_t</type>
+        <definition>VRActionHandle_t FSteamVRInputDevice::VRSpecial3</definition>
+        <argsstring></argsstring>
+        <name>VRSpecial3</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The tracker pose tagged as Special3 in UE </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="204" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="204" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1ab01be35b299d60423727a29713053808" prot="public" static="no" mutable="no">
+        <type>VRActionHandle_t</type>
+        <definition>VRActionHandle_t FSteamVRInputDevice::VRSpecial4</definition>
+        <argsstring></argsstring>
+        <name>VRSpecial4</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The tracker pose tagged as Special4 in UE </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="207" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="207" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1aa1e377a8d81deea16a3c9a1b605ed985" prot="public" static="no" mutable="no">
+        <type>VRActionHandle_t</type>
+        <definition>VRActionHandle_t FSteamVRInputDevice::VRSpecial5</definition>
+        <argsstring></argsstring>
+        <name>VRSpecial5</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The tracker pose tagged as Special5 in UE </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="210" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="210" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a8c29d8458938743d92374b57bcd630d2" prot="public" static="no" mutable="no">
+        <type>VRActionHandle_t</type>
+        <definition>VRActionHandle_t FSteamVRInputDevice::VRSpecial6</definition>
+        <argsstring></argsstring>
+        <name>VRSpecial6</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The tracker pose tagged as Special6 in UE </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="213" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="213" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a95e3194670cd384dda6843a05a069951" prot="public" static="no" mutable="no">
+        <type>VRActionHandle_t</type>
+        <definition>VRActionHandle_t FSteamVRInputDevice::VRSpecial7</definition>
+        <argsstring></argsstring>
+        <name>VRSpecial7</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The tracker pose tagged as Special7 in UE </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="216" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="216" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1af5d54f32a6b32cc323be1e784abf01ea" prot="public" static="no" mutable="no">
+        <type>VRActionHandle_t</type>
+        <definition>VRActionHandle_t FSteamVRInputDevice::VRSpecial8</definition>
+        <argsstring></argsstring>
+        <name>VRSpecial8</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The tracker pose tagged as Special8 in UE </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="219" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="219" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1afb659a81f3e9ad9dea564734f944238b" prot="public" static="no" mutable="no">
+        <type>VRActionHandle_t</type>
+        <definition>VRActionHandle_t FSteamVRInputDevice::VRSkeletalHandleLeft</definition>
+        <argsstring></argsstring>
+        <name>VRSkeletalHandleLeft</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The handle for the skeletal input of the left hand </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="222" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="222" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a259560dbd17acf60273235f85b5bcaf0" prot="public" static="no" mutable="no">
+        <type>VRActionHandle_t</type>
+        <definition>VRActionHandle_t FSteamVRInputDevice::VRSkeletalHandleRight</definition>
+        <argsstring></argsstring>
+        <name>VRSkeletalHandleRight</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The handle for the skeletal input of the right hand </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="225" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="225" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a9566fbb5fbf652502026c0fe6e872141" prot="public" static="no" mutable="no">
+        <type>VRActionHandle_t</type>
+        <definition>VRActionHandle_t FSteamVRInputDevice::VRVibrationLeft</definition>
+        <argsstring></argsstring>
+        <name>VRVibrationLeft</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The handle for the vibration of the right hand </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="228" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="228" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1adaadeebdf43751fc91096e4c8a76ad85" prot="public" static="no" mutable="no">
+        <type>VRActionHandle_t</type>
+        <definition>VRActionHandle_t FSteamVRInputDevice::VRVibrationRight</definition>
+        <argsstring></argsstring>
+        <name>VRVibrationRight</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The handle for the vibration of the right hand </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="231" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="231" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a213c3972243a513364dbb434f0355919" prot="public" static="no" mutable="no">
+        <type>VRSkeletalSummaryData_t</type>
+        <definition>VRSkeletalSummaryData_t FSteamVRInputDevice::VRSkeletalSummaryDataLeft</definition>
+        <argsstring></argsstring>
+        <name>VRSkeletalSummaryDataLeft</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Current skeletal summary input values of the left hand </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="234" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="234" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1ab2eeefea9f442c82108fa6de32d13a80" prot="public" static="no" mutable="no">
+        <type>VRSkeletalSummaryData_t</type>
+        <definition>VRSkeletalSummaryData_t FSteamVRInputDevice::VRSkeletalSummaryDataRight</definition>
+        <argsstring></argsstring>
+        <name>VRSkeletalSummaryDataRight</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Current skeletal summary input values of the right hand </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="237" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="237" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a480e54293a78a2469ec186253819f3b9" prot="public" static="no" mutable="no">
+        <type>EVRInputError</type>
+        <definition>EVRInputError FSteamVRInputDevice::LastInputError</definition>
+        <argsstring></argsstring>
+        <name>LastInputError</name>
+        <initializer>= VRInputError_None</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The last input error that was encountered. Used for preventing spamming the output log </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="240" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="240" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1aff71f9f4e6b69b4a25a606d2c4fdd6b7" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRInputDevice::InitialButtonRepeatDelay</definition>
+        <argsstring></argsstring>
+        <name>InitialButtonRepeatDelay</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Delay that will be applied for buttons </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="243" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="243" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a61c1f1c6d7affaefbe04d392ebd3ef12" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRInputDevice::ButtonRepeatDelay</definition>
+        <argsstring></argsstring>
+        <name>ButtonRepeatDelay</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Delay that will be applied to detect button press repeats </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="246" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="246" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1aeb4ce4bf5df60b2e60b7cdb1cddb3c37" prot="public" static="no" mutable="no">
+        <type>FGamepadKeyNames::Type</type>
+        <definition>FGamepadKeyNames::Type FSteamVRInputDevice::Buttons[k_unMaxTrackedDeviceCount][ESteamVRInputButton::TotalButtonCount]</definition>
+        <argsstring>[k_unMaxTrackedDeviceCount][ESteamVRInputButton::TotalButtonCount]</argsstring>
+        <name>Buttons</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Mapping of buttons and controllers </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="249" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="249" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a667ae7ffc19b3d298fe5b7a212fb8f80" prot="public" static="no" mutable="no">
+        <type>FString</type>
+        <definition>FString FSteamVRInputDevice::GameFileName</definition>
+        <argsstring></argsstring>
+        <name>GameFileName</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The filename for this project </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="252" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="252" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a19070619f84eac78afa1a463feac1b52" prot="public" static="no" mutable="no">
+        <type>FString</type>
+        <definition>FString FSteamVRInputDevice::GameProjectName</definition>
+        <argsstring></argsstring>
+        <name>GameProjectName</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The name of the project as defined in the Project Settings&apos; Title field </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="255" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="255" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1acc09d7b144fb33be704181bbc4bff5c1" prot="public" static="no" mutable="no">
+        <type>FString</type>
+        <definition>FString FSteamVRInputDevice::GameProjectVersion</definition>
+        <argsstring></argsstring>
+        <name>GameProjectVersion</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The version of this project as defined in the Project Settings&apos; Version field </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="258" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="258" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1add4d4660ece9238e76fbf83970921bf3" prot="public" static="no" mutable="no">
+        <type>FString</type>
+        <definition>FString FSteamVRInputDevice::EditorAppKey</definition>
+        <argsstring></argsstring>
+        <name>EditorAppKey</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The unique app key used by SteamVR to distinguish an Editor Session </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="261" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="261" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a167f358136c500b076fbbbca611a558f" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputDevice::bIsSkeletalControllerLeftPresent</definition>
+        <argsstring></argsstring>
+        <name>bIsSkeletalControllerLeftPresent</name>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Whether or not skeletal input is supported and present in the controller in the player&apos;s left hand </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="264" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="264" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a298f22efd2f92ab849b131956965dd65" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputDevice::bIsSkeletalControllerRightPresent</definition>
+        <argsstring></argsstring>
+        <name>bIsSkeletalControllerRightPresent</name>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Whether or not skeletal input is supported and present in the controller in the player&apos;s right hand </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="267" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="267" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1ad43d2a236a58983601211214d0901000" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRInputDevice::bUseSkeletonPose</definition>
+        <argsstring></argsstring>
+        <name>bUseSkeletonPose</name>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Whether to use the Skeleton Pose for the Orientation and Position of the motion controller </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="270" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="270" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1ac4562a2605d0f598eedcabdd6391617c" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRInputDevice::GlobalPredictedSecondsFromNow</definition>
+        <argsstring></argsstring>
+        <name>GlobalPredictedSecondsFromNow</name>
+        <initializer>= -9999.f</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The PredictedSecondsFromNow parameter for calls to Get Pose Action A value of -9999.f will trigger a GetPoseActionDataForNextFrame, otherwise a GetPoseActionRelativeToNow will be called </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="276" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="276" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1acdb35fe2f1776e393e74539b4e61f0e3" prot="public" static="no" mutable="no">
+        <type>EVRSkeletalTrackingLevel</type>
+        <definition>EVRSkeletalTrackingLevel FSteamVRInputDevice::LeftControllerFidelity</definition>
+        <argsstring></argsstring>
+        <name>LeftControllerFidelity</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The skeletal tracking level for the controller in the player&apos;s left hand </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="279" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="279" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1ab205ec4f7614090dfee08e12438c2e13" prot="public" static="no" mutable="no">
+        <type>EVRSkeletalTrackingLevel</type>
+        <definition>EVRSkeletalTrackingLevel FSteamVRInputDevice::RightControllerFidelity</definition>
+        <argsstring></argsstring>
+        <name>RightControllerFidelity</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The skeletal tracking level for the controller in the player&apos;s right hand </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="282" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="282" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1af41d5becda2196530fb64be07f40e365" prot="public" static="no" mutable="no">
+        <type>int32</type>
+        <definition>int32 FSteamVRInputDevice::DeviceSignature</definition>
+        <argsstring></argsstring>
+        <name>DeviceSignature</name>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Device identifier used to check for class validity </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="285" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="285" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a686069c5863961db4494eae701c7ebbd" prot="private" static="no" mutable="no">
+        <type>FDelegateHandle</type>
+        <definition>FDelegateHandle FSteamVRInputDevice::ActionMappingsChangedHandle</definition>
+        <argsstring></argsstring>
+        <name>ActionMappingsChangedHandle</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Delegate called when an action mapping has been modified in the editor </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="308" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="308" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a82577fa61348dcdc09872c23f3cee639" prot="private" static="no" mutable="no">
+        <type>TSharedRef&lt; FGenericApplicationMessageHandler &gt;</type>
+        <definition>TSharedRef&lt;FGenericApplicationMessageHandler&gt; FSteamVRInputDevice::MessageHandler</definition>
+        <argsstring></argsstring>
+        <name>MessageHandler</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Our Message handler to direct input from the SteamVRInput System to the game runtime </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="423" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="423" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a40b57080abe8fdbbb4727470e1997293" prot="private" static="no" mutable="no">
+        <type>EVRInputError</type>
+        <definition>EVRInputError FSteamVRInputDevice::SteamVRError</definition>
+        <argsstring></argsstring>
+        <name>SteamVRError</name>
+        <initializer>= VRInputError_None</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Currently active SteamVRInput Error. Used to compare with the last error to avoid spamming the output log. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="426" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="426" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1aef786ccd2741cb903e6146592b0a78f8" prot="private" static="no" mutable="no">
+        <type>EVRInputError</type>
+        <definition>EVRInputError FSteamVRInputDevice::PrevSteamVRError</definition>
+        <argsstring></argsstring>
+        <name>PrevSteamVRError</name>
+        <initializer>= VRInputError_None</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Previous SteamVRInput Error. Used to compare against the current SteamVR Error to avoid spamming logs </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="429" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="429" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a5494c2aab10c6a230e451557ce16160e" prot="private" static="no" mutable="no">
+        <type>TArray&lt; FInputAxisKeyMapping &gt;</type>
+        <definition>TArray&lt;FInputAxisKeyMapping&gt; FSteamVRInputDevice::KeyAxisMappings</definition>
+        <argsstring></argsstring>
+        <name>KeyAxisMappings</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Input Axis (Analog/Float) action mappings defined for this project. Available in DefaultInput.ini or via the Editor UI ProjectSettings &gt; Engine &gt; Input </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="432" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="432" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a4a4bcc0208f3e4454e8187158a13bdd4" prot="private" static="no" mutable="no">
+        <type>TArray&lt; FInputActionKeyMapping &gt;</type>
+        <definition>TArray&lt;FInputActionKeyMapping&gt; FSteamVRInputDevice::KeyMappings</definition>
+        <argsstring></argsstring>
+        <name>KeyMappings</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Input Key (Digital/Boolean) action mappings defined for this project. Available in DefaultInput.ini or via the Editor UI ProjectSettings &gt; Engine &gt; Input </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="435" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="435" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a9b6d7a56200827d77250b47d39cd1e82" prot="private" static="no" mutable="no">
+        <type>TArray&lt; <ref refid="struct_f_steam_v_r_axis_key_mapping" kindref="compound">FSteamVRAxisKeyMapping</ref> &gt;</type>
+        <definition>TArray&lt;FSteamVRAxisKeyMapping&gt; FSteamVRInputDevice::SteamVRKeyAxisMappings</definition>
+        <argsstring></argsstring>
+        <name>SteamVRKeyAxisMappings</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Input Axis (Analog/Float) action mappings defined for this project with extra metadata </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="438" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="438" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a37ae1fe36f912a8c6e47f59613a2a15b" prot="private" static="no" mutable="no">
+        <type>TArray&lt; <ref refid="struct_f_steam_v_r_input_key_mapping" kindref="compound">FSteamVRInputKeyMapping</ref> &gt;</type>
+        <definition>TArray&lt;FSteamVRInputKeyMapping&gt; FSteamVRInputDevice::SteamVRKeyInputMappings</definition>
+        <argsstring></argsstring>
+        <name>SteamVRKeyInputMappings</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Input keys (Digital/Boolean) action mappings defined for this project with extra metadata </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="441" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="441" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1af3be29f64791f1f52129a22280f1930c" prot="private" static="no" mutable="no">
+        <type>TArray&lt; <ref refid="struct_f_steam_v_r_temporary_action" kindref="compound">FSteamVRTemporaryAction</ref> &gt;</type>
+        <definition>TArray&lt;FSteamVRTemporaryAction&gt; FSteamVRInputDevice::SteamVRTemporaryActions</definition>
+        <argsstring></argsstring>
+        <name>SteamVRTemporaryActions</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Temporary Action Mappings, used to map action events from SteamVR to an internal key so it can be triggered without triggering other actions </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="444" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="444" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1aaa2c8e4df8fca47d3c089790f7452bfc" prot="private" static="no" mutable="no">
+        <type>FQuat</type>
+        <definition>FQuat FSteamVRInputDevice::CachedBaseOrientation</definition>
+        <argsstring></argsstring>
+        <name>CachedBaseOrientation</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Base Orientation defined by the XRTrackingSystem </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="468" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="468" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1a9b3b9684802a4613234f8b6cacdcd646" prot="private" static="no" mutable="no">
+        <type>FVector</type>
+        <definition>FVector FSteamVRInputDevice::CachedBasePosition</definition>
+        <argsstring></argsstring>
+        <name>CachedBasePosition</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Base Position defined by the XRTrackingSystem </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="471" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="471" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_f_steam_v_r_input_device_1ac2035e64d43819809ca4e617e73cd076" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRInputDevice::CurrentDeltaTime</definition>
+        <argsstring></argsstring>
+        <name>CurrentDeltaTime</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Buffer for current delta time to get an accurate approximation of how long to play haptics for </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="483" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="483" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="public-func">
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1af6f825fbaf8047ad13b200bba8b9f4a6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>FSteamVRInputDevice::FSteamVRInputDevice</definition>
+        <argsstring>(const TSharedRef&lt; FGenericApplicationMessageHandler &gt; &amp;InMessageHandler)</argsstring>
+        <name>FSteamVRInputDevice</name>
+        <param>
+          <type>const TSharedRef&lt; FGenericApplicationMessageHandler &gt; &amp;</type>
+          <declname>InMessageHandler</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="49" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="102" bodyend="129"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1af17062f8b1f93289290fe3f5b1126f1e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>FSteamVRInputDevice::~FSteamVRInputDevice</definition>
+        <argsstring>()</argsstring>
+        <name>~FSteamVRInputDevice</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="51" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="131" bodyend="134"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1af2854bc66aaf39e671bd4e649c80561c" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::Tick</definition>
+        <argsstring>(float DeltaTime) override</argsstring>
+        <name>Tick</name>
+        <param>
+          <type>float</type>
+          <declname>DeltaTime</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="54" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="171" bodyend="194"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1af461ffdf588b72ae00c31baafa2082e8" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::SendControllerEvents</definition>
+        <argsstring>() override</argsstring>
+        <name>SendControllerEvents</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="55" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="366" bodyend="481"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1aa55aa9852955c7685f0c297a10d55ff0" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::SetMessageHandler</definition>
+        <argsstring>(const TSharedRef&lt; FGenericApplicationMessageHandler &gt; &amp;InMessageHandler) override</argsstring>
+        <name>SetMessageHandler</name>
+        <param>
+          <type>const TSharedRef&lt; FGenericApplicationMessageHandler &gt; &amp;</type>
+          <declname>InMessageHandler</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="56" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="483" bodyend="486"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a5800c2c967b32249a22678435ff9322c" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::SetChannelValue</definition>
+        <argsstring>(int32 ControllerId, FForceFeedbackChannelType ChannelType, float Value) override</argsstring>
+        <name>SetChannelValue</name>
+        <param>
+          <type>int32</type>
+          <declname>ControllerId</declname>
+        </param>
+        <param>
+          <type>FForceFeedbackChannelType</type>
+          <declname>ChannelType</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>Value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="57" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="1133" bodyend="1136"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a514ebea75abf6b8f193fc0fb547f5430" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::SetChannelValues</definition>
+        <argsstring>(int32 ControllerId, const FForceFeedbackValues &amp;values) override</argsstring>
+        <name>SetChannelValues</name>
+        <param>
+          <type>int32</type>
+          <declname>ControllerId</declname>
+        </param>
+        <param>
+          <type>const FForceFeedbackValues &amp;</type>
+          <declname>values</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="58" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="1138" bodyend="1141"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a509e911ec9a25bdf439a9092caf9c65b" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>bool</type>
+        <definition>bool FSteamVRInputDevice::Exec</definition>
+        <argsstring>(UWorld *InWorld, const TCHAR *Cmd, FOutputDevice &amp;Ar) override</argsstring>
+        <name>Exec</name>
+        <param>
+          <type>UWorld *</type>
+          <declname>InWorld</declname>
+        </param>
+        <param>
+          <type>const TCHAR *</type>
+          <declname>Cmd</declname>
+        </param>
+        <param>
+          <type>FOutputDevice &amp;</type>
+          <declname>Ar</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="59" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="488" bodyend="491"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a89c9b86fcc52e9a3e18a3b298196faae" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
+        <type>bool</type>
+        <definition>bool FSteamVRInputDevice::GetControllerOrientationAndPosition</definition>
+        <argsstring>(const int32 ControllerIndex, const FName MotionSource, FRotator &amp;OutOrientation, FVector &amp;OutPosition, float WorldToMetersScale) const</argsstring>
+        <name>GetControllerOrientationAndPosition</name>
+        <param>
+          <type>const int32</type>
+          <declname>ControllerIndex</declname>
+        </param>
+        <param>
+          <type>const FName</type>
+          <declname>MotionSource</declname>
+        </param>
+        <param>
+          <type>FRotator &amp;</type>
+          <declname>OutOrientation</declname>
+        </param>
+        <param>
+          <type>FVector &amp;</type>
+          <declname>OutPosition</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>WorldToMetersScale</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="63" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="493" bodyend="746"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1afbf8a1c068a2f4d4aa208cde8f8a965b" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
+        <type>ETrackingStatus</type>
+        <definition>ETrackingStatus FSteamVRInputDevice::GetControllerTrackingStatus</definition>
+        <argsstring>(const int32 ControllerIndex, const FName MotionSource) const</argsstring>
+        <name>GetControllerTrackingStatus</name>
+        <param>
+          <type>const int32</type>
+          <declname>ControllerIndex</declname>
+        </param>
+        <param>
+          <type>const FName</type>
+          <declname>MotionSource</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="64" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="748" bodyend="913"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1ac3a6538f273048f0c0fdcca32cda7f51" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::EnumerateSources</definition>
+        <argsstring>(TArray&lt; FMotionControllerSource &gt; &amp;SourcesOut) const</argsstring>
+        <name>EnumerateSources</name>
+        <param>
+          <type>TArray&lt; FMotionControllerSource &gt; &amp;</type>
+          <declname>SourcesOut</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="65" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="920" bodyend="923"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1ae4b685af13574846f7685e664c65a46b" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="virtual">
+        <type>float</type>
+        <definition>virtual float FSteamVRInputDevice::GetCustomParameterValue</definition>
+        <argsstring>(const FName MotionSource, FName ParameterName, bool &amp;bValueFound) const</argsstring>
+        <name>GetCustomParameterValue</name>
+        <param>
+          <type>const FName</type>
+          <declname>MotionSource</declname>
+        </param>
+        <param>
+          <type>FName</type>
+          <declname>ParameterName</declname>
+        </param>
+        <param>
+          <type>bool &amp;</type>
+          <declname>bValueFound</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="66" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="66" bodyend="66"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a72db32e039c4b3e64e3f98db00060597" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
+        <type>FName</type>
+        <definition>FName FSteamVRInputDevice::GetMotionControllerDeviceTypeName</definition>
+        <argsstring>() const override</argsstring>
+        <name>GetMotionControllerDeviceTypeName</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="67" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="915" bodyend="918"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1aa8fbe360ac07b5db68bf917e2911f313" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>IHapticDevice *</type>
+        <definition>IHapticDevice* FSteamVRInputDevice::GetHapticDevice</definition>
+        <argsstring>() override</argsstring>
+        <name>GetHapticDevice</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="71" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="71" bodyend="71"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a7dd193220cb09158b9a48740ac9d99ca" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::SetHapticFeedbackValues</definition>
+        <argsstring>(int32 ControllerId, int32 Hand, const FHapticFeedbackValues &amp;Values) override</argsstring>
+        <name>SetHapticFeedbackValues</name>
+        <param>
+          <type>int32</type>
+          <declname>ControllerId</declname>
+        </param>
+        <param>
+          <type>int32</type>
+          <declname>Hand</declname>
+        </param>
+        <param>
+          <type>const FHapticFeedbackValues &amp;</type>
+          <declname>Values</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="72" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="925" bodyend="947"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1ac3a0f2d8e0dc81dabcb3df7919b0c0fe" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::GetHapticFrequencyRange</definition>
+        <argsstring>(float &amp;MinFrequency, float &amp;MaxFrequency) const override</argsstring>
+        <name>GetHapticFrequencyRange</name>
+        <param>
+          <type>float &amp;</type>
+          <declname>MinFrequency</declname>
+        </param>
+        <param>
+          <type>float &amp;</type>
+          <declname>MaxFrequency</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="73" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="949" bodyend="952"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a7c5376ac027f4e4634d4bc4db4d179d3" prot="public" static="no" const="yes" explicit="no" inline="no" virt="virtual">
+        <type>float</type>
+        <definition>float FSteamVRInputDevice::GetHapticAmplitudeScale</definition>
+        <argsstring>() const override</argsstring>
+        <name>GetHapticAmplitudeScale</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="74" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="954" bodyend="957"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a55b646142974e9317d8af9a59e38272f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::InitSteamVRSystem</definition>
+        <argsstring>()</argsstring>
+        <name>InitSteamVRSystem</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Initialize the SteamVR System. Will cause a reconnect if one is already active </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="78" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="136" bodyend="169"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a496c4e19bfc3671e7c395db0d77156b1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool FSteamVRInputDevice::GetSkeletalData</definition>
+        <argsstring>(bool bLeftHand, bool bMirror, EVRSkeletalMotionRange MotionRange, FTransform *OutBoneTransform, int32 OutBoneTransformCount)</argsstring>
+        <name>GetSkeletalData</name>
+        <param>
+          <type>bool</type>
+          <declname>bLeftHand</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>bMirror</declname>
+        </param>
+        <param>
+          <type>EVRSkeletalMotionRange</type>
+          <declname>MotionRange</declname>
+        </param>
+        <param>
+          <type>FTransform *</type>
+          <declname>OutBoneTransform</declname>
+        </param>
+        <param>
+          <type>int32</type>
+          <declname>OutBoneTransformCount</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Retrieve the skeletal input from SteamVR <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>bLeftHand</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- Whether or not retrieve values for the Left Hand instead of the Right Hand </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>bMirror</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- Will mirror the pose read from SteamVR to fit the skeleton of the opposite hand </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>MotionRange</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- Whether to retrieve skeletal anim values with or without controllers </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>OutBoneTransform</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The transform for each bone as defined in the SteamVR Skeleton </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>OutBoneTransformCount</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The number of bones in the SteamVR Skeleton as reported by the SteamVR Input system </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Whether or not we successfully retrieved the transform values </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="89" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="263" bodyend="350"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1aaa225074752bcea780db3fd558427b16" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::GetLeftHandPoseData</definition>
+        <argsstring>(FVector &amp;Position, FRotator &amp;Orientation, FVector &amp;AngularVelocity, FVector &amp;Velocity)</argsstring>
+        <name>GetLeftHandPoseData</name>
+        <param>
+          <type>FVector &amp;</type>
+          <declname>Position</declname>
+        </param>
+        <param>
+          <type>FRotator &amp;</type>
+          <declname>Orientation</declname>
+        </param>
+        <param>
+          <type>FVector &amp;</type>
+          <declname>AngularVelocity</declname>
+        </param>
+        <param>
+          <type>FVector &amp;</type>
+          <declname>Velocity</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Retrieve the left hand pose information - position, orientation and velocities <simplesect kind="return"><para>Position - Translation from the pose data matrix in UE coordinates </para>
+</simplesect>
+<simplesect kind="return"><para>Orientation - Orientation derived from the pose data matrix in UE coordinates </para>
+</simplesect>
+<simplesect kind="return"><para>AngularVelocity - The angular velocity of the hand this frame </para>
+</simplesect>
+<simplesect kind="return"><para>Velocity - The velocity of the hand this frame </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="98" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="1030" bodyend="1064"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a8ac63410cb0c3c3ea2b5892ca44c97cd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::GetRightHandPoseData</definition>
+        <argsstring>(FVector &amp;Position, FRotator &amp;Orientation, FVector &amp;AngularVelocity, FVector &amp;Velocity)</argsstring>
+        <name>GetRightHandPoseData</name>
+        <param>
+          <type>FVector &amp;</type>
+          <declname>Position</declname>
+        </param>
+        <param>
+          <type>FRotator &amp;</type>
+          <declname>Orientation</declname>
+        </param>
+        <param>
+          <type>FVector &amp;</type>
+          <declname>AngularVelocity</declname>
+        </param>
+        <param>
+          <type>FVector &amp;</type>
+          <declname>Velocity</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Retrieve the right hand pose information - position, orientation and velocities <simplesect kind="return"><para>Position - Translation from the pose data matrix in UE coordinates </para>
+</simplesect>
+<simplesect kind="return"><para>Orientation - Orientation derived from the pose data matrix in UE coordinates </para>
+</simplesect>
+<simplesect kind="return"><para>AngularVelocity - The angular velocity of the hand this frame </para>
+</simplesect>
+<simplesect kind="return"><para>Velocity - The velocity of the hand this frame </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="107" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="1066" bodyend="1100"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a7d3eabdfb7281e0eddfad2aee33fd701" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::GetUETransform</definition>
+        <argsstring>(InputPoseActionData_t PoseData, FVector &amp;OutPosition, FRotator &amp;OutOrientation)</argsstring>
+        <name>GetUETransform</name>
+        <param>
+          <type>InputPoseActionData_t</type>
+          <declname>PoseData</declname>
+        </param>
+        <param>
+          <type>FVector &amp;</type>
+          <declname>OutPosition</declname>
+        </param>
+        <param>
+          <type>FRotator &amp;</type>
+          <declname>OutOrientation</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Calculate the UE equivalent orientation and position from a SteamVR PoseData matrix <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>PoseData</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The pose data returned by SteamVR </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>OutPosition - Translation from the pose data </para>
+</simplesect>
+<simplesect kind="return"><para>OutOrientation - Orientation from the pose data </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="115" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="1102" bodyend="1131"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1ab86a90beed2a8326e48da7e09328a645" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::GetControllerFidelity</definition>
+        <argsstring>()</argsstring>
+        <name>GetControllerFidelity</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Retrieve skeletal tracking level for all controllers </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="118" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="959" bodyend="1028"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="private-func">
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1aa3ec5ca67a0ce4bc517ae90922d86851" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::GenerateControllerBindings</definition>
+        <argsstring>(const FString &amp;BindingsPath, TArray&lt; FControllerType &gt; &amp;InOutControllerTypes, TArray&lt; TSharedPtr&lt; FJsonValue &gt;&gt; &amp;InOutDefaultBindings, TArray&lt; FSteamVRInputAction &gt; &amp;InActionsArray, TArray&lt; FInputMapping &gt; &amp;InInputMapping, bool bDeleteIfExists=false)</argsstring>
+        <name>GenerateControllerBindings</name>
+        <param>
+          <type>const FString &amp;</type>
+          <declname>BindingsPath</declname>
+        </param>
+        <param>
+          <type>TArray&lt; <ref refid="struct_f_controller_type" kindref="compound">FControllerType</ref> &gt; &amp;</type>
+          <declname>InOutControllerTypes</declname>
+        </param>
+        <param>
+          <type>TArray&lt; TSharedPtr&lt; FJsonValue &gt;&gt; &amp;</type>
+          <declname>InOutDefaultBindings</declname>
+        </param>
+        <param>
+          <type>TArray&lt; <ref refid="struct_f_steam_v_r_input_action" kindref="compound">FSteamVRInputAction</ref> &gt; &amp;</type>
+          <declname>InActionsArray</declname>
+        </param>
+        <param>
+          <type>TArray&lt; <ref refid="struct_f_input_mapping" kindref="compound">FInputMapping</ref> &gt; &amp;</type>
+          <declname>InInputMapping</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>bDeleteIfExists</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Generate the controller bindings for SteamVR supported controllers <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>BindingsPath</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- Where the controller input profile json files will be generated (by default, this is Config\SteamVRBindings) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>InOutControllerTypes</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- Common SteamVR controller types for which the bindings will be generated (e.g. knuckles) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>InOutDefaultBindings</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- Metadata associated to each controller binding </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>InActionsArray</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The list of SteamVR actions that needs to be generated for each controller </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>InInputMapping</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The mapping of SteamVR actions and their controller inputs </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>bDeleteIfExists</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- Flag of whether or not to overwrite an existing controller binding </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="297" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="1264" bodyend="1489"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a49697730c6082dceb869266683eafee3" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::GenerateActionBindings</definition>
+        <argsstring>(TArray&lt; FInputMapping &gt; &amp;InInputMapping, TArray&lt; TSharedPtr&lt; FJsonValue &gt;&gt; &amp;JsonValuesArray, FControllerType Controller, bool bIsGenericController=false)</argsstring>
+        <name>GenerateActionBindings</name>
+        <param>
+          <type>TArray&lt; <ref refid="struct_f_input_mapping" kindref="compound">FInputMapping</ref> &gt; &amp;</type>
+          <declname>InInputMapping</declname>
+        </param>
+        <param>
+          <type>TArray&lt; TSharedPtr&lt; FJsonValue &gt;&gt; &amp;</type>
+          <declname>JsonValuesArray</declname>
+        </param>
+        <param>
+          <type><ref refid="struct_f_controller_type" kindref="compound">FControllerType</ref></type>
+          <declname>Controller</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>bIsGenericController</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Generate the SteamVR specific action bindings that will generated for a controller <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>InInputMapping</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The mapping of SteamVR actions and their controller inputs </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>JsonValuesArray</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The generated mappings in json format </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>bIsGenericController</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- Whether this is a Generic Controller (e.g. MotionController) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="305" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="1491" bodyend="2103"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1ac42e9325188a89d0bc0b6c3f758a3cfe" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::GetInputError</definition>
+        <argsstring>(EVRInputError InputError, FString InputAction)</argsstring>
+        <name>GetInputError</name>
+        <param>
+          <type>EVRInputError</type>
+          <declname>InputError</declname>
+        </param>
+        <param>
+          <type>FString</type>
+          <declname>InputAction</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Provides a user-friendly version of the results of a SteamVR Input call in English to the Output Log </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="311" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="3629" bodyend="3690"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a0a515fe50d406c4ad4e7eab1678fe5c1" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::InitControllerMappings</definition>
+        <argsstring>()</argsstring>
+        <name>InitControllerMappings</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="314" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="1143" bodyend="1165"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a418d1b676b505b2dbad177d1205e62ba" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::InitControllerKeys</definition>
+        <argsstring>()</argsstring>
+        <name>InitControllerKeys</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Setup the keys used by supported SteamVR Controllers </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="317" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="3308" bodyend="3627"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a97dabf51c5ce84993dec7ae2f526bbae" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::GenerateActionManifest</definition>
+        <argsstring>(bool GenerateActions=true, bool GenerateBindings=true, bool RegisterApp=true, bool DeleteBindings=false)</argsstring>
+        <name>GenerateActionManifest</name>
+        <param>
+          <type>bool</type>
+          <declname>GenerateActions</declname>
+          <defval>true</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>GenerateBindings</declname>
+          <defval>true</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>RegisterApp</declname>
+          <defval>true</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>DeleteBindings</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Create the action manifest used by the SteamVR Input System <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>GenerateActions</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- Whether to generate main actions from the project input settings </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>GenerateBindings</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- Whether to generate the controller bindings for all supported SteamVR controllers </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>RegisterApp</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- Whether to register currently running application as an Editor session </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>DeleteBindings</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- Whether to overwrite current controller bindings (if any) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="326" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="2105" bodyend="2569"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a1abf31d12743fed1e64c71f4ad623f10" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool FSteamVRInputDevice::GenerateAppManifest</definition>
+        <argsstring>(FString ManifestPath, FString ProjectName, FString &amp;OutAppKey, FString &amp;OutAppManifestPath)</argsstring>
+        <name>GenerateAppManifest</name>
+        <param>
+          <type>FString</type>
+          <declname>ManifestPath</declname>
+        </param>
+        <param>
+          <type>FString</type>
+          <declname>ProjectName</declname>
+        </param>
+        <param>
+          <type>FString &amp;</type>
+          <declname>OutAppKey</declname>
+        </param>
+        <param>
+          <type>FString &amp;</type>
+          <declname>OutAppManifestPath</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Create the application manifest for an Editor session <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>ManifestPath</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- Where the action manifest is located. By default this is under Config/SteamVRBindings </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>ProjectName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The name of the project from the project settings&apos; description field </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>OutAppKey</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The generated unique appkey for this application </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>OutAppManifestPath</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- Where the application manifest will be generated to. Default is under the project&apos;s Config folder </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Whether or not the application manifest was generated successfully and the running Editor session has been properly registered to SteamVR </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="336" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a7a9e91f3cce9588ba337ad8efe881b34" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool FSteamVRInputDevice::BuildJsonObject</definition>
+        <argsstring>(TArray&lt; FString &gt; StringFields, TSharedRef&lt; FJsonObject &gt; OutJsonObject)</argsstring>
+        <name>BuildJsonObject</name>
+        <param>
+          <type>TArray&lt; FString &gt;</type>
+          <declname>StringFields</declname>
+        </param>
+        <param>
+          <type>TSharedRef&lt; FJsonObject &gt;</type>
+          <declname>OutJsonObject</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Utility function that builds a json object from a string of fields. Input strings should be paired (e.g fieldname1, fieldvalue1, fieldname2, fieldvalue2 ...) <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>StringFields</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The paired strings to generate a json object for (e.g fieldname1, fieldvalue1, fieldname2, fieldvalue2 ...) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>OutJsonObject</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The resulting json object </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Whether or not we generated a valid json object </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="344" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="2571" bodyend="2586"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1ab59603ee62e2e080e7cf00c9b401b9c4" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::ProcessKeyInputMappings</definition>
+        <argsstring>(const UInputSettings *InputSettings, TArray&lt; FName &gt; &amp;InOutUniqueInputs)</argsstring>
+        <name>ProcessKeyInputMappings</name>
+        <param>
+          <type>const UInputSettings *</type>
+          <declname>InputSettings</declname>
+        </param>
+        <param>
+          <type>TArray&lt; FName &gt; &amp;</type>
+          <declname>InOutUniqueInputs</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Convert UE4 style key-based action bindings to SteamVR/OpenXR format <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>InputSettings</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The engine&apos;s input settings </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>InOutUniqueInputs</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The input mappings that needs to be processed. Will also hold the processed mappings </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="351" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="2588" bodyend="2706"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1aadfdc7897837031b17e00a426b8e1b1f" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::ProcessKeyAxisMappings</definition>
+        <argsstring>(const UInputSettings *InputSettings, TArray&lt; FName &gt; &amp;InOutUniqueInputs)</argsstring>
+        <name>ProcessKeyAxisMappings</name>
+        <param>
+          <type>const UInputSettings *</type>
+          <declname>InputSettings</declname>
+        </param>
+        <param>
+          <type>TArray&lt; FName &gt; &amp;</type>
+          <declname>InOutUniqueInputs</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Convert UE4 style axis-based action bindings to SteamVR/OpenXR format <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>InputSettings</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The engine&apos;s input settings </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>InOutUniqueInputs</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The input mappings that needs to be processed. Will also hold the processed mappings </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="358" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="2708" bodyend="3139"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1ac5bb2daf06eb8ff1eb099517eff9f4fc" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::SanitizeActions</definition>
+        <argsstring>()</argsstring>
+        <name>SanitizeActions</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Remove any invalid action to Axis mappings so they won::t be generated by the plugin </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="361" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="3141" bodyend="3157"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a13fda436136eb5eae7cf04ce728403c2" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::RegisterApplication</definition>
+        <argsstring>(FString ManifestPath)</argsstring>
+        <name>RegisterApplication</name>
+        <param>
+          <type>FString</type>
+          <declname>ManifestPath</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Registers an Editor session to the SteamVR system <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>ManifestPath</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- Path to the Application Manifest that will be generated. By default this will be under the Config folder </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="367" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="3159" bodyend="3281"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1ab5896e70600d009e02745413b30d8872" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool FSteamVRInputDevice::SetSkeletalHandle</definition>
+        <argsstring>(char *ActionPath, VRActionHandle_t &amp;SkeletalHandle)</argsstring>
+        <name>SetSkeletalHandle</name>
+        <param>
+          <type>char *</type>
+          <declname>ActionPath</declname>
+        </param>
+        <param>
+          <type>VRActionHandle_t &amp;</type>
+          <declname>SkeletalHandle</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Get the Skeletal Input Handle for a give controller input path <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>ActionPath</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The SteamVR user path for the controller hand we want the skeletal handle for </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>SkeletalHandle</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- Will hold the skeletal handle if found. k_InvalidHandleValue if an error is encountered </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Whether or not Whether the Skeletal Handle was successfully read </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="375" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="3283" bodyend="3306"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1ad214fd09f5c56ed813ab059cbe7ac6f6" prot="private" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::FindAxisMappings</definition>
+        <argsstring>(const UInputSettings *InputSettings, const FName AxisName, TArray&lt; FInputAxisKeyMapping &gt; &amp;OutMappings) const</argsstring>
+        <name>FindAxisMappings</name>
+        <param>
+          <type>const UInputSettings *</type>
+          <declname>InputSettings</declname>
+        </param>
+        <param>
+          <type>const FName</type>
+          <declname>AxisName</declname>
+        </param>
+        <param>
+          <type>TArray&lt; FInputAxisKeyMapping &gt; &amp;</type>
+          <declname>OutMappings</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Look for any Key Mappings defined in the project&apos;s DefaultInput.ini <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>InputSettings</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The engine&apos;s input settings </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>ActionName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The name of the action where we want to find controller inputs for </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>OutMappings</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- Will hold the Action to controller axis mapping result of the search </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="383" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="196" bodyend="208"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1ac8d030439c543dfbb2c46a7b626cd5a6" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::GetSteamVRMappings</definition>
+        <argsstring>(TArray&lt; FInputAxisKeyMapping &gt; &amp;InUEKeyMappings, TArray&lt; FSteamVRAxisKeyMapping &gt; &amp;OutMappings)</argsstring>
+        <name>GetSteamVRMappings</name>
+        <param>
+          <type>TArray&lt; FInputAxisKeyMapping &gt; &amp;</type>
+          <declname>InUEKeyMappings</declname>
+        </param>
+        <param>
+          <type>TArray&lt; <ref refid="struct_f_steam_v_r_axis_key_mapping" kindref="compound">FSteamVRAxisKeyMapping</ref> &gt; &amp;</type>
+          <declname>OutMappings</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Utility funtion to add meta data to a UE Axis Key Mapping <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>InUEKeyMappings</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- Array of UE Axis key Mappings to process </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>OutMappings - Array of SteamVR Axis Key Mappings </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="390" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="210" bodyend="217"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a140fa14cdeee0f2f643e1d09398bf689" prot="private" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::FindActionMappings</definition>
+        <argsstring>(const UInputSettings *InputSettings, const FName ActionName, TArray&lt; FInputActionKeyMapping &gt; &amp;OutMappings) const</argsstring>
+        <name>FindActionMappings</name>
+        <param>
+          <type>const UInputSettings *</type>
+          <declname>InputSettings</declname>
+        </param>
+        <param>
+          <type>const FName</type>
+          <declname>ActionName</declname>
+        </param>
+        <param>
+          <type>TArray&lt; FInputActionKeyMapping &gt; &amp;</type>
+          <declname>OutMappings</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Look for any Key Mappings defined in the project&apos;s DefaultInput.ini <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>InputSettings</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The engine&apos;s input settings </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>ActionName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The name of the action where we want to find controller inputs for </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>OutMappings</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- Will hold the Action to controller key mapping result of the search </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="398" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="219" bodyend="231"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1afa62f3a44699484200e98675602041a1" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::SendAnalogMessage</definition>
+        <argsstring>(const ETrackedControllerRole TrackedControllerRole, const FGamepadKeyNames::Type AxisButton, float AnalogValue)</argsstring>
+        <name>SendAnalogMessage</name>
+        <param>
+          <type>const ETrackedControllerRole</type>
+          <declname>TrackedControllerRole</declname>
+        </param>
+        <param>
+          <type>const FGamepadKeyNames::Type</type>
+          <declname>AxisButton</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>AnalogValue</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Send the axis value for the given controller input <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>TrackedControllerRole</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The tracking type/role for this controller </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>AxisButton</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The type of button the value is associated with </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>AnalogValue</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The input value (float) that is being sent </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="406" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="352" bodyend="364"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a632afa82aedc5fb2f07af4e379357814" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>FString</type>
+        <definition>FString FSteamVRInputDevice::SanitizeString</definition>
+        <argsstring>(FString &amp;InOutString)</argsstring>
+        <name>SanitizeString</name>
+        <param>
+          <type>FString &amp;</type>
+          <declname>InOutString</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Remove any unsupported special characters on a provide string <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>InOutString</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The text to process </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A copy of the processed text </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="413" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="233" bodyend="240"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a4d7ed86eae0bedcef9957b96d3da18bd" prot="private" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::MirrorSteamVRSkeleton</definition>
+        <argsstring>(VRBoneTransform_t *BoneTransformsLS, int32 BoneTransformCount) const</argsstring>
+        <name>MirrorSteamVRSkeleton</name>
+        <param>
+          <type>VRBoneTransform_t *</type>
+          <declname>BoneTransformsLS</declname>
+        </param>
+        <param>
+          <type>int32</type>
+          <declname>BoneTransformCount</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Transform the bone transforms for one hand to fit the skeleton of the opposite hand <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>BoneTransformsLS</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The bone transforms to mirror, in local (parent) space </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>BoneTransformCount</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The number of elements in the BoneTransformsLS array. Must equal the number of bones in the SteamVR skeleton </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="420" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="3692" bodyend="3743"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a70ea540bcee17749e339377562a8b883" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDevice::InitSteamVRTemporaryActions</definition>
+        <argsstring>()</argsstring>
+        <name>InitSteamVRTemporaryActions</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Initialize temporary actions </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="447" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="3745" bodyend="3836"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a15421dc34c22b10a45ec22f560c84f63" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool FSteamVRInputDevice::DefineTemporaryAction</definition>
+        <argsstring>(FName ActionName, FKey &amp;DefinedKey, bool bIsY=false)</argsstring>
+        <name>DefineTemporaryAction</name>
+        <param>
+          <type>FName</type>
+          <declname>ActionName</declname>
+        </param>
+        <param>
+          <type>FKey &amp;</type>
+          <declname>DefinedKey</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>bIsY</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Utility function to match a Temporary Action with this project&apos;s action <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>ActionName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The name of the action to match the next available key to </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>bIsY</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- Set a Y Axis key </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>DefinedKey - The key that this action was mapped to (if successful, check return bool) </para>
+</simplesect>
+<simplesect kind="return"><para>bool - Whether or not an available action key was set </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="456" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="3838" bodyend="3866"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1a192dc6829d3b0ffacced88672e21ccf0" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool FSteamVRInputDevice::FindTemporaryActionKey</definition>
+        <argsstring>(FName ActionName, FKey &amp;FoundKey, bool bIsY=false)</argsstring>
+        <name>FindTemporaryActionKey</name>
+        <param>
+          <type>FName</type>
+          <declname>ActionName</declname>
+        </param>
+        <param>
+          <type>FKey &amp;</type>
+          <declname>FoundKey</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>bIsY</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Utility function to look for the temporary key that matches this action <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>ActionName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- The name of the action that will be used to find the temporary key </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>bIsY</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- Look for a Y Axis key </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>FoundKey - The matching temporary key for this action (if successful, check return bool) </para>
+</simplesect>
+<simplesect kind="return"><para>bool - Whether or not a matching key was found for this action </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="465" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="3868" bodyend="3892"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_1af2b782d29cfcff4d60868ecffe02722c" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32</type>
+        <definition>uint32 FSteamVRInputDevice::ClearTemporaryActions</definition>
+        <argsstring>()</argsstring>
+        <name>ClearTemporaryActions</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Utility function to clear any accidentally saved temporary actions in this project&apos;s Input ini <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>InputSettings</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>- This project&apos;s input settings </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>uint32 - Number of temporary actions found and cleared </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="478" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp" bodystart="3894" bodyend="3935"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="36">
+        <label>IHapticDevice</label>
+      </node>
+      <node id="35">
+        <label>IMotionController</label>
+      </node>
+      <node id="33">
+        <label>FSteamVRInputDevice</label>
+        <link refid="class_f_steam_v_r_input_device"/>
+        <childnode refid="34" relation="public-inheritance">
+        </childnode>
+        <childnode refid="35" relation="public-inheritance">
+        </childnode>
+        <childnode refid="36" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="34">
+        <label>IInputDevice</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="40">
+        <label>IHapticDevice</label>
+      </node>
+      <node id="39">
+        <label>IMotionController</label>
+      </node>
+      <node id="37">
+        <label>FSteamVRInputDevice</label>
+        <link refid="class_f_steam_v_r_input_device"/>
+        <childnode refid="38" relation="public-inheritance">
+        </childnode>
+        <childnode refid="39" relation="public-inheritance">
+        </childnode>
+        <childnode refid="40" relation="public-inheritance">
+        </childnode>
+        <childnode refid="41" relation="usage">
+          <edgelabel>ControllerStates</edgelabel>
+        </childnode>
+      </node>
+      <node id="41">
+        <label>FSteamVRInputDevice::FInputDeviceState</label>
+        <link refid="struct_f_steam_v_r_input_device_1_1_f_input_device_state"/>
+      </node>
+      <node id="38">
+        <label>IInputDevice</label>
+      </node>
+    </collaborationgraph>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="47" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="46" bodyend="485"/>
+    <listofallmembers>
+      <member refid="class_f_steam_v_r_input_device_1a805eb80b0daac6ce507f90fa557797d3" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>ActionEvents</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a686069c5863961db4494eae701c7ebbd" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>ActionMappingsChangedHandle</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a4be92900db1149bebcc77b4a12c0afd6" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>Actions</name></member>
+      <member refid="class_f_steam_v_r_input_device_1aaee8f62803685e5ff6b3180576b0360f" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>bCurlsAndSplaysEnabled_L</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a04e9a5bc865bbd9570f84bffed53b203" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>bCurlsAndSplaysEnabled_R</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a167f358136c500b076fbbbca611a558f" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>bIsSkeletalControllerLeftPresent</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a298f22efd2f92ab849b131956965dd65" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>bIsSkeletalControllerRightPresent</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a7a9e91f3cce9588ba337ad8efe881b34" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>BuildJsonObject</name></member>
+      <member refid="class_f_steam_v_r_input_device_1ad43d2a236a58983601211214d0901000" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>bUseSkeletonPose</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a61c1f1c6d7affaefbe04d392ebd3ef12" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>ButtonRepeatDelay</name></member>
+      <member refid="class_f_steam_v_r_input_device_1aeb4ce4bf5df60b2e60b7cdb1cddb3c37" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>Buttons</name></member>
+      <member refid="class_f_steam_v_r_input_device_1aaa2c8e4df8fca47d3c089790f7452bfc" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>CachedBaseOrientation</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a9b3b9684802a4613234f8b6cacdcd646" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>CachedBasePosition</name></member>
+      <member refid="class_f_steam_v_r_input_device_1af2b782d29cfcff4d60868ecffe02722c" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>ClearTemporaryActions</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a8b11c0d1dbd0cc19eb785b95f28d8617" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>ControllerStates</name></member>
+      <member refid="class_f_steam_v_r_input_device_1ad232ae33413f990332bf89439b6d98a3" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>ControllerTypes</name></member>
+      <member refid="class_f_steam_v_r_input_device_1ac2035e64d43819809ca4e617e73cd076" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>CurrentDeltaTime</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a15421dc34c22b10a45ec22f560c84f63" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>DefineTemporaryAction</name></member>
+      <member refid="class_f_steam_v_r_input_device_1af41d5becda2196530fb64be07f40e365" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>DeviceSignature</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a9a2091f13bd23e5c5a0d4aaae316aaf3" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>DeviceToControllerMap</name></member>
+      <member refid="class_f_steam_v_r_input_device_1add4d4660ece9238e76fbf83970921bf3" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>EditorAppKey</name></member>
+      <member refid="class_f_steam_v_r_input_device_1ac3a6538f273048f0c0fdcca32cda7f51" prot="public" virt="virtual"><scope>FSteamVRInputDevice</scope><name>EnumerateSources</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a509e911ec9a25bdf439a9092caf9c65b" prot="public" virt="virtual"><scope>FSteamVRInputDevice</scope><name>Exec</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a140fa14cdeee0f2f643e1d09398bf689" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>FindActionMappings</name></member>
+      <member refid="class_f_steam_v_r_input_device_1ad214fd09f5c56ed813ab059cbe7ac6f6" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>FindAxisMappings</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a192dc6829d3b0ffacced88672e21ccf0" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>FindTemporaryActionKey</name></member>
+      <member refid="class_f_steam_v_r_input_device_1af6f825fbaf8047ad13b200bba8b9f4a6" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>FSteamVRInputDevice</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a667ae7ffc19b3d298fe5b7a212fb8f80" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>GameFileName</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a19070619f84eac78afa1a463feac1b52" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>GameProjectName</name></member>
+      <member refid="class_f_steam_v_r_input_device_1acc09d7b144fb33be704181bbc4bff5c1" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>GameProjectVersion</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a49697730c6082dceb869266683eafee3" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>GenerateActionBindings</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a97dabf51c5ce84993dec7ae2f526bbae" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>GenerateActionManifest</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a1abf31d12743fed1e64c71f4ad623f10" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>GenerateAppManifest</name></member>
+      <member refid="class_f_steam_v_r_input_device_1aa3ec5ca67a0ce4bc517ae90922d86851" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>GenerateControllerBindings</name></member>
+      <member refid="class_f_steam_v_r_input_device_1ab86a90beed2a8326e48da7e09328a645" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>GetControllerFidelity</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a89c9b86fcc52e9a3e18a3b298196faae" prot="public" virt="virtual"><scope>FSteamVRInputDevice</scope><name>GetControllerOrientationAndPosition</name></member>
+      <member refid="class_f_steam_v_r_input_device_1afbf8a1c068a2f4d4aa208cde8f8a965b" prot="public" virt="virtual"><scope>FSteamVRInputDevice</scope><name>GetControllerTrackingStatus</name></member>
+      <member refid="class_f_steam_v_r_input_device_1ae4b685af13574846f7685e664c65a46b" prot="public" virt="virtual"><scope>FSteamVRInputDevice</scope><name>GetCustomParameterValue</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a7c5376ac027f4e4634d4bc4db4d179d3" prot="public" virt="virtual"><scope>FSteamVRInputDevice</scope><name>GetHapticAmplitudeScale</name></member>
+      <member refid="class_f_steam_v_r_input_device_1aa8fbe360ac07b5db68bf917e2911f313" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>GetHapticDevice</name></member>
+      <member refid="class_f_steam_v_r_input_device_1ac3a0f2d8e0dc81dabcb3df7919b0c0fe" prot="public" virt="virtual"><scope>FSteamVRInputDevice</scope><name>GetHapticFrequencyRange</name></member>
+      <member refid="class_f_steam_v_r_input_device_1ac42e9325188a89d0bc0b6c3f758a3cfe" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>GetInputError</name></member>
+      <member refid="class_f_steam_v_r_input_device_1aaa225074752bcea780db3fd558427b16" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>GetLeftHandPoseData</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a72db32e039c4b3e64e3f98db00060597" prot="public" virt="virtual"><scope>FSteamVRInputDevice</scope><name>GetMotionControllerDeviceTypeName</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a8ac63410cb0c3c3ea2b5892ca44c97cd" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>GetRightHandPoseData</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a496c4e19bfc3671e7c395db0d77156b1" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>GetSkeletalData</name></member>
+      <member refid="class_f_steam_v_r_input_device_1ac8d030439c543dfbb2c46a7b626cd5a6" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>GetSteamVRMappings</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a7d3eabdfb7281e0eddfad2aee33fd701" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>GetUETransform</name></member>
+      <member refid="class_f_steam_v_r_input_device_1ac4562a2605d0f598eedcabdd6391617c" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>GlobalPredictedSecondsFromNow</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a418d1b676b505b2dbad177d1205e62ba" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>InitControllerKeys</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a0a515fe50d406c4ad4e7eab1678fe5c1" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>InitControllerMappings</name></member>
+      <member refid="class_f_steam_v_r_input_device_1aff71f9f4e6b69b4a25a606d2c4fdd6b7" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>InitialButtonRepeatDelay</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a55b646142974e9317d8af9a59e38272f" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>InitSteamVRSystem</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a70ea540bcee17749e339377562a8b883" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>InitSteamVRTemporaryActions</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a5494c2aab10c6a230e451557ce16160e" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>KeyAxisMappings</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a4a4bcc0208f3e4454e8187158a13bdd4" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>KeyMappings</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a480e54293a78a2469ec186253819f3b9" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>LastInputError</name></member>
+      <member refid="class_f_steam_v_r_input_device_1acdb35fe2f1776e393e74539b4e61f0e3" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>LeftControllerFidelity</name></member>
+      <member refid="class_f_steam_v_r_input_device_1afc56445b4489e2c948c5cb4dbe177ef0" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>MainActionSet</name></member>
+      <member refid="class_f_steam_v_r_input_device_1ae19123c3d7381e995a642d4c9eade5bf" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>MaxUEHandCount</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a82577fa61348dcdc09872c23f3cee639" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>MessageHandler</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a4d7ed86eae0bedcef9957b96d3da18bd" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>MirrorSteamVRSkeleton</name></member>
+      <member refid="class_f_steam_v_r_input_device_1afcc696b677a566abc7d9b03bb28bdc25" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>NumControllersMapped</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a58c91a2aae1f798b0969070b3aa1a5d5" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>NumTrackersMapped</name></member>
+      <member refid="class_f_steam_v_r_input_device_1aef786ccd2741cb903e6146592b0a78f8" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>PrevSteamVRError</name></member>
+      <member refid="class_f_steam_v_r_input_device_1aadfdc7897837031b17e00a426b8e1b1f" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>ProcessKeyAxisMappings</name></member>
+      <member refid="class_f_steam_v_r_input_device_1ab59603ee62e2e080e7cf00c9b401b9c4" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>ProcessKeyInputMappings</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a13fda436136eb5eae7cf04ce728403c2" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>RegisterApplication</name></member>
+      <member refid="class_f_steam_v_r_input_device_1ab205ec4f7614090dfee08e12438c2e13" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>RightControllerFidelity</name></member>
+      <member refid="class_f_steam_v_r_input_device_1ac5bb2daf06eb8ff1eb099517eff9f4fc" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>SanitizeActions</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a632afa82aedc5fb2f07af4e379357814" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>SanitizeString</name></member>
+      <member refid="class_f_steam_v_r_input_device_1afa62f3a44699484200e98675602041a1" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>SendAnalogMessage</name></member>
+      <member refid="class_f_steam_v_r_input_device_1af461ffdf588b72ae00c31baafa2082e8" prot="public" virt="virtual"><scope>FSteamVRInputDevice</scope><name>SendControllerEvents</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a5800c2c967b32249a22678435ff9322c" prot="public" virt="virtual"><scope>FSteamVRInputDevice</scope><name>SetChannelValue</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a514ebea75abf6b8f193fc0fb547f5430" prot="public" virt="virtual"><scope>FSteamVRInputDevice</scope><name>SetChannelValues</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a7dd193220cb09158b9a48740ac9d99ca" prot="public" virt="virtual"><scope>FSteamVRInputDevice</scope><name>SetHapticFeedbackValues</name></member>
+      <member refid="class_f_steam_v_r_input_device_1aa55aa9852955c7685f0c297a10d55ff0" prot="public" virt="virtual"><scope>FSteamVRInputDevice</scope><name>SetMessageHandler</name></member>
+      <member refid="class_f_steam_v_r_input_device_1ab5896e70600d009e02745413b30d8872" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>SetSkeletalHandle</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a40b57080abe8fdbbb4727470e1997293" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>SteamVRError</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a9b6d7a56200827d77250b47d39cd1e82" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>SteamVRKeyAxisMappings</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a37ae1fe36f912a8c6e47f59613a2a15b" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>SteamVRKeyInputMappings</name></member>
+      <member refid="class_f_steam_v_r_input_device_1af3be29f64791f1f52129a22280f1930c" prot="private" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>SteamVRTemporaryActions</name></member>
+      <member refid="class_f_steam_v_r_input_device_1af2854bc66aaf39e671bd4e649c80561c" prot="public" virt="virtual"><scope>FSteamVRInputDevice</scope><name>Tick</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a326a377b848dc88405b502d58188dea3" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>UnrealControllerIdAndHandToDeviceIdMap</name></member>
+      <member refid="class_f_steam_v_r_input_device_1aff69e15daeef28d805a35b480f29b321" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>VRControllerHandleLeft</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a67a1369152b51eefcc88a304e7462863" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>VRControllerHandleRight</name></member>
+      <member refid="class_f_steam_v_r_input_device_1afb659a81f3e9ad9dea564734f944238b" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>VRSkeletalHandleLeft</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a259560dbd17acf60273235f85b5bcaf0" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>VRSkeletalHandleRight</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a213c3972243a513364dbb434f0355919" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>VRSkeletalSummaryDataLeft</name></member>
+      <member refid="class_f_steam_v_r_input_device_1ab2eeefea9f442c82108fa6de32d13a80" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>VRSkeletalSummaryDataRight</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a096be3b462fc9f7e595983891c1d54ee" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>VRSpecial1</name></member>
+      <member refid="class_f_steam_v_r_input_device_1ac09747a0f6d3e8d37fd6edd2ca004986" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>VRSpecial2</name></member>
+      <member refid="class_f_steam_v_r_input_device_1af6a5e67ca7dc5c0cbdefb78528b7ef56" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>VRSpecial3</name></member>
+      <member refid="class_f_steam_v_r_input_device_1ab01be35b299d60423727a29713053808" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>VRSpecial4</name></member>
+      <member refid="class_f_steam_v_r_input_device_1aa1e377a8d81deea16a3c9a1b605ed985" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>VRSpecial5</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a8c29d8458938743d92374b57bcd630d2" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>VRSpecial6</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a95e3194670cd384dda6843a05a069951" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>VRSpecial7</name></member>
+      <member refid="class_f_steam_v_r_input_device_1af5d54f32a6b32cc323be1e784abf01ea" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>VRSpecial8</name></member>
+      <member refid="class_f_steam_v_r_input_device_1a9566fbb5fbf652502026c0fe6e872141" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>VRVibrationLeft</name></member>
+      <member refid="class_f_steam_v_r_input_device_1adaadeebdf43751fc91096e4c8a76ad85" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>VRVibrationRight</name></member>
+      <member refid="class_f_steam_v_r_input_device_1af17062f8b1f93289290fe3f5b1126f1e" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice</scope><name>~FSteamVRInputDevice</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,211 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="struct_f_steam_v_r_axis_key_mapping" kind="struct" language="C++" prot="public">
+    <compoundname>FSteamVRAxisKeyMapping</compoundname>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="struct_f_steam_v_r_axis_key_mapping_1ab3d695a896408b6e964cbaf67012419c" prot="public" static="no" mutable="no">
+        <type>FInputAxisKeyMapping</type>
+        <definition>FInputAxisKeyMapping FSteamVRAxisKeyMapping::InputAxisKeyMapping</definition>
+        <argsstring></argsstring>
+        <name>InputAxisKeyMapping</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="176" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="176" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_axis_key_mapping_1a277cf311285cc7db6672ac27832a9469" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRAxisKeyMapping::bIsPartofVector2</definition>
+        <argsstring></argsstring>
+        <name>bIsPartofVector2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="177" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="177" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_axis_key_mapping_1a6af66027bdab51931a811b4c526f54dd" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRAxisKeyMapping::bIsPartofVector3</definition>
+        <argsstring></argsstring>
+        <name>bIsPartofVector3</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="178" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="178" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_axis_key_mapping_1a48494dfcff1cc5cb264d6d21972af7f3" prot="public" static="no" mutable="no">
+        <type>FName</type>
+        <definition>FName FSteamVRAxisKeyMapping::XAxisName</definition>
+        <argsstring></argsstring>
+        <name>XAxisName</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="179" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="179" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_axis_key_mapping_1ac0da22aa8a09a073d581399b5ca7050f" prot="public" static="no" mutable="no">
+        <type>FName</type>
+        <definition>FName FSteamVRAxisKeyMapping::YAxisName</definition>
+        <argsstring></argsstring>
+        <name>YAxisName</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="180" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="180" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_axis_key_mapping_1a3d8ebb53ebcd6fa7bd7da0ac51944c83" prot="public" static="no" mutable="no">
+        <type>FName</type>
+        <definition>FName FSteamVRAxisKeyMapping::ZAxisName</definition>
+        <argsstring></argsstring>
+        <name>ZAxisName</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="181" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="181" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_axis_key_mapping_1a7029a3413fe195d2c5e15bc504b6a0a3" prot="public" static="no" mutable="no">
+        <type>FName</type>
+        <definition>FName FSteamVRAxisKeyMapping::XAxisKey</definition>
+        <argsstring></argsstring>
+        <name>XAxisKey</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="182" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="182" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_axis_key_mapping_1a605eef5505cf923d534d0cc242320511" prot="public" static="no" mutable="no">
+        <type>FName</type>
+        <definition>FName FSteamVRAxisKeyMapping::YAxisKey</definition>
+        <argsstring></argsstring>
+        <name>YAxisKey</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="183" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="183" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_axis_key_mapping_1aa2cd948879d555f53152cd4796cb3cf3" prot="public" static="no" mutable="no">
+        <type>FName</type>
+        <definition>FName FSteamVRAxisKeyMapping::ZAxisKey</definition>
+        <argsstring></argsstring>
+        <name>ZAxisKey</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="184" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="184" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_axis_key_mapping_1a96dc5e7baa36f1408ac1efa1ed0491d4" prot="public" static="no" mutable="no">
+        <type>FString</type>
+        <definition>FString FSteamVRAxisKeyMapping::ActionName</definition>
+        <argsstring></argsstring>
+        <name>ActionName</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="185" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="185" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_axis_key_mapping_1a27297e6955c5ba1a40fe84471f5a50ab" prot="public" static="no" mutable="no">
+        <type>FString</type>
+        <definition>FString FSteamVRAxisKeyMapping::ActionNameWithPath</definition>
+        <argsstring></argsstring>
+        <name>ActionNameWithPath</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="186" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="186" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_axis_key_mapping_1a49d3ed1cd8d5c33a4aef5fbfcf976c4c" prot="public" static="no" mutable="no">
+        <type>FString</type>
+        <definition>FString FSteamVRAxisKeyMapping::ControllerName</definition>
+        <argsstring></argsstring>
+        <name>ControllerName</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="187" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="187" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="public-func">
+      <memberdef kind="function" id="struct_f_steam_v_r_axis_key_mapping_1a754887c18fb66fd8c37596eb5da2771a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>FSteamVRAxisKeyMapping::FSteamVRAxisKeyMapping</definition>
+        <argsstring>(FInputAxisKeyMapping &amp;inInputAxisKeyMapping, bool inIsPartofVector2, bool inIsPartofVector3)</argsstring>
+        <name>FSteamVRAxisKeyMapping</name>
+        <param>
+          <type>FInputAxisKeyMapping &amp;</type>
+          <declname>inInputAxisKeyMapping</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>inIsPartofVector2</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>inIsPartofVector3</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="189" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="189" bodyend="202"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="175" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="174" bodyend="203"/>
+    <listofallmembers>
+      <member refid="struct_f_steam_v_r_axis_key_mapping_1a96dc5e7baa36f1408ac1efa1ed0491d4" prot="public" virt="non-virtual"><scope>FSteamVRAxisKeyMapping</scope><name>ActionName</name></member>
+      <member refid="struct_f_steam_v_r_axis_key_mapping_1a27297e6955c5ba1a40fe84471f5a50ab" prot="public" virt="non-virtual"><scope>FSteamVRAxisKeyMapping</scope><name>ActionNameWithPath</name></member>
+      <member refid="struct_f_steam_v_r_axis_key_mapping_1a277cf311285cc7db6672ac27832a9469" prot="public" virt="non-virtual"><scope>FSteamVRAxisKeyMapping</scope><name>bIsPartofVector2</name></member>
+      <member refid="struct_f_steam_v_r_axis_key_mapping_1a6af66027bdab51931a811b4c526f54dd" prot="public" virt="non-virtual"><scope>FSteamVRAxisKeyMapping</scope><name>bIsPartofVector3</name></member>
+      <member refid="struct_f_steam_v_r_axis_key_mapping_1a49d3ed1cd8d5c33a4aef5fbfcf976c4c" prot="public" virt="non-virtual"><scope>FSteamVRAxisKeyMapping</scope><name>ControllerName</name></member>
+      <member refid="struct_f_steam_v_r_axis_key_mapping_1a754887c18fb66fd8c37596eb5da2771a" prot="public" virt="non-virtual"><scope>FSteamVRAxisKeyMapping</scope><name>FSteamVRAxisKeyMapping</name></member>
+      <member refid="struct_f_steam_v_r_axis_key_mapping_1ab3d695a896408b6e964cbaf67012419c" prot="public" virt="non-virtual"><scope>FSteamVRAxisKeyMapping</scope><name>InputAxisKeyMapping</name></member>
+      <member refid="struct_f_steam_v_r_axis_key_mapping_1a7029a3413fe195d2c5e15bc504b6a0a3" prot="public" virt="non-virtual"><scope>FSteamVRAxisKeyMapping</scope><name>XAxisKey</name></member>
+      <member refid="struct_f_steam_v_r_axis_key_mapping_1a48494dfcff1cc5cb264d6d21972af7f3" prot="public" virt="non-virtual"><scope>FSteamVRAxisKeyMapping</scope><name>XAxisName</name></member>
+      <member refid="struct_f_steam_v_r_axis_key_mapping_1a605eef5505cf923d534d0cc242320511" prot="public" virt="non-virtual"><scope>FSteamVRAxisKeyMapping</scope><name>YAxisKey</name></member>
+      <member refid="struct_f_steam_v_r_axis_key_mapping_1ac0da22aa8a09a073d581399b5ca7050f" prot="public" virt="non-virtual"><scope>FSteamVRAxisKeyMapping</scope><name>YAxisName</name></member>
+      <member refid="struct_f_steam_v_r_axis_key_mapping_1aa2cd948879d555f53152cd4796cb3cf3" prot="public" virt="non-virtual"><scope>FSteamVRAxisKeyMapping</scope><name>ZAxisKey</name></member>
+      <member refid="struct_f_steam_v_r_axis_key_mapping_1a3d8ebb53ebcd6fa7bd7da0ac51944c83" prot="public" virt="non-virtual"><scope>FSteamVRAxisKeyMapping</scope><name>ZAxisName</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

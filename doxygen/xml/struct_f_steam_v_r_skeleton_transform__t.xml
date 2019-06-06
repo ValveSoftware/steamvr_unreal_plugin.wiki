@@ -1,0 +1,449 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="struct_f_steam_v_r_skeleton_transform__t" kind="struct" language="C++" prot="public">
+    <compoundname>FSteamVRSkeletonTransform_t</compoundname>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1a4152038326d8daea2514f2b50ff4b470" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Wrist</definition>
+        <argsstring></argsstring>
+        <name>Wrist</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="33" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1a9c352b2a670e23b86d023f20d07e4153" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Thumb_Metacarpal</definition>
+        <argsstring></argsstring>
+        <name>Thumb_Metacarpal</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="35" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1ab19a03ee13dda35649ee5874fb481622" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Thumb_Proximal</definition>
+        <argsstring></argsstring>
+        <name>Thumb_Proximal</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="36" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1a6e09e4d313bfe24ec38bf0316334bf74" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Thumb_Middle</definition>
+        <argsstring></argsstring>
+        <name>Thumb_Middle</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="37" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1ab3f5f4f03c0f33f88e8ed4c6cb7d030d" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Thumb_Distal</definition>
+        <argsstring></argsstring>
+        <name>Thumb_Distal</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="38" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1ae15c9007bebe034d0bdeaf21d77cee93" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Thumb_Tip</definition>
+        <argsstring></argsstring>
+        <name>Thumb_Tip</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="39" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1a332926afa5996cad55f2d504a8d77c4f" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Thumb_Aux</definition>
+        <argsstring></argsstring>
+        <name>Thumb_Aux</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="40" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1a153b1e35f3171b736617c0fdd99dcce6" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Index_Metacarpal</definition>
+        <argsstring></argsstring>
+        <name>Index_Metacarpal</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="42" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="42" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1aa0b2b2d9d890bd85c66063e23fa005c3" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Index_Proximal</definition>
+        <argsstring></argsstring>
+        <name>Index_Proximal</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="43" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="43" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1a54ac4653fcdd930f100bf1d01c283988" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Index_Middle</definition>
+        <argsstring></argsstring>
+        <name>Index_Middle</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="44" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="44" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1ac286d633536a49b9912eacbccf0ea580" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Index_Distal</definition>
+        <argsstring></argsstring>
+        <name>Index_Distal</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="45" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="45" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1aefb2edb56cbb58d9916869efaec71ced" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Index_Tip</definition>
+        <argsstring></argsstring>
+        <name>Index_Tip</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="46" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1a752154254d5317c51933e9bd5f14d775" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Index_Aux</definition>
+        <argsstring></argsstring>
+        <name>Index_Aux</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="47" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="47" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1ab55cb340813b5e02cbc5a742aef1f116" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Middle_Metacarpal</definition>
+        <argsstring></argsstring>
+        <name>Middle_Metacarpal</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="49" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="49" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1ae60a2654fc56d366ccecb9201358b0fe" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Middle_Proximal</definition>
+        <argsstring></argsstring>
+        <name>Middle_Proximal</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="50" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="50" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1a26eb1d47a20861b3d874881a872d7c42" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Middle_Middle</definition>
+        <argsstring></argsstring>
+        <name>Middle_Middle</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="51" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="51" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1a6d5a04aecd9a2b4509ddca10bb5987d0" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Middle_Distal</definition>
+        <argsstring></argsstring>
+        <name>Middle_Distal</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="52" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="52" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1abdb955678b2b5d3dc46408b5bc16efa8" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Middle_Tip</definition>
+        <argsstring></argsstring>
+        <name>Middle_Tip</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="53" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="53" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1a0cff461b4568a7af2731fce1c5034b15" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Middle_Aux</definition>
+        <argsstring></argsstring>
+        <name>Middle_Aux</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="54" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="54" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1ae71629497a612e4542423b820ce2675b" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Ring_Metacarpal</definition>
+        <argsstring></argsstring>
+        <name>Ring_Metacarpal</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="56" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="56" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1a165d9b91fe3ee3e3f3211cf44ce10cee" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Ring_Proximal</definition>
+        <argsstring></argsstring>
+        <name>Ring_Proximal</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="57" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="57" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1a7902d9a49b6c6ac138c293e1213f10a2" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Ring_Middle</definition>
+        <argsstring></argsstring>
+        <name>Ring_Middle</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="58" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="58" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1a5ece8b5238e15e93b6d579e251b9489f" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Ring_Distal</definition>
+        <argsstring></argsstring>
+        <name>Ring_Distal</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="59" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="59" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1a148ea0f180cb6fcce2d1f5e720310c0a" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Ring_Tip</definition>
+        <argsstring></argsstring>
+        <name>Ring_Tip</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="60" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="60" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1a43ec66305e8008e97589cccef342b597" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Ring_Aux</definition>
+        <argsstring></argsstring>
+        <name>Ring_Aux</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="61" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="61" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1a005a47836d2500c067d8c78c1a57a069" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Pinky_Metacarpal</definition>
+        <argsstring></argsstring>
+        <name>Pinky_Metacarpal</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="63" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="63" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1a6917f0f71c2f86f191595321b0c0c8cb" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Pinky_Proximal</definition>
+        <argsstring></argsstring>
+        <name>Pinky_Proximal</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="64" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="64" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1a17bd1a4c078cb571a8d20bcf3366beb6" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Pinky_Middle</definition>
+        <argsstring></argsstring>
+        <name>Pinky_Middle</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="65" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="65" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1ab951c71a77ee473c9ac95009daec367f" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Pinky_Distal</definition>
+        <argsstring></argsstring>
+        <name>Pinky_Distal</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="66" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="66" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1ade519eeb96249abca80080bedccfd3de" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Pinky_Tip</definition>
+        <argsstring></argsstring>
+        <name>Pinky_Tip</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="67" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="67" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_skeleton_transform__t_1ae2ab3eccc9df52aa5f34ffa725e00bde" prot="public" static="no" mutable="no">
+        <type>FTransform</type>
+        <definition>FTransform FSteamVRSkeletonTransform_t::Pinky_Aux</definition>
+        <argsstring></argsstring>
+        <name>Pinky_Aux</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="68" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="68" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" line="32" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputPublic.h" bodystart="31" bodyend="69"/>
+    <listofallmembers>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1a752154254d5317c51933e9bd5f14d775" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Index_Aux</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1ac286d633536a49b9912eacbccf0ea580" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Index_Distal</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1a153b1e35f3171b736617c0fdd99dcce6" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Index_Metacarpal</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1a54ac4653fcdd930f100bf1d01c283988" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Index_Middle</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1aa0b2b2d9d890bd85c66063e23fa005c3" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Index_Proximal</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1aefb2edb56cbb58d9916869efaec71ced" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Index_Tip</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1a0cff461b4568a7af2731fce1c5034b15" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Middle_Aux</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1a6d5a04aecd9a2b4509ddca10bb5987d0" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Middle_Distal</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1ab55cb340813b5e02cbc5a742aef1f116" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Middle_Metacarpal</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1a26eb1d47a20861b3d874881a872d7c42" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Middle_Middle</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1ae60a2654fc56d366ccecb9201358b0fe" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Middle_Proximal</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1abdb955678b2b5d3dc46408b5bc16efa8" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Middle_Tip</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1ae2ab3eccc9df52aa5f34ffa725e00bde" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Pinky_Aux</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1ab951c71a77ee473c9ac95009daec367f" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Pinky_Distal</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1a005a47836d2500c067d8c78c1a57a069" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Pinky_Metacarpal</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1a17bd1a4c078cb571a8d20bcf3366beb6" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Pinky_Middle</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1a6917f0f71c2f86f191595321b0c0c8cb" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Pinky_Proximal</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1ade519eeb96249abca80080bedccfd3de" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Pinky_Tip</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1a43ec66305e8008e97589cccef342b597" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Ring_Aux</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1a5ece8b5238e15e93b6d579e251b9489f" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Ring_Distal</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1ae71629497a612e4542423b820ce2675b" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Ring_Metacarpal</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1a7902d9a49b6c6ac138c293e1213f10a2" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Ring_Middle</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1a165d9b91fe3ee3e3f3211cf44ce10cee" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Ring_Proximal</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1a148ea0f180cb6fcce2d1f5e720310c0a" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Ring_Tip</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1a332926afa5996cad55f2d504a8d77c4f" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Thumb_Aux</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1ab3f5f4f03c0f33f88e8ed4c6cb7d030d" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Thumb_Distal</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1a9c352b2a670e23b86d023f20d07e4153" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Thumb_Metacarpal</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1a6e09e4d313bfe24ec38bf0316334bf74" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Thumb_Middle</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1ab19a03ee13dda35649ee5874fb481622" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Thumb_Proximal</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1ae15c9007bebe034d0bdeaf21d77cee93" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Thumb_Tip</name></member>
+      <member refid="struct_f_steam_v_r_skeleton_transform__t_1a4152038326d8daea2514f2b50ff4b470" prot="public" virt="non-virtual"><scope>FSteamVRSkeletonTransform_t</scope><name>Wrist</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

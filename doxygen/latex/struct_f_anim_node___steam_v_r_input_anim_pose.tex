@@ -1,0 +1,139 @@
+\hypertarget{struct_f_anim_node___steam_v_r_input_anim_pose}{}\section{F\+Anim\+Node\+\_\+\+Steam\+V\+R\+Input\+Anim\+Pose Struct Reference}
+\label{struct_f_anim_node___steam_v_r_input_anim_pose}\index{FAnimNode\_SteamVRInputAnimPose@{FAnimNode\_SteamVRInputAnimPose}}
+
+
+{\ttfamily \#include $<$Anim\+Node\+\_\+\+Steam\+V\+R\+Input\+Anim\+Pose.\+h$>$}
+
+Inheritance diagram for F\+Anim\+Node\+\_\+\+Steam\+V\+R\+Input\+Anim\+Pose\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{struct_f_anim_node___steam_v_r_input_anim_pose}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{struct_f_anim_node___steam_v_r_input_anim_pose_a2fd82d5d2da1303cc5b01bd81383ccc9}\label{struct_f_anim_node___steam_v_r_input_anim_pose_a2fd82d5d2da1303cc5b01bd81383ccc9}} 
+virtual void {\bfseries Initialize\+\_\+\+Any\+Thread} (const F\+Animation\+Initialize\+Context \&Context) override
+\item 
+\mbox{\Hypertarget{struct_f_anim_node___steam_v_r_input_anim_pose_aa2095f3cae139e7cb74b6d5980dc80de}\label{struct_f_anim_node___steam_v_r_input_anim_pose_aa2095f3cae139e7cb74b6d5980dc80de}} 
+virtual void {\bfseries Cache\+Bones\+\_\+\+Any\+Thread} (const F\+Animation\+Cache\+Bones\+Context \&Context) override
+\item 
+\mbox{\Hypertarget{struct_f_anim_node___steam_v_r_input_anim_pose_af851c36aabd453c99ab7d0e8ca40e75f}\label{struct_f_anim_node___steam_v_r_input_anim_pose_af851c36aabd453c99ab7d0e8ca40e75f}} 
+virtual void {\bfseries Update\+\_\+\+Any\+Thread} (const F\+Animation\+Update\+Context \&Context) override
+\item 
+\mbox{\Hypertarget{struct_f_anim_node___steam_v_r_input_anim_pose_aa45b8c5ac007066030bdedf002a206a0}\label{struct_f_anim_node___steam_v_r_input_anim_pose_aa45b8c5ac007066030bdedf002a206a0}} 
+virtual void {\bfseries Evaluate\+\_\+\+Any\+Thread} (F\+Pose\+Context \&Output) override
+\item 
+void \mbox{\hyperlink{struct_f_anim_node___steam_v_r_input_anim_pose_a17f9bca782880c761d84b00ffd6a033d}{Pose\+U\+E4\+Hand\+Skeleton}} (F\+Compact\+Pose \&Pose, const F\+Transform $\ast$Bone\+Transforms\+LS, int32 Bone\+Transform\+Count) const
+\item 
+\mbox{\hyperlink{class_f_steam_v_r_input_device}{F\+Steam\+V\+R\+Input\+Device}} $\ast$ \mbox{\hyperlink{struct_f_anim_node___steam_v_r_input_anim_pose_a3c873ea00650531f0a22c622133c9c32}{Get\+Steam\+V\+R\+Input\+Device}} ()
+\item 
+F\+Transform \mbox{\hyperlink{struct_f_anim_node___steam_v_r_input_anim_pose_ac5a6b42ed65e5465030f33c5f024b7e6}{Calc\+Model\+Space\+Transform}} (const F\+Compact\+Pose \&Pose, F\+Compact\+Pose\+Bone\+Index Bone\+Index) const
+\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+E\+Motion\+Range \mbox{\hyperlink{struct_f_anim_node___steam_v_r_input_anim_pose_a4235f27589e9e9f0e59768fbc1f52157}{Motion\+Range}} = E\+Motion\+Range\+::\+V\+R\+\_\+\+Without\+Controller
+\item 
+E\+Hand \mbox{\hyperlink{struct_f_anim_node___steam_v_r_input_anim_pose_a5af0a858a32d69e746206aecd858c719}{Hand}} = E\+Hand\+::\+V\+R\+\_\+\+Left\+Hand
+\item 
+E\+Hand\+Skeleton \mbox{\hyperlink{struct_f_anim_node___steam_v_r_input_anim_pose_ae6d1fae27833e397a3d2128dc89812bb}{Hand\+Skeleton}} = E\+Hand\+Skeleton\+::\+V\+R\+\_\+\+Steam\+V\+R\+Hand\+Skeleton
+\item 
+bool \mbox{\hyperlink{struct_f_anim_node___steam_v_r_input_anim_pose_a8f01bb75bf55244170c1a2d7079bf8df}{Mirror}} = false
+\item 
+\mbox{\hyperlink{struct_f_steam_v_r_skeleton_transform}{F\+Steam\+V\+R\+Skeleton\+Transform}} \mbox{\hyperlink{struct_f_anim_node___steam_v_r_input_anim_pose_a96bfa7ad540b817a0614c9619e2e33cb}{Steam\+V\+R\+Skeletal\+Transform}}
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Custom animation node to retrieve poses from the Skeletal Input System 
+
+Definition at line 43 of file Anim\+Node\+\_\+\+Steam\+V\+R\+Input\+Anim\+Pose.\+h.
+
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{struct_f_anim_node___steam_v_r_input_anim_pose_ac5a6b42ed65e5465030f33c5f024b7e6}\label{struct_f_anim_node___steam_v_r_input_anim_pose_ac5a6b42ed65e5465030f33c5f024b7e6}} 
+\index{FAnimNode\_SteamVRInputAnimPose@{FAnimNode\_SteamVRInputAnimPose}!CalcModelSpaceTransform@{CalcModelSpaceTransform}}
+\index{CalcModelSpaceTransform@{CalcModelSpaceTransform}!FAnimNode\_SteamVRInputAnimPose@{FAnimNode\_SteamVRInputAnimPose}}
+\subsubsection{\texorpdfstring{CalcModelSpaceTransform()}{CalcModelSpaceTransform()}}
+{\footnotesize\ttfamily F\+Transform F\+Anim\+Node\+\_\+\+Steam\+V\+R\+Input\+Anim\+Pose\+::\+Calc\+Model\+Space\+Transform (\begin{DoxyParamCaption}\item[{const F\+Compact\+Pose \&}]{Pose,  }\item[{F\+Compact\+Pose\+Bone\+Index}]{Bone\+Index }\end{DoxyParamCaption}) const}
+
+Recursively calculate the model-\/space transform of the given bone from the local-\/space transforms on the given pose 
+
+Definition at line 316 of file Anim\+Node\+\_\+\+Steam\+V\+R\+Input\+Anim\+Pose.\+cpp.
+
+\mbox{\Hypertarget{struct_f_anim_node___steam_v_r_input_anim_pose_a3c873ea00650531f0a22c622133c9c32}\label{struct_f_anim_node___steam_v_r_input_anim_pose_a3c873ea00650531f0a22c622133c9c32}} 
+\index{FAnimNode\_SteamVRInputAnimPose@{FAnimNode\_SteamVRInputAnimPose}!GetSteamVRInputDevice@{GetSteamVRInputDevice}}
+\index{GetSteamVRInputDevice@{GetSteamVRInputDevice}!FAnimNode\_SteamVRInputAnimPose@{FAnimNode\_SteamVRInputAnimPose}}
+\subsubsection{\texorpdfstring{GetSteamVRInputDevice()}{GetSteamVRInputDevice()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{class_f_steam_v_r_input_device}{F\+Steam\+V\+R\+Input\+Device}} $\ast$ F\+Anim\+Node\+\_\+\+Steam\+V\+R\+Input\+Anim\+Pose\+::\+Get\+Steam\+V\+R\+Input\+Device (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Retrieve the first active Steam\+V\+R\+Input device present in this game 
+
+Definition at line 301 of file Anim\+Node\+\_\+\+Steam\+V\+R\+Input\+Anim\+Pose.\+cpp.
+
+\mbox{\Hypertarget{struct_f_anim_node___steam_v_r_input_anim_pose_a17f9bca782880c761d84b00ffd6a033d}\label{struct_f_anim_node___steam_v_r_input_anim_pose_a17f9bca782880c761d84b00ffd6a033d}} 
+\index{FAnimNode\_SteamVRInputAnimPose@{FAnimNode\_SteamVRInputAnimPose}!PoseUE4HandSkeleton@{PoseUE4HandSkeleton}}
+\index{PoseUE4HandSkeleton@{PoseUE4HandSkeleton}!FAnimNode\_SteamVRInputAnimPose@{FAnimNode\_SteamVRInputAnimPose}}
+\subsubsection{\texorpdfstring{PoseUE4HandSkeleton()}{PoseUE4HandSkeleton()}}
+{\footnotesize\ttfamily void F\+Anim\+Node\+\_\+\+Steam\+V\+R\+Input\+Anim\+Pose\+::\+Pose\+U\+E4\+Hand\+Skeleton (\begin{DoxyParamCaption}\item[{F\+Compact\+Pose \&}]{Pose,  }\item[{const F\+Transform $\ast$}]{Bone\+Transforms\+LS,  }\item[{int32}]{Bone\+Transform\+Count }\end{DoxyParamCaption}) const}
+
+Retarget the given array of bone transforms for the Steam\+VR skeleton to the U\+E4 hand skeleton and apply it to the given F\+Pose\+Context. The bone transforms are in the bone\textquotesingle{}s local space. Assumes that Pose\+Contest.\+Pose has already been set to its reference pose 
+
+Definition at line 146 of file Anim\+Node\+\_\+\+Steam\+V\+R\+Input\+Anim\+Pose.\+cpp.
+
+
+
+\subsection{Member Data Documentation}
+\mbox{\Hypertarget{struct_f_anim_node___steam_v_r_input_anim_pose_a5af0a858a32d69e746206aecd858c719}\label{struct_f_anim_node___steam_v_r_input_anim_pose_a5af0a858a32d69e746206aecd858c719}} 
+\index{FAnimNode\_SteamVRInputAnimPose@{FAnimNode\_SteamVRInputAnimPose}!Hand@{Hand}}
+\index{Hand@{Hand}!FAnimNode\_SteamVRInputAnimPose@{FAnimNode\_SteamVRInputAnimPose}}
+\subsubsection{\texorpdfstring{Hand}{Hand}}
+{\footnotesize\ttfamily E\+Hand F\+Anim\+Node\+\_\+\+Steam\+V\+R\+Input\+Anim\+Pose\+::\+Hand = E\+Hand\+::\+V\+R\+\_\+\+Left\+Hand}
+
+Which hand should the animation node retrieve skeletal input values for 
+
+Definition at line 53 of file Anim\+Node\+\_\+\+Steam\+V\+R\+Input\+Anim\+Pose.\+h.
+
+\mbox{\Hypertarget{struct_f_anim_node___steam_v_r_input_anim_pose_ae6d1fae27833e397a3d2128dc89812bb}\label{struct_f_anim_node___steam_v_r_input_anim_pose_ae6d1fae27833e397a3d2128dc89812bb}} 
+\index{FAnimNode\_SteamVRInputAnimPose@{FAnimNode\_SteamVRInputAnimPose}!HandSkeleton@{HandSkeleton}}
+\index{HandSkeleton@{HandSkeleton}!FAnimNode\_SteamVRInputAnimPose@{FAnimNode\_SteamVRInputAnimPose}}
+\subsubsection{\texorpdfstring{HandSkeleton}{HandSkeleton}}
+{\footnotesize\ttfamily E\+Hand\+Skeleton F\+Anim\+Node\+\_\+\+Steam\+V\+R\+Input\+Anim\+Pose\+::\+Hand\+Skeleton = E\+Hand\+Skeleton\+::\+V\+R\+\_\+\+Steam\+V\+R\+Hand\+Skeleton}
+
+What kind of skeleton are we dealing with 
+
+Definition at line 57 of file Anim\+Node\+\_\+\+Steam\+V\+R\+Input\+Anim\+Pose.\+h.
+
+\mbox{\Hypertarget{struct_f_anim_node___steam_v_r_input_anim_pose_a8f01bb75bf55244170c1a2d7079bf8df}\label{struct_f_anim_node___steam_v_r_input_anim_pose_a8f01bb75bf55244170c1a2d7079bf8df}} 
+\index{FAnimNode\_SteamVRInputAnimPose@{FAnimNode\_SteamVRInputAnimPose}!Mirror@{Mirror}}
+\index{Mirror@{Mirror}!FAnimNode\_SteamVRInputAnimPose@{FAnimNode\_SteamVRInputAnimPose}}
+\subsubsection{\texorpdfstring{Mirror}{Mirror}}
+{\footnotesize\ttfamily bool F\+Anim\+Node\+\_\+\+Steam\+V\+R\+Input\+Anim\+Pose\+::\+Mirror = false}
+
+Should the pose be mirrored so it can be applied to the opposite hand 
+
+Definition at line 61 of file Anim\+Node\+\_\+\+Steam\+V\+R\+Input\+Anim\+Pose.\+h.
+
+\mbox{\Hypertarget{struct_f_anim_node___steam_v_r_input_anim_pose_a4235f27589e9e9f0e59768fbc1f52157}\label{struct_f_anim_node___steam_v_r_input_anim_pose_a4235f27589e9e9f0e59768fbc1f52157}} 
+\index{FAnimNode\_SteamVRInputAnimPose@{FAnimNode\_SteamVRInputAnimPose}!MotionRange@{MotionRange}}
+\index{MotionRange@{MotionRange}!FAnimNode\_SteamVRInputAnimPose@{FAnimNode\_SteamVRInputAnimPose}}
+\subsubsection{\texorpdfstring{MotionRange}{MotionRange}}
+{\footnotesize\ttfamily E\+Motion\+Range F\+Anim\+Node\+\_\+\+Steam\+V\+R\+Input\+Anim\+Pose\+::\+Motion\+Range = E\+Motion\+Range\+::\+V\+R\+\_\+\+Without\+Controller}
+
+Range of motion for the skeletal input values 
+
+Definition at line 49 of file Anim\+Node\+\_\+\+Steam\+V\+R\+Input\+Anim\+Pose.\+h.
+
+\mbox{\Hypertarget{struct_f_anim_node___steam_v_r_input_anim_pose_a96bfa7ad540b817a0614c9619e2e33cb}\label{struct_f_anim_node___steam_v_r_input_anim_pose_a96bfa7ad540b817a0614c9619e2e33cb}} 
+\index{FAnimNode\_SteamVRInputAnimPose@{FAnimNode\_SteamVRInputAnimPose}!SteamVRSkeletalTransform@{SteamVRSkeletalTransform}}
+\index{SteamVRSkeletalTransform@{SteamVRSkeletalTransform}!FAnimNode\_SteamVRInputAnimPose@{FAnimNode\_SteamVRInputAnimPose}}
+\subsubsection{\texorpdfstring{SteamVRSkeletalTransform}{SteamVRSkeletalTransform}}
+{\footnotesize\ttfamily \mbox{\hyperlink{struct_f_steam_v_r_skeleton_transform}{F\+Steam\+V\+R\+Skeleton\+Transform}} F\+Anim\+Node\+\_\+\+Steam\+V\+R\+Input\+Anim\+Pose\+::\+Steam\+V\+R\+Skeletal\+Transform}
+
+The U\+E4 equivalent of the Steam\+VR Transform values per bone 
+
+Definition at line 65 of file Anim\+Node\+\_\+\+Steam\+V\+R\+Input\+Anim\+Pose.\+h.
+

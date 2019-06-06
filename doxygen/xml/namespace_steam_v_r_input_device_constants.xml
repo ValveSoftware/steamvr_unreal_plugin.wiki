@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="namespace_steam_v_r_input_device_constants" kind="namespace" language="C++">
+    <compoundname>SteamVRInputDeviceConstants</compoundname>
+      <sectiondef kind="var">
+      <memberdef kind="variable" id="_steam_v_r_input_types_8h_1a8a889ab195f26fd2b31c8a6cc53c0ee5" prot="public" static="yes" mutable="no">
+        <type>const int32</type>
+        <definition>const int32 SteamVRInputDeviceConstants::MaxUnrealControllers</definition>
+        <argsstring></argsstring>
+        <name>MaxUnrealControllers</name>
+        <initializer>= 4</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="120" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="120" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="_steam_v_r_input_types_8h_1ac952c63229435001032f275685ecf09f" prot="public" static="yes" mutable="no">
+        <type>const int32</type>
+        <definition>const int32 SteamVRInputDeviceConstants::MaxControllers</definition>
+        <argsstring></argsstring>
+        <name>MaxControllers</name>
+        <initializer>= k_unMaxTrackedDeviceCount</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="123" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="123" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="_steam_v_r_input_types_8h_1a69ec1e04940f6ecc4753d8a53061d236" prot="public" static="yes" mutable="no">
+        <type>const int32</type>
+        <definition>const int32 SteamVRInputDeviceConstants::MaxSpecialDesignations</definition>
+        <argsstring></argsstring>
+        <name>MaxSpecialDesignations</name>
+        <initializer>= ((int32)EControllerHand::Special_9 - (int32)EControllerHand::Special_1) + 1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="126" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="126" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="118" column="1"/>
+  </compounddef>
+</doxygen>

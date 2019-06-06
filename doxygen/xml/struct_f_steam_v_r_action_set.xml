@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="struct_f_steam_v_r_action_set" kind="struct" language="C++" prot="public">
+    <compoundname>FSteamVRActionSet</compoundname>
+    <includes refid="_steam_v_r_input_device_function_library_8h" local="no">SteamVRInputDeviceFunctionLibrary.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="struct_f_steam_v_r_action_set_1a4f9d79decf9ac06fc873f31640b9d798" prot="public" static="no" mutable="no">
+        <type>FString</type>
+        <definition>FString FSteamVRActionSet::Path</definition>
+        <argsstring></argsstring>
+        <name>Path</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" line="200" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" bodystart="200" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_action_set_1a9d3e4a5a8ca3e5dae03c24ed1025c053" prot="public" static="no" mutable="no">
+        <type>VRActionSetHandle_t</type>
+        <definition>VRActionSetHandle_t FSteamVRActionSet::Handle</definition>
+        <argsstring></argsstring>
+        <name>Handle</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" line="201" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" bodystart="201" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="public-func">
+      <memberdef kind="function" id="struct_f_steam_v_r_action_set_1a8380dd9fd1b7a16b63c3b026c75ec33c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>FSteamVRActionSet::FSteamVRActionSet</definition>
+        <argsstring>(const FString ActionSetPath, const VRActionHandle_t ActionSetHandle)</argsstring>
+        <name>FSteamVRActionSet</name>
+        <param>
+          <type>const FString</type>
+          <declname>ActionSetPath</declname>
+        </param>
+        <param>
+          <type>const VRActionHandle_t</type>
+          <declname>ActionSetHandle</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" line="203" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" bodystart="203" bodyend="206"/>
+      </memberdef>
+      <memberdef kind="function" id="struct_f_steam_v_r_action_set_1a1e5995f174913959c15b189ae9a6bbb0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>FSteamVRActionSet::FSteamVRActionSet</definition>
+        <argsstring>()</argsstring>
+        <name>FSteamVRActionSet</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" line="208" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" bodystart="208" bodyend="209"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>SteamVR action set as defined by the developer </para>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" line="196" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" bodystart="195" bodyend="210"/>
+    <listofallmembers>
+      <member refid="struct_f_steam_v_r_action_set_1a8380dd9fd1b7a16b63c3b026c75ec33c" prot="public" virt="non-virtual"><scope>FSteamVRActionSet</scope><name>FSteamVRActionSet</name></member>
+      <member refid="struct_f_steam_v_r_action_set_1a1e5995f174913959c15b189ae9a6bbb0" prot="public" virt="non-virtual"><scope>FSteamVRActionSet</scope><name>FSteamVRActionSet</name></member>
+      <member refid="struct_f_steam_v_r_action_set_1a9d3e4a5a8ca3e5dae03c24ed1025c053" prot="public" virt="non-virtual"><scope>FSteamVRActionSet</scope><name>Handle</name></member>
+      <member refid="struct_f_steam_v_r_action_set_1a4f9d79decf9ac06fc873f31640b9d798" prot="public" virt="non-virtual"><scope>FSteamVRActionSet</scope><name>Path</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

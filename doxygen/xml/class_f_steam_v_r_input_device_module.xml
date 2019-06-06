@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="class_f_steam_v_r_input_device_module" kind="class" language="C++" prot="public">
+    <compoundname>FSteamVRInputDeviceModule</compoundname>
+    <basecompoundref refid="class_i_steam_v_r_input_device_module" prot="public" virt="non-virtual">ISteamVRInputDeviceModule</basecompoundref>
+      <sectiondef kind="private-func">
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_module_1a01caed7c2d279156b57bf5a6947d28ef" prot="private" static="no" const="no" explicit="no" inline="yes" virt="virtual">
+        <type>TSharedPtr&lt; class IInputDevice &gt;</type>
+        <definition>virtual TSharedPtr&lt;class IInputDevice&gt; FSteamVRInputDeviceModule::CreateInputDevice</definition>
+        <argsstring>(const TSharedRef&lt; FGenericApplicationMessageHandler &gt; &amp;InMessageHandler) override</argsstring>
+        <name>CreateInputDevice</name>
+        <param>
+          <type>const TSharedRef&lt; FGenericApplicationMessageHandler &gt; &amp;</type>
+          <declname>InMessageHandler</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDeviceModule.cpp" line="39" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDeviceModule.cpp" bodystart="39" bodyend="42"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_module_1adfde092298078b468e5f688ec54eb902" prot="private" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDeviceModule::StartupModule</definition>
+        <argsstring>() override</argsstring>
+        <name>StartupModule</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDeviceModule.cpp" line="44" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDeviceModule.cpp" bodystart="48" bodyend="75"/>
+      </memberdef>
+      <memberdef kind="function" id="class_f_steam_v_r_input_device_module_1a7ca0d5ee095c2b16a840f87fbdedd7e0" prot="private" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type>void</type>
+        <definition>void FSteamVRInputDeviceModule::ShutdownModule</definition>
+        <argsstring>() override</argsstring>
+        <name>ShutdownModule</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDeviceModule.cpp" line="45" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDeviceModule.cpp" bodystart="77" bodyend="80"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="44">
+        <label>IInputDeviceModule</label>
+      </node>
+      <node id="43">
+        <label>ISteamVRInputDeviceModule</label>
+        <link refid="class_i_steam_v_r_input_device_module"/>
+        <childnode refid="44" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="42">
+        <label>FSteamVRInputDeviceModule</label>
+        <link refid="class_f_steam_v_r_input_device_module"/>
+        <childnode refid="43" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="47">
+        <label>IInputDeviceModule</label>
+      </node>
+      <node id="46">
+        <label>ISteamVRInputDeviceModule</label>
+        <link refid="class_i_steam_v_r_input_device_module"/>
+        <childnode refid="47" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="45">
+        <label>FSteamVRInputDeviceModule</label>
+        <link refid="class_f_steam_v_r_input_device_module"/>
+        <childnode refid="46" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDeviceModule.cpp" line="37" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDeviceModule.cpp" bodystart="36" bodyend="46"/>
+    <listofallmembers>
+      <member refid="class_f_steam_v_r_input_device_module_1a01caed7c2d279156b57bf5a6947d28ef" prot="private" virt="virtual"><scope>FSteamVRInputDeviceModule</scope><name>CreateInputDevice</name></member>
+      <member refid="class_i_steam_v_r_input_device_module_1a15a0fce085e3eb3671c5e58ffa3649b9" prot="public" virt="non-virtual"><scope>FSteamVRInputDeviceModule</scope><name>Get</name></member>
+      <member refid="class_i_steam_v_r_input_device_module_1a069ae2875275b6c302c0736685e676ed" prot="public" virt="non-virtual"><scope>FSteamVRInputDeviceModule</scope><name>IsAvailable</name></member>
+      <member refid="class_f_steam_v_r_input_device_module_1a7ca0d5ee095c2b16a840f87fbdedd7e0" prot="private" virt="virtual"><scope>FSteamVRInputDeviceModule</scope><name>ShutdownModule</name></member>
+      <member refid="class_f_steam_v_r_input_device_module_1adfde092298078b468e5f688ec54eb902" prot="private" virt="virtual"><scope>FSteamVRInputDeviceModule</scope><name>StartupModule</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

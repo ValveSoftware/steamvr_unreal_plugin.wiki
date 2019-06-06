@@ -1,0 +1,712 @@
+\hypertarget{class_f_steam_v_r_input_device}{}\section{F\+Steam\+V\+R\+Input\+Device Class Reference}
+\label{class_f_steam_v_r_input_device}\index{FSteamVRInputDevice@{FSteamVRInputDevice}}
+Inheritance diagram for F\+Steam\+V\+R\+Input\+Device\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_f_steam_v_r_input_device}
+\end{center}
+\end{figure}
+\subsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{struct_f_steam_v_r_input_device_1_1_f_input_device_state}{F\+Input\+Device\+State}}
+\end{DoxyCompactItemize}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_af6f825fbaf8047ad13b200bba8b9f4a6}\label{class_f_steam_v_r_input_device_af6f825fbaf8047ad13b200bba8b9f4a6}} 
+{\bfseries F\+Steam\+V\+R\+Input\+Device} (const T\+Shared\+Ref$<$ F\+Generic\+Application\+Message\+Handler $>$ \&In\+Message\+Handler)
+\item 
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_af2854bc66aaf39e671bd4e649c80561c}\label{class_f_steam_v_r_input_device_af2854bc66aaf39e671bd4e649c80561c}} 
+virtual void {\bfseries Tick} (float Delta\+Time) override
+\item 
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_af461ffdf588b72ae00c31baafa2082e8}\label{class_f_steam_v_r_input_device_af461ffdf588b72ae00c31baafa2082e8}} 
+virtual void {\bfseries Send\+Controller\+Events} () override
+\item 
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_aa55aa9852955c7685f0c297a10d55ff0}\label{class_f_steam_v_r_input_device_aa55aa9852955c7685f0c297a10d55ff0}} 
+virtual void {\bfseries Set\+Message\+Handler} (const T\+Shared\+Ref$<$ F\+Generic\+Application\+Message\+Handler $>$ \&In\+Message\+Handler) override
+\item 
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a5800c2c967b32249a22678435ff9322c}\label{class_f_steam_v_r_input_device_a5800c2c967b32249a22678435ff9322c}} 
+virtual void {\bfseries Set\+Channel\+Value} (int32 Controller\+Id, F\+Force\+Feedback\+Channel\+Type Channel\+Type, float Value) override
+\item 
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a514ebea75abf6b8f193fc0fb547f5430}\label{class_f_steam_v_r_input_device_a514ebea75abf6b8f193fc0fb547f5430}} 
+virtual void {\bfseries Set\+Channel\+Values} (int32 Controller\+Id, const F\+Force\+Feedback\+Values \&values) override
+\item 
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a509e911ec9a25bdf439a9092caf9c65b}\label{class_f_steam_v_r_input_device_a509e911ec9a25bdf439a9092caf9c65b}} 
+virtual bool {\bfseries Exec} (U\+World $\ast$In\+World, const T\+C\+H\+AR $\ast$Cmd, F\+Output\+Device \&Ar) override
+\item 
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a89c9b86fcc52e9a3e18a3b298196faae}\label{class_f_steam_v_r_input_device_a89c9b86fcc52e9a3e18a3b298196faae}} 
+virtual bool {\bfseries Get\+Controller\+Orientation\+And\+Position} (const int32 Controller\+Index, const F\+Name Motion\+Source, F\+Rotator \&Out\+Orientation, F\+Vector \&Out\+Position, float World\+To\+Meters\+Scale) const
+\item 
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_afbf8a1c068a2f4d4aa208cde8f8a965b}\label{class_f_steam_v_r_input_device_afbf8a1c068a2f4d4aa208cde8f8a965b}} 
+virtual E\+Tracking\+Status {\bfseries Get\+Controller\+Tracking\+Status} (const int32 Controller\+Index, const F\+Name Motion\+Source) const
+\item 
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_ac3a6538f273048f0c0fdcca32cda7f51}\label{class_f_steam_v_r_input_device_ac3a6538f273048f0c0fdcca32cda7f51}} 
+virtual void {\bfseries Enumerate\+Sources} (T\+Array$<$ F\+Motion\+Controller\+Source $>$ \&Sources\+Out) const
+\item 
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_ae4b685af13574846f7685e664c65a46b}\label{class_f_steam_v_r_input_device_ae4b685af13574846f7685e664c65a46b}} 
+virtual float {\bfseries Get\+Custom\+Parameter\+Value} (const F\+Name Motion\+Source, F\+Name Parameter\+Name, bool \&b\+Value\+Found) const
+\item 
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a72db32e039c4b3e64e3f98db00060597}\label{class_f_steam_v_r_input_device_a72db32e039c4b3e64e3f98db00060597}} 
+virtual F\+Name {\bfseries Get\+Motion\+Controller\+Device\+Type\+Name} () const override
+\item 
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_aa8fbe360ac07b5db68bf917e2911f313}\label{class_f_steam_v_r_input_device_aa8fbe360ac07b5db68bf917e2911f313}} 
+I\+Haptic\+Device $\ast$ {\bfseries Get\+Haptic\+Device} () override
+\item 
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a7dd193220cb09158b9a48740ac9d99ca}\label{class_f_steam_v_r_input_device_a7dd193220cb09158b9a48740ac9d99ca}} 
+virtual void {\bfseries Set\+Haptic\+Feedback\+Values} (int32 Controller\+Id, int32 Hand, const F\+Haptic\+Feedback\+Values \&Values) override
+\item 
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_ac3a0f2d8e0dc81dabcb3df7919b0c0fe}\label{class_f_steam_v_r_input_device_ac3a0f2d8e0dc81dabcb3df7919b0c0fe}} 
+virtual void {\bfseries Get\+Haptic\+Frequency\+Range} (float \&Min\+Frequency, float \&Max\+Frequency) const override
+\item 
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a7c5376ac027f4e4634d4bc4db4d179d3}\label{class_f_steam_v_r_input_device_a7c5376ac027f4e4634d4bc4db4d179d3}} 
+virtual float {\bfseries Get\+Haptic\+Amplitude\+Scale} () const override
+\item 
+void \mbox{\hyperlink{class_f_steam_v_r_input_device_a55b646142974e9317d8af9a59e38272f}{Init\+Steam\+V\+R\+System}} ()
+\item 
+bool \mbox{\hyperlink{class_f_steam_v_r_input_device_a496c4e19bfc3671e7c395db0d77156b1}{Get\+Skeletal\+Data}} (bool b\+Left\+Hand, bool b\+Mirror, E\+V\+R\+Skeletal\+Motion\+Range Motion\+Range, F\+Transform $\ast$Out\+Bone\+Transform, int32 Out\+Bone\+Transform\+Count)
+\item 
+void \mbox{\hyperlink{class_f_steam_v_r_input_device_aaa225074752bcea780db3fd558427b16}{Get\+Left\+Hand\+Pose\+Data}} (F\+Vector \&Position, F\+Rotator \&Orientation, F\+Vector \&Angular\+Velocity, F\+Vector \&Velocity)
+\item 
+void \mbox{\hyperlink{class_f_steam_v_r_input_device_a8ac63410cb0c3c3ea2b5892ca44c97cd}{Get\+Right\+Hand\+Pose\+Data}} (F\+Vector \&Position, F\+Rotator \&Orientation, F\+Vector \&Angular\+Velocity, F\+Vector \&Velocity)
+\item 
+void \mbox{\hyperlink{class_f_steam_v_r_input_device_a7d3eabdfb7281e0eddfad2aee33fd701}{Get\+U\+E\+Transform}} (Input\+Pose\+Action\+Data\+\_\+t Pose\+Data, F\+Vector \&Out\+Position, F\+Rotator \&Out\+Orientation)
+\item 
+void \mbox{\hyperlink{class_f_steam_v_r_input_device_ab86a90beed2a8326e48da7e09328a645}{Get\+Controller\+Fidelity}} ()
+\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{class_f_steam_v_r_input_device_aaee8f62803685e5ff6b3180576b0360f}{b\+Curls\+And\+Splays\+Enabled\+\_\+L}} = true
+\item 
+bool \mbox{\hyperlink{class_f_steam_v_r_input_device_a04e9a5bc865bbd9570f84bffed53b203}{b\+Curls\+And\+Splays\+Enabled\+\_\+R}} = true
+\item 
+int32 \mbox{\hyperlink{class_f_steam_v_r_input_device_afcc696b677a566abc7d9b03bb28bdc25}{Num\+Controllers\+Mapped}}
+\item 
+int32 \mbox{\hyperlink{class_f_steam_v_r_input_device_a58c91a2aae1f798b0969070b3aa1a5d5}{Num\+Trackers\+Mapped}}
+\item 
+int32 \mbox{\hyperlink{class_f_steam_v_r_input_device_a9a2091f13bd23e5c5a0d4aaae316aaf3}{Device\+To\+Controller\+Map}} \mbox{[}k\+\_\+un\+Max\+Tracked\+Device\+Count\mbox{]}
+\item 
+int32 \mbox{\hyperlink{class_f_steam_v_r_input_device_a326a377b848dc88405b502d58188dea3}{Unreal\+Controller\+Id\+And\+Hand\+To\+Device\+Id\+Map}} \mbox{[}Steam\+V\+R\+Input\+Device\+Constants\+::\+Max\+Unreal\+Controllers\mbox{]}\mbox{[}k\+\_\+un\+Max\+Tracked\+Device\+Count\mbox{]}
+\item 
+int32 \mbox{\hyperlink{class_f_steam_v_r_input_device_ae19123c3d7381e995a642d4c9eade5bf}{Max\+U\+E\+Hand\+Count}} \mbox{[}C\+O\+N\+T\+R\+O\+L\+L\+E\+R\+S\+\_\+\+P\+E\+R\+\_\+\+P\+L\+A\+Y\+ER\mbox{]}
+\item 
+\mbox{\hyperlink{struct_f_steam_v_r_input_device_1_1_f_input_device_state}{F\+Input\+Device\+State}} \mbox{\hyperlink{class_f_steam_v_r_input_device_a8b11c0d1dbd0cc19eb785b95f28d8617}{Controller\+States}} \mbox{[}Steam\+V\+R\+Input\+Device\+Constants\+::\+Max\+Controllers\mbox{]}
+\item 
+T\+Array$<$ \mbox{\hyperlink{struct_f_steam_v_r_input_action}{F\+Steam\+V\+R\+Input\+Action}} $>$ \mbox{\hyperlink{class_f_steam_v_r_input_device_a4be92900db1149bebcc77b4a12c0afd6}{Actions}}
+\item 
+T\+Array$<$ \mbox{\hyperlink{struct_f_steam_v_r_input_action}{F\+Steam\+V\+R\+Input\+Action}} $>$ \mbox{\hyperlink{class_f_steam_v_r_input_device_a805eb80b0daac6ce507f90fa557797d3}{Action\+Events}}
+\item 
+T\+Array$<$ \mbox{\hyperlink{struct_f_controller_type}{F\+Controller\+Type}} $>$ \mbox{\hyperlink{class_f_steam_v_r_input_device_ad232ae33413f990332bf89439b6d98a3}{Controller\+Types}}
+\item 
+V\+R\+Action\+Set\+Handle\+\_\+t \mbox{\hyperlink{class_f_steam_v_r_input_device_afc56445b4489e2c948c5cb4dbe177ef0}{Main\+Action\+Set}}
+\item 
+V\+R\+Action\+Handle\+\_\+t \mbox{\hyperlink{class_f_steam_v_r_input_device_aff69e15daeef28d805a35b480f29b321}{V\+R\+Controller\+Handle\+Left}}
+\item 
+V\+R\+Action\+Handle\+\_\+t \mbox{\hyperlink{class_f_steam_v_r_input_device_a67a1369152b51eefcc88a304e7462863}{V\+R\+Controller\+Handle\+Right}}
+\item 
+V\+R\+Action\+Handle\+\_\+t \mbox{\hyperlink{class_f_steam_v_r_input_device_a096be3b462fc9f7e595983891c1d54ee}{V\+R\+Special1}}
+\item 
+V\+R\+Action\+Handle\+\_\+t \mbox{\hyperlink{class_f_steam_v_r_input_device_ac09747a0f6d3e8d37fd6edd2ca004986}{V\+R\+Special2}}
+\item 
+V\+R\+Action\+Handle\+\_\+t \mbox{\hyperlink{class_f_steam_v_r_input_device_af6a5e67ca7dc5c0cbdefb78528b7ef56}{V\+R\+Special3}}
+\item 
+V\+R\+Action\+Handle\+\_\+t \mbox{\hyperlink{class_f_steam_v_r_input_device_ab01be35b299d60423727a29713053808}{V\+R\+Special4}}
+\item 
+V\+R\+Action\+Handle\+\_\+t \mbox{\hyperlink{class_f_steam_v_r_input_device_aa1e377a8d81deea16a3c9a1b605ed985}{V\+R\+Special5}}
+\item 
+V\+R\+Action\+Handle\+\_\+t \mbox{\hyperlink{class_f_steam_v_r_input_device_a8c29d8458938743d92374b57bcd630d2}{V\+R\+Special6}}
+\item 
+V\+R\+Action\+Handle\+\_\+t \mbox{\hyperlink{class_f_steam_v_r_input_device_a95e3194670cd384dda6843a05a069951}{V\+R\+Special7}}
+\item 
+V\+R\+Action\+Handle\+\_\+t \mbox{\hyperlink{class_f_steam_v_r_input_device_af5d54f32a6b32cc323be1e784abf01ea}{V\+R\+Special8}}
+\item 
+V\+R\+Action\+Handle\+\_\+t \mbox{\hyperlink{class_f_steam_v_r_input_device_afb659a81f3e9ad9dea564734f944238b}{V\+R\+Skeletal\+Handle\+Left}}
+\item 
+V\+R\+Action\+Handle\+\_\+t \mbox{\hyperlink{class_f_steam_v_r_input_device_a259560dbd17acf60273235f85b5bcaf0}{V\+R\+Skeletal\+Handle\+Right}}
+\item 
+V\+R\+Action\+Handle\+\_\+t \mbox{\hyperlink{class_f_steam_v_r_input_device_a9566fbb5fbf652502026c0fe6e872141}{V\+R\+Vibration\+Left}}
+\item 
+V\+R\+Action\+Handle\+\_\+t \mbox{\hyperlink{class_f_steam_v_r_input_device_adaadeebdf43751fc91096e4c8a76ad85}{V\+R\+Vibration\+Right}}
+\item 
+V\+R\+Skeletal\+Summary\+Data\+\_\+t \mbox{\hyperlink{class_f_steam_v_r_input_device_a213c3972243a513364dbb434f0355919}{V\+R\+Skeletal\+Summary\+Data\+Left}}
+\item 
+V\+R\+Skeletal\+Summary\+Data\+\_\+t \mbox{\hyperlink{class_f_steam_v_r_input_device_ab2eeefea9f442c82108fa6de32d13a80}{V\+R\+Skeletal\+Summary\+Data\+Right}}
+\item 
+E\+V\+R\+Input\+Error \mbox{\hyperlink{class_f_steam_v_r_input_device_a480e54293a78a2469ec186253819f3b9}{Last\+Input\+Error}} = V\+R\+Input\+Error\+\_\+\+None
+\item 
+float \mbox{\hyperlink{class_f_steam_v_r_input_device_aff71f9f4e6b69b4a25a606d2c4fdd6b7}{Initial\+Button\+Repeat\+Delay}}
+\item 
+float \mbox{\hyperlink{class_f_steam_v_r_input_device_a61c1f1c6d7affaefbe04d392ebd3ef12}{Button\+Repeat\+Delay}}
+\item 
+F\+Gamepad\+Key\+Names\+::\+Type \mbox{\hyperlink{class_f_steam_v_r_input_device_aeb4ce4bf5df60b2e60b7cdb1cddb3c37}{Buttons}} \mbox{[}k\+\_\+un\+Max\+Tracked\+Device\+Count\mbox{]}\mbox{[}E\+Steam\+V\+R\+Input\+Button\+::\+Total\+Button\+Count\mbox{]}
+\item 
+F\+String \mbox{\hyperlink{class_f_steam_v_r_input_device_a667ae7ffc19b3d298fe5b7a212fb8f80}{Game\+File\+Name}}
+\item 
+F\+String \mbox{\hyperlink{class_f_steam_v_r_input_device_a19070619f84eac78afa1a463feac1b52}{Game\+Project\+Name}}
+\item 
+F\+String \mbox{\hyperlink{class_f_steam_v_r_input_device_acc09d7b144fb33be704181bbc4bff5c1}{Game\+Project\+Version}}
+\item 
+F\+String \mbox{\hyperlink{class_f_steam_v_r_input_device_add4d4660ece9238e76fbf83970921bf3}{Editor\+App\+Key}}
+\item 
+bool \mbox{\hyperlink{class_f_steam_v_r_input_device_a167f358136c500b076fbbbca611a558f}{b\+Is\+Skeletal\+Controller\+Left\+Present}} = false
+\item 
+bool \mbox{\hyperlink{class_f_steam_v_r_input_device_a298f22efd2f92ab849b131956965dd65}{b\+Is\+Skeletal\+Controller\+Right\+Present}} = false
+\item 
+bool \mbox{\hyperlink{class_f_steam_v_r_input_device_ad43d2a236a58983601211214d0901000}{b\+Use\+Skeleton\+Pose}} = false
+\item 
+float \mbox{\hyperlink{class_f_steam_v_r_input_device_ac4562a2605d0f598eedcabdd6391617c}{Global\+Predicted\+Seconds\+From\+Now}} = -\/9999.f
+\item 
+E\+V\+R\+Skeletal\+Tracking\+Level \mbox{\hyperlink{class_f_steam_v_r_input_device_acdb35fe2f1776e393e74539b4e61f0e3}{Left\+Controller\+Fidelity}}
+\item 
+E\+V\+R\+Skeletal\+Tracking\+Level \mbox{\hyperlink{class_f_steam_v_r_input_device_ab205ec4f7614090dfee08e12438c2e13}{Right\+Controller\+Fidelity}}
+\item 
+int32 \mbox{\hyperlink{class_f_steam_v_r_input_device_af41d5becda2196530fb64be07f40e365}{Device\+Signature}} = 0
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+
+
+Definition at line 46 of file Steam\+V\+R\+Input\+Device.\+h.
+
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_ab86a90beed2a8326e48da7e09328a645}\label{class_f_steam_v_r_input_device_ab86a90beed2a8326e48da7e09328a645}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!GetControllerFidelity@{GetControllerFidelity}}
+\index{GetControllerFidelity@{GetControllerFidelity}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{GetControllerFidelity()}{GetControllerFidelity()}}
+{\footnotesize\ttfamily void F\+Steam\+V\+R\+Input\+Device\+::\+Get\+Controller\+Fidelity (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Retrieve skeletal tracking level for all controllers 
+
+Definition at line 959 of file Steam\+V\+R\+Input\+Device.\+cpp.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_aaa225074752bcea780db3fd558427b16}\label{class_f_steam_v_r_input_device_aaa225074752bcea780db3fd558427b16}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!GetLeftHandPoseData@{GetLeftHandPoseData}}
+\index{GetLeftHandPoseData@{GetLeftHandPoseData}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{GetLeftHandPoseData()}{GetLeftHandPoseData()}}
+{\footnotesize\ttfamily void F\+Steam\+V\+R\+Input\+Device\+::\+Get\+Left\+Hand\+Pose\+Data (\begin{DoxyParamCaption}\item[{F\+Vector \&}]{Position,  }\item[{F\+Rotator \&}]{Orientation,  }\item[{F\+Vector \&}]{Angular\+Velocity,  }\item[{F\+Vector \&}]{Velocity }\end{DoxyParamCaption})}
+
+Retrieve the left hand pose information -\/ position, orientation and velocities \begin{DoxyReturn}{Returns}
+Position -\/ Translation from the pose data matrix in UE coordinates 
+
+Orientation -\/ Orientation derived from the pose data matrix in UE coordinates 
+
+Angular\+Velocity -\/ The angular velocity of the hand this frame 
+
+Velocity -\/ The velocity of the hand this frame 
+\end{DoxyReturn}
+
+
+Definition at line 1030 of file Steam\+V\+R\+Input\+Device.\+cpp.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a8ac63410cb0c3c3ea2b5892ca44c97cd}\label{class_f_steam_v_r_input_device_a8ac63410cb0c3c3ea2b5892ca44c97cd}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!GetRightHandPoseData@{GetRightHandPoseData}}
+\index{GetRightHandPoseData@{GetRightHandPoseData}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{GetRightHandPoseData()}{GetRightHandPoseData()}}
+{\footnotesize\ttfamily void F\+Steam\+V\+R\+Input\+Device\+::\+Get\+Right\+Hand\+Pose\+Data (\begin{DoxyParamCaption}\item[{F\+Vector \&}]{Position,  }\item[{F\+Rotator \&}]{Orientation,  }\item[{F\+Vector \&}]{Angular\+Velocity,  }\item[{F\+Vector \&}]{Velocity }\end{DoxyParamCaption})}
+
+Retrieve the right hand pose information -\/ position, orientation and velocities \begin{DoxyReturn}{Returns}
+Position -\/ Translation from the pose data matrix in UE coordinates 
+
+Orientation -\/ Orientation derived from the pose data matrix in UE coordinates 
+
+Angular\+Velocity -\/ The angular velocity of the hand this frame 
+
+Velocity -\/ The velocity of the hand this frame 
+\end{DoxyReturn}
+
+
+Definition at line 1066 of file Steam\+V\+R\+Input\+Device.\+cpp.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a496c4e19bfc3671e7c395db0d77156b1}\label{class_f_steam_v_r_input_device_a496c4e19bfc3671e7c395db0d77156b1}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!GetSkeletalData@{GetSkeletalData}}
+\index{GetSkeletalData@{GetSkeletalData}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{GetSkeletalData()}{GetSkeletalData()}}
+{\footnotesize\ttfamily bool F\+Steam\+V\+R\+Input\+Device\+::\+Get\+Skeletal\+Data (\begin{DoxyParamCaption}\item[{bool}]{b\+Left\+Hand,  }\item[{bool}]{b\+Mirror,  }\item[{E\+V\+R\+Skeletal\+Motion\+Range}]{Motion\+Range,  }\item[{F\+Transform $\ast$}]{Out\+Bone\+Transform,  }\item[{int32}]{Out\+Bone\+Transform\+Count }\end{DoxyParamCaption})}
+
+Retrieve the skeletal input from Steam\+VR 
+\begin{DoxyParams}{Parameters}
+{\em b\+Left\+Hand} & -\/ Whether or not retrieve values for the Left Hand instead of the Right Hand \\
+\hline
+{\em b\+Mirror} & -\/ Will mirror the pose read from Steam\+VR to fit the skeleton of the opposite hand \\
+\hline
+{\em Motion\+Range} & -\/ Whether to retrieve skeletal anim values with or without controllers \\
+\hline
+{\em Out\+Bone\+Transform} & -\/ The transform for each bone as defined in the Steam\+VR Skeleton \\
+\hline
+{\em Out\+Bone\+Transform\+Count} & -\/ The number of bones in the Steam\+VR Skeleton as reported by the Steam\+VR Input system \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Whether or not we successfully retrieved the transform values 
+\end{DoxyReturn}
+
+
+Definition at line 263 of file Steam\+V\+R\+Input\+Device.\+cpp.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a7d3eabdfb7281e0eddfad2aee33fd701}\label{class_f_steam_v_r_input_device_a7d3eabdfb7281e0eddfad2aee33fd701}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!GetUETransform@{GetUETransform}}
+\index{GetUETransform@{GetUETransform}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{GetUETransform()}{GetUETransform()}}
+{\footnotesize\ttfamily void F\+Steam\+V\+R\+Input\+Device\+::\+Get\+U\+E\+Transform (\begin{DoxyParamCaption}\item[{Input\+Pose\+Action\+Data\+\_\+t}]{Pose\+Data,  }\item[{F\+Vector \&}]{Out\+Position,  }\item[{F\+Rotator \&}]{Out\+Orientation }\end{DoxyParamCaption})}
+
+Calculate the UE equivalent orientation and position from a Steam\+VR Pose\+Data matrix 
+\begin{DoxyParams}{Parameters}
+{\em Pose\+Data} & -\/ The pose data returned by Steam\+VR \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Out\+Position -\/ Translation from the pose data 
+
+Out\+Orientation -\/ Orientation from the pose data 
+\end{DoxyReturn}
+
+
+Definition at line 1102 of file Steam\+V\+R\+Input\+Device.\+cpp.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a55b646142974e9317d8af9a59e38272f}\label{class_f_steam_v_r_input_device_a55b646142974e9317d8af9a59e38272f}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!InitSteamVRSystem@{InitSteamVRSystem}}
+\index{InitSteamVRSystem@{InitSteamVRSystem}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{InitSteamVRSystem()}{InitSteamVRSystem()}}
+{\footnotesize\ttfamily void F\+Steam\+V\+R\+Input\+Device\+::\+Init\+Steam\+V\+R\+System (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Initialize the Steam\+VR System. Will cause a reconnect if one is already active 
+
+Definition at line 136 of file Steam\+V\+R\+Input\+Device.\+cpp.
+
+
+
+\subsection{Member Data Documentation}
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a805eb80b0daac6ce507f90fa557797d3}\label{class_f_steam_v_r_input_device_a805eb80b0daac6ce507f90fa557797d3}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!ActionEvents@{ActionEvents}}
+\index{ActionEvents@{ActionEvents}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{ActionEvents}{ActionEvents}}
+{\footnotesize\ttfamily T\+Array$<$\mbox{\hyperlink{struct_f_steam_v_r_input_action}{F\+Steam\+V\+R\+Input\+Action}}$>$ F\+Steam\+V\+R\+Input\+Device\+::\+Action\+Events}
+
+Holds the actions that will be handled by the Steam\+VR Input System 
+
+Definition at line 183 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a4be92900db1149bebcc77b4a12c0afd6}\label{class_f_steam_v_r_input_device_a4be92900db1149bebcc77b4a12c0afd6}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!Actions@{Actions}}
+\index{Actions@{Actions}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{Actions}{Actions}}
+{\footnotesize\ttfamily T\+Array$<$\mbox{\hyperlink{struct_f_steam_v_r_input_action}{F\+Steam\+V\+R\+Input\+Action}}$>$ F\+Steam\+V\+R\+Input\+Device\+::\+Actions}
+
+Holds the actions that will be handled by the Steam\+VR Input System 
+
+Definition at line 180 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_aaee8f62803685e5ff6b3180576b0360f}\label{class_f_steam_v_r_input_device_aaee8f62803685e5ff6b3180576b0360f}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!bCurlsAndSplaysEnabled\_L@{bCurlsAndSplaysEnabled\_L}}
+\index{bCurlsAndSplaysEnabled\_L@{bCurlsAndSplaysEnabled\_L}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{bCurlsAndSplaysEnabled\_L}{bCurlsAndSplaysEnabled\_L}}
+{\footnotesize\ttfamily bool F\+Steam\+V\+R\+Input\+Device\+::b\+Curls\+And\+Splays\+Enabled\+\_\+L = true}
+
+Whether or not Curls and Splay values for the L\+E\+FT H\+A\+ND are fed to the game every frame 
+
+Definition at line 132 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a04e9a5bc865bbd9570f84bffed53b203}\label{class_f_steam_v_r_input_device_a04e9a5bc865bbd9570f84bffed53b203}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!bCurlsAndSplaysEnabled\_R@{bCurlsAndSplaysEnabled\_R}}
+\index{bCurlsAndSplaysEnabled\_R@{bCurlsAndSplaysEnabled\_R}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{bCurlsAndSplaysEnabled\_R}{bCurlsAndSplaysEnabled\_R}}
+{\footnotesize\ttfamily bool F\+Steam\+V\+R\+Input\+Device\+::b\+Curls\+And\+Splays\+Enabled\+\_\+R = true}
+
+Whether or not Curls and Splay values for the R\+I\+G\+HT H\+A\+ND are fed to the game every frame 
+
+Definition at line 135 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a167f358136c500b076fbbbca611a558f}\label{class_f_steam_v_r_input_device_a167f358136c500b076fbbbca611a558f}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!bIsSkeletalControllerLeftPresent@{bIsSkeletalControllerLeftPresent}}
+\index{bIsSkeletalControllerLeftPresent@{bIsSkeletalControllerLeftPresent}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{bIsSkeletalControllerLeftPresent}{bIsSkeletalControllerLeftPresent}}
+{\footnotesize\ttfamily bool F\+Steam\+V\+R\+Input\+Device\+::b\+Is\+Skeletal\+Controller\+Left\+Present = false}
+
+Whether or not skeletal input is supported and present in the controller in the player\textquotesingle{}s left hand 
+
+Definition at line 264 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a298f22efd2f92ab849b131956965dd65}\label{class_f_steam_v_r_input_device_a298f22efd2f92ab849b131956965dd65}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!bIsSkeletalControllerRightPresent@{bIsSkeletalControllerRightPresent}}
+\index{bIsSkeletalControllerRightPresent@{bIsSkeletalControllerRightPresent}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{bIsSkeletalControllerRightPresent}{bIsSkeletalControllerRightPresent}}
+{\footnotesize\ttfamily bool F\+Steam\+V\+R\+Input\+Device\+::b\+Is\+Skeletal\+Controller\+Right\+Present = false}
+
+Whether or not skeletal input is supported and present in the controller in the player\textquotesingle{}s right hand 
+
+Definition at line 267 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_ad43d2a236a58983601211214d0901000}\label{class_f_steam_v_r_input_device_ad43d2a236a58983601211214d0901000}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!bUseSkeletonPose@{bUseSkeletonPose}}
+\index{bUseSkeletonPose@{bUseSkeletonPose}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{bUseSkeletonPose}{bUseSkeletonPose}}
+{\footnotesize\ttfamily bool F\+Steam\+V\+R\+Input\+Device\+::b\+Use\+Skeleton\+Pose = false}
+
+Whether to use the Skeleton Pose for the Orientation and Position of the motion controller 
+
+Definition at line 270 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a61c1f1c6d7affaefbe04d392ebd3ef12}\label{class_f_steam_v_r_input_device_a61c1f1c6d7affaefbe04d392ebd3ef12}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!ButtonRepeatDelay@{ButtonRepeatDelay}}
+\index{ButtonRepeatDelay@{ButtonRepeatDelay}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{ButtonRepeatDelay}{ButtonRepeatDelay}}
+{\footnotesize\ttfamily float F\+Steam\+V\+R\+Input\+Device\+::\+Button\+Repeat\+Delay}
+
+Delay that will be applied to detect button press repeats 
+
+Definition at line 246 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_aeb4ce4bf5df60b2e60b7cdb1cddb3c37}\label{class_f_steam_v_r_input_device_aeb4ce4bf5df60b2e60b7cdb1cddb3c37}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!Buttons@{Buttons}}
+\index{Buttons@{Buttons}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{Buttons}{Buttons}}
+{\footnotesize\ttfamily F\+Gamepad\+Key\+Names\+::\+Type F\+Steam\+V\+R\+Input\+Device\+::\+Buttons\mbox{[}k\+\_\+un\+Max\+Tracked\+Device\+Count\mbox{]}\mbox{[}E\+Steam\+V\+R\+Input\+Button\+::\+Total\+Button\+Count\mbox{]}}
+
+Mapping of buttons and controllers 
+
+Definition at line 249 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a8b11c0d1dbd0cc19eb785b95f28d8617}\label{class_f_steam_v_r_input_device_a8b11c0d1dbd0cc19eb785b95f28d8617}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!ControllerStates@{ControllerStates}}
+\index{ControllerStates@{ControllerStates}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{ControllerStates}{ControllerStates}}
+{\footnotesize\ttfamily \mbox{\hyperlink{struct_f_steam_v_r_input_device_1_1_f_input_device_state}{F\+Input\+Device\+State}} F\+Steam\+V\+R\+Input\+Device\+::\+Controller\+States\mbox{[}Steam\+V\+R\+Input\+Device\+Constants\+::\+Max\+Controllers\mbox{]}}
+
+Current input values of the active player controllers 
+
+Definition at line 177 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_ad232ae33413f990332bf89439b6d98a3}\label{class_f_steam_v_r_input_device_ad232ae33413f990332bf89439b6d98a3}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!ControllerTypes@{ControllerTypes}}
+\index{ControllerTypes@{ControllerTypes}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{ControllerTypes}{ControllerTypes}}
+{\footnotesize\ttfamily T\+Array$<$\mbox{\hyperlink{struct_f_controller_type}{F\+Controller\+Type}}$>$ F\+Steam\+V\+R\+Input\+Device\+::\+Controller\+Types}
+
+A list of supported controller types that Controller Binding files will be generated for 
+
+Definition at line 186 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_af41d5becda2196530fb64be07f40e365}\label{class_f_steam_v_r_input_device_af41d5becda2196530fb64be07f40e365}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!DeviceSignature@{DeviceSignature}}
+\index{DeviceSignature@{DeviceSignature}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{DeviceSignature}{DeviceSignature}}
+{\footnotesize\ttfamily int32 F\+Steam\+V\+R\+Input\+Device\+::\+Device\+Signature = 0}
+
+Device identifier used to check for class validity 
+
+Definition at line 285 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a9a2091f13bd23e5c5a0d4aaae316aaf3}\label{class_f_steam_v_r_input_device_a9a2091f13bd23e5c5a0d4aaae316aaf3}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!DeviceToControllerMap@{DeviceToControllerMap}}
+\index{DeviceToControllerMap@{DeviceToControllerMap}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{DeviceToControllerMap}{DeviceToControllerMap}}
+{\footnotesize\ttfamily int32 F\+Steam\+V\+R\+Input\+Device\+::\+Device\+To\+Controller\+Map\mbox{[}k\+\_\+un\+Max\+Tracked\+Device\+Count\mbox{]}}
+
+
+
+Definition at line 144 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_add4d4660ece9238e76fbf83970921bf3}\label{class_f_steam_v_r_input_device_add4d4660ece9238e76fbf83970921bf3}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!EditorAppKey@{EditorAppKey}}
+\index{EditorAppKey@{EditorAppKey}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{EditorAppKey}{EditorAppKey}}
+{\footnotesize\ttfamily F\+String F\+Steam\+V\+R\+Input\+Device\+::\+Editor\+App\+Key}
+
+The unique app key used by Steam\+VR to distinguish an Editor Session 
+
+Definition at line 261 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a667ae7ffc19b3d298fe5b7a212fb8f80}\label{class_f_steam_v_r_input_device_a667ae7ffc19b3d298fe5b7a212fb8f80}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!GameFileName@{GameFileName}}
+\index{GameFileName@{GameFileName}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{GameFileName}{GameFileName}}
+{\footnotesize\ttfamily F\+String F\+Steam\+V\+R\+Input\+Device\+::\+Game\+File\+Name}
+
+The filename for this project 
+
+Definition at line 252 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a19070619f84eac78afa1a463feac1b52}\label{class_f_steam_v_r_input_device_a19070619f84eac78afa1a463feac1b52}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!GameProjectName@{GameProjectName}}
+\index{GameProjectName@{GameProjectName}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{GameProjectName}{GameProjectName}}
+{\footnotesize\ttfamily F\+String F\+Steam\+V\+R\+Input\+Device\+::\+Game\+Project\+Name}
+
+The name of the project as defined in the Project Settings\textquotesingle{} Title field 
+
+Definition at line 255 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_acc09d7b144fb33be704181bbc4bff5c1}\label{class_f_steam_v_r_input_device_acc09d7b144fb33be704181bbc4bff5c1}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!GameProjectVersion@{GameProjectVersion}}
+\index{GameProjectVersion@{GameProjectVersion}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{GameProjectVersion}{GameProjectVersion}}
+{\footnotesize\ttfamily F\+String F\+Steam\+V\+R\+Input\+Device\+::\+Game\+Project\+Version}
+
+The version of this project as defined in the Project Settings\textquotesingle{} Version field 
+
+Definition at line 258 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_ac4562a2605d0f598eedcabdd6391617c}\label{class_f_steam_v_r_input_device_ac4562a2605d0f598eedcabdd6391617c}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!GlobalPredictedSecondsFromNow@{GlobalPredictedSecondsFromNow}}
+\index{GlobalPredictedSecondsFromNow@{GlobalPredictedSecondsFromNow}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{GlobalPredictedSecondsFromNow}{GlobalPredictedSecondsFromNow}}
+{\footnotesize\ttfamily float F\+Steam\+V\+R\+Input\+Device\+::\+Global\+Predicted\+Seconds\+From\+Now = -\/9999.f}
+
+The Predicted\+Seconds\+From\+Now parameter for calls to Get Pose Action A value of -\/9999.\+f will trigger a Get\+Pose\+Action\+Data\+For\+Next\+Frame, otherwise a Get\+Pose\+Action\+Relative\+To\+Now will be called 
+
+Definition at line 276 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_aff71f9f4e6b69b4a25a606d2c4fdd6b7}\label{class_f_steam_v_r_input_device_aff71f9f4e6b69b4a25a606d2c4fdd6b7}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!InitialButtonRepeatDelay@{InitialButtonRepeatDelay}}
+\index{InitialButtonRepeatDelay@{InitialButtonRepeatDelay}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{InitialButtonRepeatDelay}{InitialButtonRepeatDelay}}
+{\footnotesize\ttfamily float F\+Steam\+V\+R\+Input\+Device\+::\+Initial\+Button\+Repeat\+Delay}
+
+Delay that will be applied for buttons 
+
+Definition at line 243 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a480e54293a78a2469ec186253819f3b9}\label{class_f_steam_v_r_input_device_a480e54293a78a2469ec186253819f3b9}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!LastInputError@{LastInputError}}
+\index{LastInputError@{LastInputError}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{LastInputError}{LastInputError}}
+{\footnotesize\ttfamily E\+V\+R\+Input\+Error F\+Steam\+V\+R\+Input\+Device\+::\+Last\+Input\+Error = V\+R\+Input\+Error\+\_\+\+None}
+
+The last input error that was encountered. Used for preventing spamming the output log 
+
+Definition at line 240 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_acdb35fe2f1776e393e74539b4e61f0e3}\label{class_f_steam_v_r_input_device_acdb35fe2f1776e393e74539b4e61f0e3}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!LeftControllerFidelity@{LeftControllerFidelity}}
+\index{LeftControllerFidelity@{LeftControllerFidelity}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{LeftControllerFidelity}{LeftControllerFidelity}}
+{\footnotesize\ttfamily E\+V\+R\+Skeletal\+Tracking\+Level F\+Steam\+V\+R\+Input\+Device\+::\+Left\+Controller\+Fidelity}
+
+The skeletal tracking level for the controller in the player\textquotesingle{}s left hand 
+
+Definition at line 279 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_afc56445b4489e2c948c5cb4dbe177ef0}\label{class_f_steam_v_r_input_device_afc56445b4489e2c948c5cb4dbe177ef0}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!MainActionSet@{MainActionSet}}
+\index{MainActionSet@{MainActionSet}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{MainActionSet}{MainActionSet}}
+{\footnotesize\ttfamily V\+R\+Action\+Set\+Handle\+\_\+t F\+Steam\+V\+R\+Input\+Device\+::\+Main\+Action\+Set}
+
+The handle to the action set that will be used in generating the Action Manifest and Controller Bindings 
+
+Definition at line 189 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_ae19123c3d7381e995a642d4c9eade5bf}\label{class_f_steam_v_r_input_device_ae19123c3d7381e995a642d4c9eade5bf}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!MaxUEHandCount@{MaxUEHandCount}}
+\index{MaxUEHandCount@{MaxUEHandCount}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{MaxUEHandCount}{MaxUEHandCount}}
+{\footnotesize\ttfamily int32 F\+Steam\+V\+R\+Input\+Device\+::\+Max\+U\+E\+Hand\+Count\mbox{[}C\+O\+N\+T\+R\+O\+L\+L\+E\+R\+S\+\_\+\+P\+E\+R\+\_\+\+P\+L\+A\+Y\+ER\mbox{]}}
+
+
+
+Definition at line 150 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_afcc696b677a566abc7d9b03bb28bdc25}\label{class_f_steam_v_r_input_device_afcc696b677a566abc7d9b03bb28bdc25}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!NumControllersMapped@{NumControllersMapped}}
+\index{NumControllersMapped@{NumControllersMapped}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{NumControllersMapped}{NumControllersMapped}}
+{\footnotesize\ttfamily int32 F\+Steam\+V\+R\+Input\+Device\+::\+Num\+Controllers\+Mapped}
+
+
+
+Definition at line 138 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a58c91a2aae1f798b0969070b3aa1a5d5}\label{class_f_steam_v_r_input_device_a58c91a2aae1f798b0969070b3aa1a5d5}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!NumTrackersMapped@{NumTrackersMapped}}
+\index{NumTrackersMapped@{NumTrackersMapped}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{NumTrackersMapped}{NumTrackersMapped}}
+{\footnotesize\ttfamily int32 F\+Steam\+V\+R\+Input\+Device\+::\+Num\+Trackers\+Mapped}
+
+
+
+Definition at line 141 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_ab205ec4f7614090dfee08e12438c2e13}\label{class_f_steam_v_r_input_device_ab205ec4f7614090dfee08e12438c2e13}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!RightControllerFidelity@{RightControllerFidelity}}
+\index{RightControllerFidelity@{RightControllerFidelity}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{RightControllerFidelity}{RightControllerFidelity}}
+{\footnotesize\ttfamily E\+V\+R\+Skeletal\+Tracking\+Level F\+Steam\+V\+R\+Input\+Device\+::\+Right\+Controller\+Fidelity}
+
+The skeletal tracking level for the controller in the player\textquotesingle{}s right hand 
+
+Definition at line 282 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a326a377b848dc88405b502d58188dea3}\label{class_f_steam_v_r_input_device_a326a377b848dc88405b502d58188dea3}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!UnrealControllerIdAndHandToDeviceIdMap@{UnrealControllerIdAndHandToDeviceIdMap}}
+\index{UnrealControllerIdAndHandToDeviceIdMap@{UnrealControllerIdAndHandToDeviceIdMap}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{UnrealControllerIdAndHandToDeviceIdMap}{UnrealControllerIdAndHandToDeviceIdMap}}
+{\footnotesize\ttfamily int32 F\+Steam\+V\+R\+Input\+Device\+::\+Unreal\+Controller\+Id\+And\+Hand\+To\+Device\+Id\+Map\mbox{[}Steam\+V\+R\+Input\+Device\+Constants\+::\+Max\+Unreal\+Controllers\mbox{]}\mbox{[}k\+\_\+un\+Max\+Tracked\+Device\+Count\mbox{]}}
+
+
+
+Definition at line 147 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_aff69e15daeef28d805a35b480f29b321}\label{class_f_steam_v_r_input_device_aff69e15daeef28d805a35b480f29b321}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!VRControllerHandleLeft@{VRControllerHandleLeft}}
+\index{VRControllerHandleLeft@{VRControllerHandleLeft}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{VRControllerHandleLeft}{VRControllerHandleLeft}}
+{\footnotesize\ttfamily V\+R\+Action\+Handle\+\_\+t F\+Steam\+V\+R\+Input\+Device\+::\+V\+R\+Controller\+Handle\+Left}
+
+The raw pose handle for the left controller 
+
+Definition at line 192 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a67a1369152b51eefcc88a304e7462863}\label{class_f_steam_v_r_input_device_a67a1369152b51eefcc88a304e7462863}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!VRControllerHandleRight@{VRControllerHandleRight}}
+\index{VRControllerHandleRight@{VRControllerHandleRight}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{VRControllerHandleRight}{VRControllerHandleRight}}
+{\footnotesize\ttfamily V\+R\+Action\+Handle\+\_\+t F\+Steam\+V\+R\+Input\+Device\+::\+V\+R\+Controller\+Handle\+Right}
+
+The raw pose handle for the right controller 
+
+Definition at line 195 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_afb659a81f3e9ad9dea564734f944238b}\label{class_f_steam_v_r_input_device_afb659a81f3e9ad9dea564734f944238b}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!VRSkeletalHandleLeft@{VRSkeletalHandleLeft}}
+\index{VRSkeletalHandleLeft@{VRSkeletalHandleLeft}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{VRSkeletalHandleLeft}{VRSkeletalHandleLeft}}
+{\footnotesize\ttfamily V\+R\+Action\+Handle\+\_\+t F\+Steam\+V\+R\+Input\+Device\+::\+V\+R\+Skeletal\+Handle\+Left}
+
+The handle for the skeletal input of the left hand 
+
+Definition at line 222 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a259560dbd17acf60273235f85b5bcaf0}\label{class_f_steam_v_r_input_device_a259560dbd17acf60273235f85b5bcaf0}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!VRSkeletalHandleRight@{VRSkeletalHandleRight}}
+\index{VRSkeletalHandleRight@{VRSkeletalHandleRight}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{VRSkeletalHandleRight}{VRSkeletalHandleRight}}
+{\footnotesize\ttfamily V\+R\+Action\+Handle\+\_\+t F\+Steam\+V\+R\+Input\+Device\+::\+V\+R\+Skeletal\+Handle\+Right}
+
+The handle for the skeletal input of the right hand 
+
+Definition at line 225 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a213c3972243a513364dbb434f0355919}\label{class_f_steam_v_r_input_device_a213c3972243a513364dbb434f0355919}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!VRSkeletalSummaryDataLeft@{VRSkeletalSummaryDataLeft}}
+\index{VRSkeletalSummaryDataLeft@{VRSkeletalSummaryDataLeft}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{VRSkeletalSummaryDataLeft}{VRSkeletalSummaryDataLeft}}
+{\footnotesize\ttfamily V\+R\+Skeletal\+Summary\+Data\+\_\+t F\+Steam\+V\+R\+Input\+Device\+::\+V\+R\+Skeletal\+Summary\+Data\+Left}
+
+Current skeletal summary input values of the left hand 
+
+Definition at line 234 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_ab2eeefea9f442c82108fa6de32d13a80}\label{class_f_steam_v_r_input_device_ab2eeefea9f442c82108fa6de32d13a80}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!VRSkeletalSummaryDataRight@{VRSkeletalSummaryDataRight}}
+\index{VRSkeletalSummaryDataRight@{VRSkeletalSummaryDataRight}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{VRSkeletalSummaryDataRight}{VRSkeletalSummaryDataRight}}
+{\footnotesize\ttfamily V\+R\+Skeletal\+Summary\+Data\+\_\+t F\+Steam\+V\+R\+Input\+Device\+::\+V\+R\+Skeletal\+Summary\+Data\+Right}
+
+Current skeletal summary input values of the right hand 
+
+Definition at line 237 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a096be3b462fc9f7e595983891c1d54ee}\label{class_f_steam_v_r_input_device_a096be3b462fc9f7e595983891c1d54ee}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!VRSpecial1@{VRSpecial1}}
+\index{VRSpecial1@{VRSpecial1}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{VRSpecial1}{VRSpecial1}}
+{\footnotesize\ttfamily V\+R\+Action\+Handle\+\_\+t F\+Steam\+V\+R\+Input\+Device\+::\+V\+R\+Special1}
+
+The tracker pose tagged as Special1 in UE 
+
+Definition at line 198 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_ac09747a0f6d3e8d37fd6edd2ca004986}\label{class_f_steam_v_r_input_device_ac09747a0f6d3e8d37fd6edd2ca004986}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!VRSpecial2@{VRSpecial2}}
+\index{VRSpecial2@{VRSpecial2}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{VRSpecial2}{VRSpecial2}}
+{\footnotesize\ttfamily V\+R\+Action\+Handle\+\_\+t F\+Steam\+V\+R\+Input\+Device\+::\+V\+R\+Special2}
+
+The tracker pose tagged as Special2 in UE 
+
+Definition at line 201 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_af6a5e67ca7dc5c0cbdefb78528b7ef56}\label{class_f_steam_v_r_input_device_af6a5e67ca7dc5c0cbdefb78528b7ef56}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!VRSpecial3@{VRSpecial3}}
+\index{VRSpecial3@{VRSpecial3}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{VRSpecial3}{VRSpecial3}}
+{\footnotesize\ttfamily V\+R\+Action\+Handle\+\_\+t F\+Steam\+V\+R\+Input\+Device\+::\+V\+R\+Special3}
+
+The tracker pose tagged as Special3 in UE 
+
+Definition at line 204 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_ab01be35b299d60423727a29713053808}\label{class_f_steam_v_r_input_device_ab01be35b299d60423727a29713053808}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!VRSpecial4@{VRSpecial4}}
+\index{VRSpecial4@{VRSpecial4}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{VRSpecial4}{VRSpecial4}}
+{\footnotesize\ttfamily V\+R\+Action\+Handle\+\_\+t F\+Steam\+V\+R\+Input\+Device\+::\+V\+R\+Special4}
+
+The tracker pose tagged as Special4 in UE 
+
+Definition at line 207 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_aa1e377a8d81deea16a3c9a1b605ed985}\label{class_f_steam_v_r_input_device_aa1e377a8d81deea16a3c9a1b605ed985}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!VRSpecial5@{VRSpecial5}}
+\index{VRSpecial5@{VRSpecial5}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{VRSpecial5}{VRSpecial5}}
+{\footnotesize\ttfamily V\+R\+Action\+Handle\+\_\+t F\+Steam\+V\+R\+Input\+Device\+::\+V\+R\+Special5}
+
+The tracker pose tagged as Special5 in UE 
+
+Definition at line 210 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a8c29d8458938743d92374b57bcd630d2}\label{class_f_steam_v_r_input_device_a8c29d8458938743d92374b57bcd630d2}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!VRSpecial6@{VRSpecial6}}
+\index{VRSpecial6@{VRSpecial6}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{VRSpecial6}{VRSpecial6}}
+{\footnotesize\ttfamily V\+R\+Action\+Handle\+\_\+t F\+Steam\+V\+R\+Input\+Device\+::\+V\+R\+Special6}
+
+The tracker pose tagged as Special6 in UE 
+
+Definition at line 213 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a95e3194670cd384dda6843a05a069951}\label{class_f_steam_v_r_input_device_a95e3194670cd384dda6843a05a069951}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!VRSpecial7@{VRSpecial7}}
+\index{VRSpecial7@{VRSpecial7}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{VRSpecial7}{VRSpecial7}}
+{\footnotesize\ttfamily V\+R\+Action\+Handle\+\_\+t F\+Steam\+V\+R\+Input\+Device\+::\+V\+R\+Special7}
+
+The tracker pose tagged as Special7 in UE 
+
+Definition at line 216 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_af5d54f32a6b32cc323be1e784abf01ea}\label{class_f_steam_v_r_input_device_af5d54f32a6b32cc323be1e784abf01ea}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!VRSpecial8@{VRSpecial8}}
+\index{VRSpecial8@{VRSpecial8}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{VRSpecial8}{VRSpecial8}}
+{\footnotesize\ttfamily V\+R\+Action\+Handle\+\_\+t F\+Steam\+V\+R\+Input\+Device\+::\+V\+R\+Special8}
+
+The tracker pose tagged as Special8 in UE 
+
+Definition at line 219 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_a9566fbb5fbf652502026c0fe6e872141}\label{class_f_steam_v_r_input_device_a9566fbb5fbf652502026c0fe6e872141}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!VRVibrationLeft@{VRVibrationLeft}}
+\index{VRVibrationLeft@{VRVibrationLeft}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{VRVibrationLeft}{VRVibrationLeft}}
+{\footnotesize\ttfamily V\+R\+Action\+Handle\+\_\+t F\+Steam\+V\+R\+Input\+Device\+::\+V\+R\+Vibration\+Left}
+
+The handle for the vibration of the right hand 
+
+Definition at line 228 of file Steam\+V\+R\+Input\+Device.\+h.
+
+\mbox{\Hypertarget{class_f_steam_v_r_input_device_adaadeebdf43751fc91096e4c8a76ad85}\label{class_f_steam_v_r_input_device_adaadeebdf43751fc91096e4c8a76ad85}} 
+\index{FSteamVRInputDevice@{FSteamVRInputDevice}!VRVibrationRight@{VRVibrationRight}}
+\index{VRVibrationRight@{VRVibrationRight}!FSteamVRInputDevice@{FSteamVRInputDevice}}
+\subsubsection{\texorpdfstring{VRVibrationRight}{VRVibrationRight}}
+{\footnotesize\ttfamily V\+R\+Action\+Handle\+\_\+t F\+Steam\+V\+R\+Input\+Device\+::\+V\+R\+Vibration\+Right}
+
+The handle for the vibration of the right hand 
+
+Definition at line 231 of file Steam\+V\+R\+Input\+Device.\+h.
+

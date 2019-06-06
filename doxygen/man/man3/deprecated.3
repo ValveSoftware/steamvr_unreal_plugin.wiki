@@ -1,0 +1,18 @@
+.TH "deprecated" 3 "Fri Jun 7 2019" "SteamVR Input Plugin" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+deprecated \- Deprecated List 
+
+.IP "\fBMember \fBFSteamVRInputDevice::DeviceToControllerMap\fP [k_unMaxTrackedDeviceCount]\fP" 1c
+Mapping between SteamVR Legacy Device Ids and UE4s controller mappings  
+.IP "\fBMember \fBFSteamVRInputDevice::MaxUEHandCount\fP [CONTROLLERS_PER_PLAYER]\fP" 1c
+Maximum number of allowed active controllers available to a player  
+.IP "\fBMember \fBFSteamVRInputDevice::NumControllersMapped\fP \fP" 1c
+Number of controllers that are currently active in a session  
+.IP "\fBMember \fBFSteamVRInputDevice::NumTrackersMapped\fP \fP" 1c
+Number of trackers that are currently active in a session  
+.IP "\fBMember \fBFSteamVRInputDevice::UnrealControllerIdAndHandToDeviceIdMap\fP [SteamVRInputDeviceConstants::MaxUnrealControllers][k_unMaxTrackedDeviceCount]\fP" 1c
+Mapping of UE4 devices, hand they are associated with (including 'special' for trackers) and legacy SteamVR device Ids 
+.PP
+

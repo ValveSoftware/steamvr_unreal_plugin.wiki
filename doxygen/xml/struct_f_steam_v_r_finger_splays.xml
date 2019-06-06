@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="struct_f_steam_v_r_finger_splays" kind="struct" language="C++" prot="public">
+    <compoundname>FSteamVRFingerSplays</compoundname>
+    <includes refid="_steam_v_r_input_device_function_library_8h" local="no">SteamVRInputDeviceFunctionLibrary.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="struct_f_steam_v_r_finger_splays_1acb960ee28b2e2ddc1d4b0c54ee1782aa" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRFingerSplays::Thumb_Index</definition>
+        <argsstring></argsstring>
+        <name>Thumb_Index</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" line="154" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" bodystart="154" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_finger_splays_1aeb79437dd70adef382281f9a77d88d3e" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRFingerSplays::Index_Middle</definition>
+        <argsstring></argsstring>
+        <name>Index_Middle</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" line="157" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" bodystart="157" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_finger_splays_1aadb3fcfc52b782a62b6d256cc3fdc975" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRFingerSplays::Middle_Ring</definition>
+        <argsstring></argsstring>
+        <name>Middle_Ring</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" line="160" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" bodystart="160" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_finger_splays_1a4b26ea7ce92a05d2b67c0a20235d29d5" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRFingerSplays::Ring_Pinky</definition>
+        <argsstring></argsstring>
+        <name>Ring_Pinky</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" line="163" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" bodystart="163" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>SteamVR finger splays </para>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" line="150" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" bodystart="149" bodyend="164"/>
+    <listofallmembers>
+      <member refid="struct_f_steam_v_r_finger_splays_1aeb79437dd70adef382281f9a77d88d3e" prot="public" virt="non-virtual"><scope>FSteamVRFingerSplays</scope><name>Index_Middle</name></member>
+      <member refid="struct_f_steam_v_r_finger_splays_1aadb3fcfc52b782a62b6d256cc3fdc975" prot="public" virt="non-virtual"><scope>FSteamVRFingerSplays</scope><name>Middle_Ring</name></member>
+      <member refid="struct_f_steam_v_r_finger_splays_1a4b26ea7ce92a05d2b67c0a20235d29d5" prot="public" virt="non-virtual"><scope>FSteamVRFingerSplays</scope><name>Ring_Pinky</name></member>
+      <member refid="struct_f_steam_v_r_finger_splays_1acb960ee28b2e2ddc1d4b0c54ee1782aa" prot="public" virt="non-virtual"><scope>FSteamVRFingerSplays</scope><name>Thumb_Index</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

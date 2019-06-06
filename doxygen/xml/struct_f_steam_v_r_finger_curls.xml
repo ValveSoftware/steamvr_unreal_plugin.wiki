@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="struct_f_steam_v_r_finger_curls" kind="struct" language="C++" prot="public">
+    <compoundname>FSteamVRFingerCurls</compoundname>
+    <includes refid="_steam_v_r_input_device_function_library_8h" local="no">SteamVRInputDeviceFunctionLibrary.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="struct_f_steam_v_r_finger_curls_1a7452e3e40474759bb54e6af774009a62" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRFingerCurls::Thumb</definition>
+        <argsstring></argsstring>
+        <name>Thumb</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" line="132" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" bodystart="132" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_finger_curls_1a0bc52416b53fd426a68a524b9660f334" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRFingerCurls::Index</definition>
+        <argsstring></argsstring>
+        <name>Index</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" line="135" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" bodystart="135" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_finger_curls_1a11a5cf5e224f46e613d0925591bfd7e9" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRFingerCurls::Middle</definition>
+        <argsstring></argsstring>
+        <name>Middle</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" line="138" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" bodystart="138" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_finger_curls_1ae2cb7111e83936847dbe5325a63be76f" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRFingerCurls::Ring</definition>
+        <argsstring></argsstring>
+        <name>Ring</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" line="141" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" bodystart="141" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_finger_curls_1a520b88fe8ba5ab40e9aa91772ee677ca" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRFingerCurls::Pinky</definition>
+        <argsstring></argsstring>
+        <name>Pinky</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" line="144" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" bodystart="144" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>SteamVR finger curls </para>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" line="128" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h" bodystart="127" bodyend="145"/>
+    <listofallmembers>
+      <member refid="struct_f_steam_v_r_finger_curls_1a0bc52416b53fd426a68a524b9660f334" prot="public" virt="non-virtual"><scope>FSteamVRFingerCurls</scope><name>Index</name></member>
+      <member refid="struct_f_steam_v_r_finger_curls_1a11a5cf5e224f46e613d0925591bfd7e9" prot="public" virt="non-virtual"><scope>FSteamVRFingerCurls</scope><name>Middle</name></member>
+      <member refid="struct_f_steam_v_r_finger_curls_1a520b88fe8ba5ab40e9aa91772ee677ca" prot="public" virt="non-virtual"><scope>FSteamVRFingerCurls</scope><name>Pinky</name></member>
+      <member refid="struct_f_steam_v_r_finger_curls_1ae2cb7111e83936847dbe5325a63be76f" prot="public" virt="non-virtual"><scope>FSteamVRFingerCurls</scope><name>Ring</name></member>
+      <member refid="struct_f_steam_v_r_finger_curls_1a7452e3e40474759bb54e6af774009a62" prot="public" virt="non-virtual"><scope>FSteamVRFingerCurls</scope><name>Thumb</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

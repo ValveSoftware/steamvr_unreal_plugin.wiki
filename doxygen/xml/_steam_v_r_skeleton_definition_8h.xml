@@ -1,0 +1,394 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="_steam_v_r_skeleton_definition_8h" kind="file" language="C++">
+    <compoundname>SteamVRSkeletonDefinition.h</compoundname>
+    <includes local="yes">CoreMinimal.h</includes>
+    <includedby refid="_steam_v_r_input_device_8cpp" local="yes">C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp</includedby>
+    <includedby refid="_steam_v_r_skeleton_definition_8cpp" local="yes">C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRSkeletonDefinition.cpp</includedby>
+    <includedby refid="_anim_node___steam_v_r_input_anim_pose_8h" local="yes">C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h</includedby>
+    <includedby refid="_anim_node___steam_v_r_set_wrist_transform_8h" local="yes">C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRSetWristTransform.h</includedby>
+    <incdepgraph>
+      <node id="316">
+        <label>CoreMinimal.h</label>
+      </node>
+      <node id="315">
+        <label>C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRSkeletonDefinition.h</label>
+        <link refid="_steam_v_r_skeleton_definition_8h"/>
+        <childnode refid="316" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="323">
+        <label>C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/AnimNode_SteamVRSetWristTransform.cpp</label>
+        <link refid="_anim_node___steam_v_r_set_wrist_transform_8cpp_source"/>
+      </node>
+      <node id="321">
+        <label>C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/AnimNode_SteamVRInputAnimPose.cpp</label>
+        <link refid="_anim_node___steam_v_r_input_anim_pose_8cpp_source"/>
+      </node>
+      <node id="322">
+        <label>C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRSetWristTransform.h</label>
+        <link refid="_anim_node___steam_v_r_set_wrist_transform_8h_source"/>
+        <childnode refid="323" relation="include">
+        </childnode>
+      </node>
+      <node id="317">
+        <label>C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRSkeletonDefinition.h</label>
+        <link refid="_steam_v_r_skeleton_definition_8h"/>
+        <childnode refid="318" relation="include">
+        </childnode>
+        <childnode refid="319" relation="include">
+        </childnode>
+        <childnode refid="320" relation="include">
+        </childnode>
+        <childnode refid="322" relation="include">
+        </childnode>
+      </node>
+      <node id="319">
+        <label>C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRSkeletonDefinition.cpp</label>
+        <link refid="_steam_v_r_skeleton_definition_8cpp_source"/>
+      </node>
+      <node id="320">
+        <label>C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h</label>
+        <link refid="_anim_node___steam_v_r_input_anim_pose_8h_source"/>
+        <childnode refid="321" relation="include">
+        </childnode>
+      </node>
+      <node id="318">
+        <label>C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp</label>
+        <link refid="_steam_v_r_input_device_8cpp_source"/>
+      </node>
+    </invincdepgraph>
+    <innernamespace refid="namespace_steam_v_r_skeleton">SteamVRSkeleton</innernamespace>
+      <sectiondef kind="enum">
+      <memberdef kind="enum" id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32" prot="public" static="no" strong="no">
+        <type>int8</type>
+        <name>ESteamVRBone</name>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a58990f8163a5a62122255c4fde48cd42" prot="public">
+          <name>ESteamVRBone_Root</name>
+          <initializer>= 0</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a5370e8458730ad89df80cc1568dca8a0" prot="public">
+          <name>ESteamVRBone_Wrist</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32aa113556e32d76f7b516442a24e8f55ac" prot="public">
+          <name>ESteamVRBone_Thumb0</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a5374a997e3f88a378b8c1473b179e733" prot="public">
+          <name>ESteamVRBone_Thumb1</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a6fc221059adcff934f7801a2df7696be" prot="public">
+          <name>ESteamVRBone_Thumb2</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a02e50c9ed94c3626f9b2b236a652c98a" prot="public">
+          <name>ESteamVRBone_Thumb3</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32abbdc774b2c93718d78f2ac4933787ae7" prot="public">
+          <name>ESteamVRBone_IndexFinger0</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32afe79c38f394910d179aced7abd6910a1" prot="public">
+          <name>ESteamVRBone_IndexFinger1</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a91ab96f20e3b78b567c0c2cefc6f4b1f" prot="public">
+          <name>ESteamVRBone_IndexFinger2</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a227e02a6ae6436ffbe0da9d66bd8ab7c" prot="public">
+          <name>ESteamVRBone_IndexFinger3</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a65160aa1f2eadcbca288aae3fcecfa75" prot="public">
+          <name>ESteamVRBone_IndexFinger4</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a3f719a433a48263df9d8c2c94984f533" prot="public">
+          <name>ESteamVRBone_MiddleFinger0</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32ab2aa1539a8b9bdaaff95173e5b9d0c70" prot="public">
+          <name>ESteamVRBone_MiddleFinger1</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a7047e2d358976d5d59a525213dcd022e" prot="public">
+          <name>ESteamVRBone_MiddleFinger2</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a3f96f85f162ab3eaafdd6275aa736f58" prot="public">
+          <name>ESteamVRBone_MiddleFinger3</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a87d0370e1d0cf324ec18374167da5fbe" prot="public">
+          <name>ESteamVRBone_MiddleFinger4</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32ae22463d9f65e3df75c211a0d6edf411b" prot="public">
+          <name>ESteamVRBone_RingFinger0</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32ab0b4e601411c5af000eff51029beb8fd" prot="public">
+          <name>ESteamVRBone_RingFinger1</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32aafd327e2ed90e5079417d98df064a606" prot="public">
+          <name>ESteamVRBone_RingFinger2</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a0cbe1327714786c3d527b577e3dd5e57" prot="public">
+          <name>ESteamVRBone_RingFinger3</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a7957ebd28c652503010a3e03e3e82c30" prot="public">
+          <name>ESteamVRBone_RingFinger4</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a6f4d6cc291c311c6e96d019049cf5e44" prot="public">
+          <name>ESteamVRBone_PinkyFinger0</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a5e026c7f5186a3f3f9f376d9f857cd1d" prot="public">
+          <name>ESteamVRBone_PinkyFinger1</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32ab1766c1a7e23c7128d92af2993a92fa5" prot="public">
+          <name>ESteamVRBone_PinkyFinger2</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a321d4be9e40867b50390d83408e64770" prot="public">
+          <name>ESteamVRBone_PinkyFinger3</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a4c9f53b3f2c6a8a123f273f2d1998f8a" prot="public">
+          <name>ESteamVRBone_PinkyFinger4</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a06b9862f42728fa5687ba288c68a505c" prot="public">
+          <name>ESteamVRBone_Aux_Thumb</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32ad99987c2b2eb901189e04e95c8c1225f" prot="public">
+          <name>ESteamVRBone_Aux_IndexFinger</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a3f79a2d315e39b9f686b44e84be69198" prot="public">
+          <name>ESteamVRBone_Aux_MiddleFinger</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a5dfce337ad31f9e977620199fc4c5d4e" prot="public">
+          <name>ESteamVRBone_Aux_RingFinger</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a46743dbc2789bdd9dc0f2467000d4626" prot="public">
+          <name>ESteamVRBone_Aux_PinkyFinger</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="_steam_v_r_skeleton_definition_8h_1a89b5da6d50647ea1d4c886afa322df32a128fc63865581f16b009ba833a0b67fb" prot="public">
+          <name>ESteamVRBone_Count</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Enum for each bone in the SteamVR hand skeleton </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRSkeletonDefinition.h" line="39" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRSkeletonDefinition.h" bodystart="38" bodyend="72"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment">Copyright<sp/>2019<sp/>Valve<sp/>Corporation<sp/>under<sp/>https://opensource.org/licenses/BSD-3-Clause</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"></highlight></codeline>
+<codeline lineno="4"><highlight class="comment">Redistribution<sp/>and<sp/>use<sp/>in<sp/>source<sp/>and<sp/>binary<sp/>forms,<sp/>with<sp/>or<sp/>without<sp/>modification,</highlight></codeline>
+<codeline lineno="5"><highlight class="comment">are<sp/>permitted<sp/>provided<sp/>that<sp/>the<sp/>following<sp/>conditions<sp/>are<sp/>met:</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"></highlight></codeline>
+<codeline lineno="7"><highlight class="comment">1.<sp/>Redistributions<sp/>of<sp/>source<sp/>code<sp/>must<sp/>retain<sp/>the<sp/>above<sp/>copyright<sp/>notice,<sp/>this</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/><sp/><sp/>list<sp/>of<sp/>conditions<sp/>and<sp/>the<sp/>following<sp/>disclaimer.</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"></highlight></codeline>
+<codeline lineno="10"><highlight class="comment">2.<sp/>Redistributions<sp/>in<sp/>binary<sp/>form<sp/>must<sp/>reproduce<sp/>the<sp/>above<sp/>copyright<sp/>notice,</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/><sp/><sp/>this<sp/>list<sp/>of<sp/>conditions<sp/>and<sp/>the<sp/>following<sp/>disclaimer<sp/>in<sp/>the<sp/>documentation</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/><sp/><sp/>and/or<sp/>other<sp/>materials<sp/>provided<sp/>with<sp/>the<sp/>distribution.</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"></highlight></codeline>
+<codeline lineno="14"><highlight class="comment">3.<sp/>Neither<sp/>the<sp/>name<sp/>of<sp/>the<sp/>copyright<sp/>holder<sp/>nor<sp/>the<sp/>names<sp/>of<sp/>its<sp/>contributors</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/><sp/><sp/>may<sp/>be<sp/>used<sp/>to<sp/>endorse<sp/>or<sp/>promote<sp/>products<sp/>derived<sp/>from<sp/>this<sp/>software</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/><sp/><sp/>without<sp/>specific<sp/>prior<sp/>written<sp/>permission.</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"></highlight></codeline>
+<codeline lineno="18"><highlight class="comment">THIS<sp/>SOFTWARE<sp/>IS<sp/>PROVIDED<sp/>BY<sp/>THE<sp/>COPYRIGHT<sp/>HOLDERS<sp/>AND<sp/>CONTRIBUTORS<sp/>&quot;AS<sp/>IS&quot;<sp/>AND</highlight></codeline>
+<codeline lineno="19"><highlight class="comment">ANY<sp/>EXPRESS<sp/>OR<sp/>IMPLIED<sp/>WARRANTIES,<sp/>INCLUDING,<sp/>BUT<sp/>NOT<sp/>LIMITED<sp/>TO,<sp/>THE<sp/>IMPLIED</highlight></codeline>
+<codeline lineno="20"><highlight class="comment">WARRANTIES<sp/>OF<sp/>MERCHANTABILITY<sp/>AND<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE<sp/>ARE<sp/>DISCLAIMED.</highlight></codeline>
+<codeline lineno="21"><highlight class="comment">IN<sp/>NO<sp/>EVENT<sp/>SHALL<sp/>THE<sp/>COPYRIGHT<sp/>HOLDER<sp/>OR<sp/>CONTRIBUTORS<sp/>BE<sp/>LIABLE<sp/>FOR<sp/>ANY<sp/>DIRECT,</highlight></codeline>
+<codeline lineno="22"><highlight class="comment">INDIRECT,<sp/>INCIDENTAL,<sp/>SPECIAL,<sp/>EXEMPLARY,<sp/>OR<sp/>CONSEQUENTIAL<sp/>DAMAGES<sp/>(INCLUDING,</highlight></codeline>
+<codeline lineno="23"><highlight class="comment">BUT<sp/>NOT<sp/>LIMITED<sp/>TO,<sp/>PROCUREMENT<sp/>OF<sp/>SUBSTITUTE<sp/>GOODS<sp/>OR<sp/>SERVICES;<sp/>LOSS<sp/>OF<sp/>USE,<sp/>DATA,</highlight></codeline>
+<codeline lineno="24"><highlight class="comment">OR<sp/>PROFITS;<sp/>OR<sp/>BUSINESS<sp/>INTERRUPTION)<sp/>HOWEVER<sp/>CAUSED<sp/>AND<sp/>ON<sp/>ANY<sp/>THEORY<sp/>OF<sp/>LIABILITY,</highlight></codeline>
+<codeline lineno="25"><highlight class="comment">WHETHER<sp/>IN<sp/>CONTRACT,<sp/>STRICT<sp/>LIABILITY,<sp/>OR<sp/>TORT<sp/>(INCLUDING<sp/>NEGLIGENCE<sp/>OR<sp/>OTHERWISE)</highlight></codeline>
+<codeline lineno="26"><highlight class="comment">ARISING<sp/>IN<sp/>ANY<sp/>WAY<sp/>OUT<sp/>OF<sp/>THE<sp/>USE<sp/>OF<sp/>THIS<sp/>SOFTWARE,<sp/>EVEN<sp/>IF<sp/>ADVISED<sp/>OF<sp/>THE</highlight></codeline>
+<codeline lineno="27"><highlight class="comment">POSSIBILITY<sp/>OF<sp/>SUCH<sp/>DAMAGE.</highlight></codeline>
+<codeline lineno="28"><highlight class="comment">*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;CoreMinimal.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>ESteamVRBone<sp/>:<sp/>int8</highlight></codeline>
+<codeline lineno="39"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_Root<sp/>=<sp/>0,</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_Wrist,</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_Thumb0,</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_Thumb1,</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_Thumb2,</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_Thumb3,</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_IndexFinger0,</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_IndexFinger1,</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_IndexFinger2,</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_IndexFinger3,</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_IndexFinger4,</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_MiddleFinger0,</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_MiddleFinger1,</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_MiddleFinger2,</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_MiddleFinger3,</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_MiddleFinger4,</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_RingFinger0,</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_RingFinger1,</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_RingFinger2,</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_RingFinger3,</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_RingFinger4,</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_PinkyFinger0,</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_PinkyFinger1,</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_PinkyFinger2,</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_PinkyFinger3,</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_PinkyFinger4,</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_Aux_Thumb,</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_Aux_IndexFinger,</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_Aux_MiddleFinger,</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_Aux_RingFinger,</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_Aux_PinkyFinger,</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/>ESteamVRBone_Count</highlight></codeline>
+<codeline lineno="72"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="namespace_steam_v_r_skeleton" kindref="compound">SteamVRSkeleton</ref></highlight></codeline>
+<codeline lineno="80"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="82" refid="namespace_steam_v_r_skeleton_1a4696330774f60301c80ba47b29f3aae8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>int32<sp/><sp/><sp/><sp/><ref refid="namespace_steam_v_r_skeleton_1a4696330774f60301c80ba47b29f3aae8" kindref="member">GetBoneCount</ref>()<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>ESteamVRBone_Count;<sp/>}</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>FName&amp;<sp/><sp/><sp/><sp/><ref refid="namespace_steam_v_r_skeleton_1a308fa1b3cad94df7eb672f0ecaafbbdd" kindref="member">GetBoneName</ref>(int32<sp/>nBoneIndex);</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/>int32<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="namespace_steam_v_r_skeleton_1a609bc8056e343aab60c372c4cc2cbbc4" kindref="member">GetParentIndex</ref>(int32<sp/>nBoneIndex);</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/>int32<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="namespace_steam_v_r_skeleton_1af32395ea2e1cc9a010a92011983a55e9" kindref="member">GetChildCount</ref>(int32<sp/>nBoneIndex);</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/>int32<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="namespace_steam_v_r_skeleton_1a937c3d4f9b8ff4065edaa7e406c31040" kindref="member">GetChildIndex</ref>(int32<sp/>nBoneIndex,<sp/>int32<sp/>nChildIndex);</highlight></codeline>
+<codeline lineno="95"><highlight class="normal">};</highlight></codeline>
+    </programlisting>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRSkeletonDefinition.h"/>
+  </compounddef>
+</doxygen>

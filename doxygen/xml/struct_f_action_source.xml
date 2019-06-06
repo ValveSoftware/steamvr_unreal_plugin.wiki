@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="struct_f_action_source" kind="struct" language="C++" prot="public">
+    <compoundname>FActionSource</compoundname>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="struct_f_action_source_1aa4ffee97db4438059c47271dde25261b" prot="public" static="no" mutable="no">
+        <type>FName</type>
+        <definition>FName FActionSource::Mode</definition>
+        <argsstring></argsstring>
+        <name>Mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="262" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="262" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_action_source_1a759bfdb09e396b018ec292adbf4af0fd" prot="public" static="no" mutable="no">
+        <type>FString</type>
+        <definition>FString FActionSource::Path</definition>
+        <argsstring></argsstring>
+        <name>Path</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="263" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="263" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="public-func">
+      <memberdef kind="function" id="struct_f_action_source_1ac1221a754804593d167f7653b7d8ac6a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>FActionSource::FActionSource</definition>
+        <argsstring>()</argsstring>
+        <name>FActionSource</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="265" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="265" bodyend="265"/>
+      </memberdef>
+      <memberdef kind="function" id="struct_f_action_source_1a1292cc269a1ead73f980f13643c99f0c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>FActionSource::FActionSource</definition>
+        <argsstring>(const FName &amp;inMode, const FString &amp;inPath)</argsstring>
+        <name>FActionSource</name>
+        <param>
+          <type>const FName &amp;</type>
+          <declname>inMode</declname>
+        </param>
+        <param>
+          <type>const FString &amp;</type>
+          <declname>inPath</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="266" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="266" bodyend="269"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="261" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="260" bodyend="270"/>
+    <listofallmembers>
+      <member refid="struct_f_action_source_1ac1221a754804593d167f7653b7d8ac6a" prot="public" virt="non-virtual"><scope>FActionSource</scope><name>FActionSource</name></member>
+      <member refid="struct_f_action_source_1a1292cc269a1ead73f980f13643c99f0c" prot="public" virt="non-virtual"><scope>FActionSource</scope><name>FActionSource</name></member>
+      <member refid="struct_f_action_source_1aa4ffee97db4438059c47271dde25261b" prot="public" virt="non-virtual"><scope>FActionSource</scope><name>Mode</name></member>
+      <member refid="struct_f_action_source_1a759bfdb09e396b018ec292adbf4af0fd" prot="public" virt="non-virtual"><scope>FActionSource</scope><name>Path</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

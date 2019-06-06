@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="dir_4d3c89d5109bd232fde5dc15ef0d3b6f" kind="dir">
+    <compoundname>C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private</compoundname>
+    <innerfile refid="_anim_node___steam_v_r_input_anim_pose_8cpp">AnimNode_SteamVRInputAnimPose.cpp</innerfile>
+    <innerfile refid="_anim_node___steam_v_r_set_wrist_transform_8cpp">AnimNode_SteamVRSetWristTransform.cpp</innerfile>
+    <innerfile refid="_steam_v_r_input_device_8cpp">SteamVRInputDevice.cpp</innerfile>
+    <innerfile refid="_steam_v_r_input_device_function_library_8cpp">SteamVRInputDeviceFunctionLibrary.cpp</innerfile>
+    <innerfile refid="_steam_v_r_input_device_module_8cpp">SteamVRInputDeviceModule.cpp</innerfile>
+    <innerfile refid="_steam_v_r_skeleton_definition_8cpp">SteamVRSkeletonDefinition.cpp</innerfile>
+    <innerfile refid="_steam_v_r_tracking_ref_component_8cpp">SteamVRTrackingRefComponent.cpp</innerfile>
+    <innerfile refid="_u_e4_hand_skeleton_definition_8cpp">UE4HandSkeletonDefinition.cpp</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/"/>
+  </compounddef>
+</doxygen>

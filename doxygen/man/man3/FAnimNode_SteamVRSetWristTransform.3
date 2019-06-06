@@ -1,0 +1,64 @@
+.TH "FAnimNode_SteamVRSetWristTransform" 3 "Fri Jun 7 2019" "SteamVR Input Plugin" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+FAnimNode_SteamVRSetWristTransform
+.SH SYNOPSIS
+.br
+.PP
+.PP
+\fC#include <AnimNode_SteamVRSetWristTransform\&.h>\fP
+.PP
+Inherits FAnimNode_Base\&.
+.SS "Public Member Functions"
+
+.in +1c
+.ti -1c
+.RI "virtual void \fBInitialize_AnyThread\fP (const FAnimationInitializeContext &Context) override"
+.br
+.ti -1c
+.RI "virtual void \fBCacheBones_AnyThread\fP (const FAnimationCacheBonesContext &Context) override"
+.br
+.ti -1c
+.RI "virtual void \fBUpdate_AnyThread\fP (const FAnimationUpdateContext &Context) override"
+.br
+.ti -1c
+.RI "virtual void \fBEvaluate_AnyThread\fP (FPoseContext &Output) override"
+.br
+.in -1c
+.SS "Public Attributes"
+
+.in +1c
+.ti -1c
+.RI "FPoseLink \fBReferencePose\fP"
+.br
+.ti -1c
+.RI "EHandSkeleton \fBHandSkeleton\fP = EHandSkeleton::VR_SteamVRHandSkeleton"
+.br
+.ti -1c
+.RI "FPoseLink \fBTargetPose\fP"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Custom animation node that sets the wrist transform of a target pose from a reference pose 
+.PP
+Definition at line 43 of file AnimNode_SteamVRSetWristTransform\&.h\&.
+.SH "Member Data Documentation"
+.PP 
+.SS "EHandSkeleton FAnimNode_SteamVRSetWristTransform::HandSkeleton = EHandSkeleton::VR_SteamVRHandSkeleton"
+What kind of skeleton is used in the reference pose 
+.PP
+Definition at line 53 of file AnimNode_SteamVRSetWristTransform\&.h\&.
+.SS "FPoseLink FAnimNode_SteamVRSetWristTransform::ReferencePose"
+The pose from where we will get the root and/or wrist transform from 
+.PP
+Definition at line 49 of file AnimNode_SteamVRSetWristTransform\&.h\&.
+.SS "FPoseLink FAnimNode_SteamVRSetWristTransform::TargetPose"
+The pose to apply the wrist transform to 
+.PP
+Definition at line 57 of file AnimNode_SteamVRSetWristTransform\&.h\&.
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for SteamVR Input Plugin from the source code\&.

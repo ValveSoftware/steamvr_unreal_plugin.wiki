@@ -1,0 +1,227 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="struct_f_steam_v_r_input_device_1_1_f_input_device_state" kind="struct" language="C++" prot="public">
+    <compoundname>FSteamVRInputDevice::FInputDeviceState</compoundname>
+    <includes refid="_steam_v_r_input_device_8h" local="no">SteamVRInputDevice.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a607b07998acbb5b92bf8c273add6eb96" prot="public" static="no" mutable="no">
+        <type>EControllerHand</type>
+        <definition>EControllerHand FSteamVRInputDevice::FInputDeviceState::Hand</definition>
+        <argsstring></argsstring>
+        <name>Hand</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="155" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="155" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a1a11fa6b8d659b28a0e942040ab34702" prot="public" static="no" mutable="no">
+        <type>uint32</type>
+        <definition>uint32 FSteamVRInputDevice::FInputDeviceState::PacketNum</definition>
+        <argsstring></argsstring>
+        <name>PacketNum</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="156" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="156" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a7dd13bc349dfb0a6bed63b49db5a94a7" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRInputDevice::FInputDeviceState::TouchPadXAnalog</definition>
+        <argsstring></argsstring>
+        <name>TouchPadXAnalog</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="158" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="158" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a65a46bcb4eff9cca3d828dd30b61d88c" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRInputDevice::FInputDeviceState::TouchPadYAnalog</definition>
+        <argsstring></argsstring>
+        <name>TouchPadYAnalog</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="159" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="159" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1ab6ca7c80297abc0ea7e310c635cc2ba9" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRInputDevice::FInputDeviceState::TriggerAnalog</definition>
+        <argsstring></argsstring>
+        <name>TriggerAnalog</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="161" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="161" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a1f06ee4dc2db8c5d2caa6e17cc56b713" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRInputDevice::FInputDeviceState::HandGripAnalog</definition>
+        <argsstring></argsstring>
+        <name>HandGripAnalog</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="163" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="163" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a9185d0f0f51aef16f3c9e7491223ab9f" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRInputDevice::FInputDeviceState::IndexGripAnalog</definition>
+        <argsstring></argsstring>
+        <name>IndexGripAnalog</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="164" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="164" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a7ec7642896047ca69e5f0f1e9d2007b5" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRInputDevice::FInputDeviceState::MiddleGripAnalog</definition>
+        <argsstring></argsstring>
+        <name>MiddleGripAnalog</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="165" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="165" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1accf27c4fe1fbb6fb885683d1154f2412" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRInputDevice::FInputDeviceState::RingGripAnalog</definition>
+        <argsstring></argsstring>
+        <name>RingGripAnalog</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="166" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="166" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a5d867fcb6fd5ebd3f2da3c825769c7a0" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRInputDevice::FInputDeviceState::PinkyGripAnalog</definition>
+        <argsstring></argsstring>
+        <name>PinkyGripAnalog</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="167" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="167" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a7a1af3de9ba11f0847714821cf955363" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRInputDevice::FInputDeviceState::ThumbGripAnalog</definition>
+        <argsstring></argsstring>
+        <name>ThumbGripAnalog</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="168" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="168" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1afc4d54cf996f308c0ae42e62f1d575b1" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRInputDevice::FInputDeviceState::ThumbIndexSplayAnalog</definition>
+        <argsstring></argsstring>
+        <name>ThumbIndexSplayAnalog</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="170" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="170" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a6a3a62cab3491de6dfae41dacb0882d6" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRInputDevice::FInputDeviceState::IndexMiddleSplayAnalog</definition>
+        <argsstring></argsstring>
+        <name>IndexMiddleSplayAnalog</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="171" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="171" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a077b597c17ed1a65b5c59343cdc4daf3" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRInputDevice::FInputDeviceState::MiddleRingSplayAnalog</definition>
+        <argsstring></argsstring>
+        <name>MiddleRingSplayAnalog</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="172" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="172" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a15c10937009cddfa9554ea5751648e7c" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float FSteamVRInputDevice::FInputDeviceState::RingPinkySplayAnalog</definition>
+        <argsstring></argsstring>
+        <name>RingPinkySplayAnalog</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="173" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="173" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Holds the current frame values of a controller, including any SteamVR summary skeletal values </para>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" line="154" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h" bodystart="153" bodyend="174"/>
+    <listofallmembers>
+      <member refid="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a607b07998acbb5b92bf8c273add6eb96" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice::FInputDeviceState</scope><name>Hand</name></member>
+      <member refid="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a1f06ee4dc2db8c5d2caa6e17cc56b713" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice::FInputDeviceState</scope><name>HandGripAnalog</name></member>
+      <member refid="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a9185d0f0f51aef16f3c9e7491223ab9f" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice::FInputDeviceState</scope><name>IndexGripAnalog</name></member>
+      <member refid="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a6a3a62cab3491de6dfae41dacb0882d6" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice::FInputDeviceState</scope><name>IndexMiddleSplayAnalog</name></member>
+      <member refid="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a7ec7642896047ca69e5f0f1e9d2007b5" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice::FInputDeviceState</scope><name>MiddleGripAnalog</name></member>
+      <member refid="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a077b597c17ed1a65b5c59343cdc4daf3" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice::FInputDeviceState</scope><name>MiddleRingSplayAnalog</name></member>
+      <member refid="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a1a11fa6b8d659b28a0e942040ab34702" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice::FInputDeviceState</scope><name>PacketNum</name></member>
+      <member refid="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a5d867fcb6fd5ebd3f2da3c825769c7a0" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice::FInputDeviceState</scope><name>PinkyGripAnalog</name></member>
+      <member refid="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1accf27c4fe1fbb6fb885683d1154f2412" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice::FInputDeviceState</scope><name>RingGripAnalog</name></member>
+      <member refid="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a15c10937009cddfa9554ea5751648e7c" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice::FInputDeviceState</scope><name>RingPinkySplayAnalog</name></member>
+      <member refid="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a7a1af3de9ba11f0847714821cf955363" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice::FInputDeviceState</scope><name>ThumbGripAnalog</name></member>
+      <member refid="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1afc4d54cf996f308c0ae42e62f1d575b1" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice::FInputDeviceState</scope><name>ThumbIndexSplayAnalog</name></member>
+      <member refid="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a7dd13bc349dfb0a6bed63b49db5a94a7" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice::FInputDeviceState</scope><name>TouchPadXAnalog</name></member>
+      <member refid="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1a65a46bcb4eff9cca3d828dd30b61d88c" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice::FInputDeviceState</scope><name>TouchPadYAnalog</name></member>
+      <member refid="struct_f_steam_v_r_input_device_1_1_f_input_device_state_1ab6ca7c80297abc0ea7e310c635cc2ba9" prot="public" virt="non-virtual"><scope>FSteamVRInputDevice::FInputDeviceState</scope><name>TriggerAnalog</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

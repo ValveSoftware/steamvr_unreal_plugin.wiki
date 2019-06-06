@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="dir_1012313fd0f0da228cc40f504aedea85" kind="dir">
+    <compoundname>C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin</compoundname>
+    <innerdir refid="dir_4d729f4a87bda63712098371b85968b5">C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput</innerdir>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="struct_f_steam_v_r_temporary_action" kind="struct" language="C++" prot="public">
+    <compoundname>FSteamVRTemporaryAction</compoundname>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="struct_f_steam_v_r_temporary_action_1a28f83cb88470fc1f88d1fbabb86d3ee8" prot="public" static="no" mutable="no">
+        <type>FKey</type>
+        <definition>FKey FSteamVRTemporaryAction::UE4Key</definition>
+        <argsstring></argsstring>
+        <name>UE4Key</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="429" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="429" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_temporary_action_1ac3e208656260b78a4a835d161e148389" prot="public" static="no" mutable="no">
+        <type>FName</type>
+        <definition>FName FSteamVRTemporaryAction::ActionName</definition>
+        <argsstring></argsstring>
+        <name>ActionName</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="430" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="430" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_f_steam_v_r_temporary_action_1ab27cb4772aceb7aeda541f794c4d7b71" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool FSteamVRTemporaryAction::bIsY</definition>
+        <argsstring></argsstring>
+        <name>bIsY</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="431" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="431" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="public-func">
+      <memberdef kind="function" id="struct_f_steam_v_r_temporary_action_1adc74f75f22b0013e3eeceef4b87d33ab" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>FSteamVRTemporaryAction::FSteamVRTemporaryAction</definition>
+        <argsstring>(const FKey &amp;inUE4Key, const FName &amp;inActionName)</argsstring>
+        <name>FSteamVRTemporaryAction</name>
+        <param>
+          <type>const FKey &amp;</type>
+          <declname>inUE4Key</declname>
+        </param>
+        <param>
+          <type>const FName &amp;</type>
+          <declname>inActionName</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="433" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="433" bodyend="438"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="428" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="427" bodyend="439"/>
+    <listofallmembers>
+      <member refid="struct_f_steam_v_r_temporary_action_1ac3e208656260b78a4a835d161e148389" prot="public" virt="non-virtual"><scope>FSteamVRTemporaryAction</scope><name>ActionName</name></member>
+      <member refid="struct_f_steam_v_r_temporary_action_1ab27cb4772aceb7aeda541f794c4d7b71" prot="public" virt="non-virtual"><scope>FSteamVRTemporaryAction</scope><name>bIsY</name></member>
+      <member refid="struct_f_steam_v_r_temporary_action_1adc74f75f22b0013e3eeceef4b87d33ab" prot="public" virt="non-virtual"><scope>FSteamVRTemporaryAction</scope><name>FSteamVRTemporaryAction</name></member>
+      <member refid="struct_f_steam_v_r_temporary_action_1a28f83cb88470fc1f88d1fbabb86d3ee8" prot="public" virt="non-virtual"><scope>FSteamVRTemporaryAction</scope><name>UE4Key</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

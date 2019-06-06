@@ -1,0 +1,76 @@
+\hypertarget{struct_f_anim_node___steam_v_r_set_wrist_transform}{}\section{F\+Anim\+Node\+\_\+\+Steam\+V\+R\+Set\+Wrist\+Transform Struct Reference}
+\label{struct_f_anim_node___steam_v_r_set_wrist_transform}\index{FAnimNode\_SteamVRSetWristTransform@{FAnimNode\_SteamVRSetWristTransform}}
+
+
+{\ttfamily \#include $<$Anim\+Node\+\_\+\+Steam\+V\+R\+Set\+Wrist\+Transform.\+h$>$}
+
+Inheritance diagram for F\+Anim\+Node\+\_\+\+Steam\+V\+R\+Set\+Wrist\+Transform\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{struct_f_anim_node___steam_v_r_set_wrist_transform}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{struct_f_anim_node___steam_v_r_set_wrist_transform_a7fd4ca9a68b157f2bfeac012c7f2decb}\label{struct_f_anim_node___steam_v_r_set_wrist_transform_a7fd4ca9a68b157f2bfeac012c7f2decb}} 
+virtual void {\bfseries Initialize\+\_\+\+Any\+Thread} (const F\+Animation\+Initialize\+Context \&Context) override
+\item 
+\mbox{\Hypertarget{struct_f_anim_node___steam_v_r_set_wrist_transform_acae602abd3cd2a0df70a83d0f75f739a}\label{struct_f_anim_node___steam_v_r_set_wrist_transform_acae602abd3cd2a0df70a83d0f75f739a}} 
+virtual void {\bfseries Cache\+Bones\+\_\+\+Any\+Thread} (const F\+Animation\+Cache\+Bones\+Context \&Context) override
+\item 
+\mbox{\Hypertarget{struct_f_anim_node___steam_v_r_set_wrist_transform_aaeeb51645f506d02e4b6a5854908d3b0}\label{struct_f_anim_node___steam_v_r_set_wrist_transform_aaeeb51645f506d02e4b6a5854908d3b0}} 
+virtual void {\bfseries Update\+\_\+\+Any\+Thread} (const F\+Animation\+Update\+Context \&Context) override
+\item 
+\mbox{\Hypertarget{struct_f_anim_node___steam_v_r_set_wrist_transform_a656a500115067970e5ae26cc3cd2a6de}\label{struct_f_anim_node___steam_v_r_set_wrist_transform_a656a500115067970e5ae26cc3cd2a6de}} 
+virtual void {\bfseries Evaluate\+\_\+\+Any\+Thread} (F\+Pose\+Context \&Output) override
+\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+F\+Pose\+Link \mbox{\hyperlink{struct_f_anim_node___steam_v_r_set_wrist_transform_a66e7cce9c6f2b3734d7ef40fea923906}{Reference\+Pose}}
+\item 
+E\+Hand\+Skeleton \mbox{\hyperlink{struct_f_anim_node___steam_v_r_set_wrist_transform_a2a867476441f1a28c0528992484bc3af}{Hand\+Skeleton}} = E\+Hand\+Skeleton\+::\+V\+R\+\_\+\+Steam\+V\+R\+Hand\+Skeleton
+\item 
+F\+Pose\+Link \mbox{\hyperlink{struct_f_anim_node___steam_v_r_set_wrist_transform_acc2357f545dd17c13e53170acef3e64f}{Target\+Pose}}
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Custom animation node that sets the wrist transform of a target pose from a reference pose 
+
+Definition at line 43 of file Anim\+Node\+\_\+\+Steam\+V\+R\+Set\+Wrist\+Transform.\+h.
+
+
+
+\subsection{Member Data Documentation}
+\mbox{\Hypertarget{struct_f_anim_node___steam_v_r_set_wrist_transform_a2a867476441f1a28c0528992484bc3af}\label{struct_f_anim_node___steam_v_r_set_wrist_transform_a2a867476441f1a28c0528992484bc3af}} 
+\index{FAnimNode\_SteamVRSetWristTransform@{FAnimNode\_SteamVRSetWristTransform}!HandSkeleton@{HandSkeleton}}
+\index{HandSkeleton@{HandSkeleton}!FAnimNode\_SteamVRSetWristTransform@{FAnimNode\_SteamVRSetWristTransform}}
+\subsubsection{\texorpdfstring{HandSkeleton}{HandSkeleton}}
+{\footnotesize\ttfamily E\+Hand\+Skeleton F\+Anim\+Node\+\_\+\+Steam\+V\+R\+Set\+Wrist\+Transform\+::\+Hand\+Skeleton = E\+Hand\+Skeleton\+::\+V\+R\+\_\+\+Steam\+V\+R\+Hand\+Skeleton}
+
+What kind of skeleton is used in the reference pose 
+
+Definition at line 53 of file Anim\+Node\+\_\+\+Steam\+V\+R\+Set\+Wrist\+Transform.\+h.
+
+\mbox{\Hypertarget{struct_f_anim_node___steam_v_r_set_wrist_transform_a66e7cce9c6f2b3734d7ef40fea923906}\label{struct_f_anim_node___steam_v_r_set_wrist_transform_a66e7cce9c6f2b3734d7ef40fea923906}} 
+\index{FAnimNode\_SteamVRSetWristTransform@{FAnimNode\_SteamVRSetWristTransform}!ReferencePose@{ReferencePose}}
+\index{ReferencePose@{ReferencePose}!FAnimNode\_SteamVRSetWristTransform@{FAnimNode\_SteamVRSetWristTransform}}
+\subsubsection{\texorpdfstring{ReferencePose}{ReferencePose}}
+{\footnotesize\ttfamily F\+Pose\+Link F\+Anim\+Node\+\_\+\+Steam\+V\+R\+Set\+Wrist\+Transform\+::\+Reference\+Pose}
+
+The pose from where we will get the root and/or wrist transform from 
+
+Definition at line 49 of file Anim\+Node\+\_\+\+Steam\+V\+R\+Set\+Wrist\+Transform.\+h.
+
+\mbox{\Hypertarget{struct_f_anim_node___steam_v_r_set_wrist_transform_acc2357f545dd17c13e53170acef3e64f}\label{struct_f_anim_node___steam_v_r_set_wrist_transform_acc2357f545dd17c13e53170acef3e64f}} 
+\index{FAnimNode\_SteamVRSetWristTransform@{FAnimNode\_SteamVRSetWristTransform}!TargetPose@{TargetPose}}
+\index{TargetPose@{TargetPose}!FAnimNode\_SteamVRSetWristTransform@{FAnimNode\_SteamVRSetWristTransform}}
+\subsubsection{\texorpdfstring{TargetPose}{TargetPose}}
+{\footnotesize\ttfamily F\+Pose\+Link F\+Anim\+Node\+\_\+\+Steam\+V\+R\+Set\+Wrist\+Transform\+::\+Target\+Pose}
+
+The pose to apply the wrist transform to 
+
+Definition at line 57 of file Anim\+Node\+\_\+\+Steam\+V\+R\+Set\+Wrist\+Transform.\+h.
+

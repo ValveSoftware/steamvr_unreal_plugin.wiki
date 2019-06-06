@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="dir_407b0cd31ec475c2f17e79fd581dc220" kind="dir">
+    <compoundname>C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice</compoundname>
+    <innerdir refid="dir_4d3c89d5109bd232fde5dc15ef0d3b6f">C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private</innerdir>
+    <innerdir refid="dir_e58d618458a4da3abae936fdfa488e07">C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public</innerdir>
+    <innerfile refid="_steam_v_r_input_device_8_build_8cs">SteamVRInputDevice.Build.cs</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/"/>
+  </compounddef>
+</doxygen>

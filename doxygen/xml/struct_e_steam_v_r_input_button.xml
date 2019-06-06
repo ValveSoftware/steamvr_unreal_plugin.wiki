@@ -1,0 +1,216 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="struct_e_steam_v_r_input_button" kind="struct" language="C++" prot="public">
+    <compoundname>ESteamVRInputButton</compoundname>
+      <sectiondef kind="public-type">
+      <memberdef kind="enum" id="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8" prot="public" static="no" strong="no">
+        <type></type>
+        <name>Type</name>
+        <enumvalue id="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8a9b7cc587c9496a04e98dc2b1d875d4a5" prot="public">
+          <name>System</name>
+          <initializer>= 0</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8aa32ec19ec6af2d19e5a28fc0965c640e" prot="public">
+          <name>ApplicationMenu</name>
+          <initializer>= 1</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8ac1f928a8167c8dcd472be2705b0a158f" prot="public">
+          <name>Grip</name>
+          <initializer>= 2</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8ae4d3209943c317c9dec4bbf084d96cf2" prot="public">
+          <name>DPadLeft</name>
+          <initializer>= 3</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8aecf0ff06341ea920d756878c52d5ef0f" prot="public">
+          <name>DPadUp</name>
+          <initializer>= 4</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8a6f3400eac13386b481d79606eedd3e9e" prot="public">
+          <name>DPadRight</name>
+          <initializer>= 5</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8a1814b23a169969710e27ae8ce1ede6af" prot="public">
+          <name>DPadDown</name>
+          <initializer>= 6</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8a9232dbe571c4747f7b8bc78299f59e7f" prot="public">
+          <name>ButtonA</name>
+          <initializer>= 7</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8adf5bbf15eaf8a77c223809c81d34fe5d" prot="public">
+          <name>ProximitySensor</name>
+          <initializer>= 31</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8a7d11d376bf7ca35ebb3546237a33881a" prot="public">
+          <name>Axis0</name>
+          <initializer>= 32</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8ae91c17e85a5bcc731e5c784fdc5fd84c" prot="public">
+          <name>Axis1</name>
+          <initializer>= 33</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8a60c3982fff4305149d3e765c32e8d8d5" prot="public">
+          <name>Axis2</name>
+          <initializer>= 34</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8a55fd09c46cab1a78ea8a1cfd21b7d143" prot="public">
+          <name>Axis3</name>
+          <initializer>= 35</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8ae5311d8723d86979b8c48c41c1e8f227" prot="public">
+          <name>Axis4</name>
+          <initializer>= 36</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8a4a9891730842e8fbfe4f1c50b5b7bad9" prot="public">
+          <name>Touchpad</name>
+          <initializer>= Axis0</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8a43ff33b107385d36f7d151594848a21b" prot="public">
+          <name>Trigger</name>
+          <initializer>=Axis1</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8add9a78f250e32c156ffdc32ac595069b" prot="public">
+          <name>DashboardBack</name>
+          <initializer>=Grip</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8a65c87fa7b90351d39a24eb5ff735c8e8" prot="public">
+          <name>KnucklesA</name>
+          <initializer>=Grip</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8adcfd93d747f3d6bde459f734b7272e86" prot="public">
+          <name>KnucklesB</name>
+          <initializer>=ApplicationMenu</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8a9428eb21157d65314552163250952888" prot="public">
+          <name>KnucklesJoyStick</name>
+          <initializer>=Axis3</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8ad3dab86078702bf851f5850f30094090" prot="public">
+          <name>TotalButtonCount</name>
+          <initializer>= 64</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="133" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="132" bodyend="158"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" line="131" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputTypes.h" bodystart="130" bodyend="159"/>
+    <listofallmembers>
+      <member refid="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8aa32ec19ec6af2d19e5a28fc0965c640e" prot="public" virt="non-virtual"><scope>ESteamVRInputButton</scope><name>ApplicationMenu</name></member>
+      <member refid="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8a7d11d376bf7ca35ebb3546237a33881a" prot="public" virt="non-virtual"><scope>ESteamVRInputButton</scope><name>Axis0</name></member>
+      <member refid="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8ae91c17e85a5bcc731e5c784fdc5fd84c" prot="public" virt="non-virtual"><scope>ESteamVRInputButton</scope><name>Axis1</name></member>
+      <member refid="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8a60c3982fff4305149d3e765c32e8d8d5" prot="public" virt="non-virtual"><scope>ESteamVRInputButton</scope><name>Axis2</name></member>
+      <member refid="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8a55fd09c46cab1a78ea8a1cfd21b7d143" prot="public" virt="non-virtual"><scope>ESteamVRInputButton</scope><name>Axis3</name></member>
+      <member refid="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8ae5311d8723d86979b8c48c41c1e8f227" prot="public" virt="non-virtual"><scope>ESteamVRInputButton</scope><name>Axis4</name></member>
+      <member refid="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8a9232dbe571c4747f7b8bc78299f59e7f" prot="public" virt="non-virtual"><scope>ESteamVRInputButton</scope><name>ButtonA</name></member>
+      <member refid="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8add9a78f250e32c156ffdc32ac595069b" prot="public" virt="non-virtual"><scope>ESteamVRInputButton</scope><name>DashboardBack</name></member>
+      <member refid="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8a1814b23a169969710e27ae8ce1ede6af" prot="public" virt="non-virtual"><scope>ESteamVRInputButton</scope><name>DPadDown</name></member>
+      <member refid="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8ae4d3209943c317c9dec4bbf084d96cf2" prot="public" virt="non-virtual"><scope>ESteamVRInputButton</scope><name>DPadLeft</name></member>
+      <member refid="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8a6f3400eac13386b481d79606eedd3e9e" prot="public" virt="non-virtual"><scope>ESteamVRInputButton</scope><name>DPadRight</name></member>
+      <member refid="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8aecf0ff06341ea920d756878c52d5ef0f" prot="public" virt="non-virtual"><scope>ESteamVRInputButton</scope><name>DPadUp</name></member>
+      <member refid="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8ac1f928a8167c8dcd472be2705b0a158f" prot="public" virt="non-virtual"><scope>ESteamVRInputButton</scope><name>Grip</name></member>
+      <member refid="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8a65c87fa7b90351d39a24eb5ff735c8e8" prot="public" virt="non-virtual"><scope>ESteamVRInputButton</scope><name>KnucklesA</name></member>
+      <member refid="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8adcfd93d747f3d6bde459f734b7272e86" prot="public" virt="non-virtual"><scope>ESteamVRInputButton</scope><name>KnucklesB</name></member>
+      <member refid="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8a9428eb21157d65314552163250952888" prot="public" virt="non-virtual"><scope>ESteamVRInputButton</scope><name>KnucklesJoyStick</name></member>
+      <member refid="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8adf5bbf15eaf8a77c223809c81d34fe5d" prot="public" virt="non-virtual"><scope>ESteamVRInputButton</scope><name>ProximitySensor</name></member>
+      <member refid="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8a9b7cc587c9496a04e98dc2b1d875d4a5" prot="public" virt="non-virtual"><scope>ESteamVRInputButton</scope><name>System</name></member>
+      <member refid="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8ad3dab86078702bf851f5850f30094090" prot="public" virt="non-virtual"><scope>ESteamVRInputButton</scope><name>TotalButtonCount</name></member>
+      <member refid="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8a4a9891730842e8fbfe4f1c50b5b7bad9" prot="public" virt="non-virtual"><scope>ESteamVRInputButton</scope><name>Touchpad</name></member>
+      <member refid="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8a43ff33b107385d36f7d151594848a21b" prot="public" virt="non-virtual"><scope>ESteamVRInputButton</scope><name>Trigger</name></member>
+      <member refid="struct_e_steam_v_r_input_button_1a9f1f24151c41fb55ba225cfe17da9ef8" prot="public" virt="non-virtual"><scope>ESteamVRInputButton</scope><name>Type</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

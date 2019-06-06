@@ -1,0 +1,621 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="namespace_windows_m_r_keys" kind="namespace" language="C++">
+    <compoundname>WindowsMRKeys</compoundname>
+      <sectiondef kind="func">
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a8f10294e582898feb07443ec528e0ed6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Application_Press_Left</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Application_Press_Left&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Application_Press_Left</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Application_Press_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="289" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a4acda57c064927b4551feb57fa148cf2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Application_Press_Right</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Application_Press_Right&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Application_Press_Right</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Application_Press_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="290" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a10f050915614f751093fc6fba3e1df5d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Joystick_Press_Left</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Joystick_Press_Left&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Joystick_Press_Left</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Joystick_Press_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="293" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1af37b937b1a45ce3a8b859709157df281" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Joystick_Press_Right</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Joystick_Press_Right&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Joystick_Press_Right</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Joystick_Press_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="294" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a8a74ee6a5186e0f130c7e07cd0cc79b7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Joystick_X_Left</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Joystick_X_Left&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Joystick_X_Left</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Joystick_X_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="296" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a22dd2cf106a4413eb7816641d3dedc8b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Joystick_Y_Left</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Joystick_Y_Left&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Joystick_Y_Left</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Joystick_Y_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="297" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ac1a893d7f8f7dc5fb0520ecc5b8d5f9a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Joystick_X_Right</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Joystick_X_Right&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Joystick_X_Right</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Joystick_X_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="298" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a198eecb888bfd67c3474830392786712" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Joystick_Y_Right</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Joystick_Y_Right&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Joystick_Y_Right</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Joystick_Y_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="299" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ad1590a7a774afdd25ce48235bbb6f2a3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Joystick_Up_Left</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Joystick_Up_Left&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Joystick_Up_Left</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Joystick_Up_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="302" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a95050f66e7d674c53c483ca80931bd3b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Joystick_Down_Left</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Joystick_Down_Left&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Joystick_Down_Left</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Joystick_Down_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="303" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a5e2b395f62354827de1832e139397b71" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Joystick_L_Left</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Joystick_L_Left&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Joystick_L_Left</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Joystick_L_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="304" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a3c14523b9763cab340cf5ab14d157621" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Joystick_R_Left</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Joystick_R_Left&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Joystick_R_Left</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Joystick_R_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="305" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a1723e0f75e09b6a1e22b989b7868355f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Joystick_Up_Right</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Joystick_Up_Right&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Joystick_Up_Right</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Joystick_Up_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="307" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a196cf1faf8018df5d4c4051a0162aac4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Joystick_Down_Right</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Joystick_Down_Right&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Joystick_Down_Right</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Joystick_Down_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="308" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1aaf3fca4fa7e37d4b3319c8b4a9e04dc4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Joystick_L_Right</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Joystick_L_Right&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Joystick_L_Right</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Joystick_L_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="309" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a63c5d3cffccad96a8ea5ec65724752cd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Joystick_R_Right</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Joystick_R_Right&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Joystick_R_Right</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Joystick_R_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="310" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ae489629e68221edcd319444b13993a01" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Grip_Press_Left</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Grip_Press_Left&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Grip_Press_Left</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Grip_Press_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="313" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1abdeb0a9eb2339ff65ad491413f24b722" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Grip_Press_Right</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Grip_Press_Right&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Grip_Press_Right</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Grip_Press_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="314" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a06d93ee83719d1b0d8d644a5f88dd17b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Trigger_Press_Left</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Trigger_Press_Left&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Trigger_Press_Left</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Trigger_Press_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="317" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a79b7c71f97aed30dc8bf106282603128" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Trigger_Pull_Left</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Trigger_Pull_Left&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Trigger_Pull_Left</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Trigger_Pull_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="318" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a3d4586dfffaa4acc1320380af0d1ea3e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Trigger_Press_Right</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Trigger_Press_Right&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Trigger_Press_Right</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Trigger_Press_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="320" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a3f039985d1ca784d30c942cbd2899cdc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Trigger_Pull_Right</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Trigger_Pull_Right&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Trigger_Pull_Right</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Trigger_Pull_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="321" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a36fa26fd787e5ab5512ed9601de0fa28" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Trackpad_Press_Left</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Trackpad_Press_Left&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Trackpad_Press_Left</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Trackpad_Press_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="324" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a30f96c2962a0a80f93055ffbf976a4ec" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Trackpad_Touch_Left</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Trackpad_Touch_Left&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Trackpad_Touch_Left</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Trackpad_Touch_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="325" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1acd7950b9df49420236c44fce1ed1813d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Trackpad_X_Left</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Trackpad_X_Left&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Trackpad_X_Left</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Trackpad_X_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="326" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a5dd036c47012b7ac90a3fddee6a2e1dc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Trackpad_Y_Left</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Trackpad_Y_Left&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Trackpad_Y_Left</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Trackpad_Y_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="327" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a858da3bdb9a5bed950c5532ba0e9551f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Trackpad_Press_Right</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Trackpad_Press_Right&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Trackpad_Press_Right</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Trackpad_Press_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="329" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a801ef00dbba0b292d9764582ec9b77be" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Trackpad_Touch_Right</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Trackpad_Touch_Right&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Trackpad_Touch_Right</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Trackpad_Touch_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="330" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a87be9dee6d2afc7bf9fb424c099da262" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Trackpad_X_Right</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Trackpad_X_Right&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Trackpad_X_Right</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Trackpad_X_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="331" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ade284504db05528ae849bd8568c41f03" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Trackpad_Y_Right</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Trackpad_Y_Right&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Trackpad_Y_Right</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Trackpad_Y_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="332" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a66bb0855270e8226b4fde803a545ffd2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Trackpad_Up_Left</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Trackpad_Up_Left&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Trackpad_Up_Left</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Trackpad_Up_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="335" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1ae73750ceaadbab2905889d2639070fbe" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Trackpad_Down_Left</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Trackpad_Down_Left&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Trackpad_Down_Left</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Trackpad_Down_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="336" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a6bb3223047404d829e1023baca37e761" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Trackpad_Up_Right</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Trackpad_Up_Right&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Trackpad_Up_Right</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Trackpad_Up_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="337" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a2cf902c8f605be278d592cd19a4b0a99" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Trackpad_Down_Right</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Trackpad_Down_Right&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Trackpad_Down_Right</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Trackpad_Down_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="338" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a34bab00fd53042d3ebe515063eb131c2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Trackpad_L_Left</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Trackpad_L_Left&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Trackpad_L_Left</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Trackpad_L_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="340" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a20a164420d40b7468c1685ad1c6a6587" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Trackpad_R_Left</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Trackpad_R_Left&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Trackpad_R_Left</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Trackpad_R_Left&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="341" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1aeab9a894c95c240deb1ba4269bebb843" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Trackpad_L_Right</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Trackpad_L_Right&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Trackpad_L_Right</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Trackpad_L_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="342" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="_steam_v_r_controller_keys_8h_1a30ba654bd7845c480dd5b29547e6ce1e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const FKey</type>
+        <definition>const FKey WindowsMRKeys::SteamVR_Windows_MR_Controller_Trackpad_R_Right</definition>
+        <argsstring>(&quot;SteamVR_Windows_MR_Controller_Trackpad_R_Right&quot;)</argsstring>
+        <name>SteamVR_Windows_MR_Controller_Trackpad_R_Right</name>
+        <param>
+          <type>&quot;SteamVR_Windows_MR_Controller_Trackpad_R_Right&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="343" column="1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRControllerKeys.h" line="287" column="1"/>
+  </compounddef>
+</doxygen>

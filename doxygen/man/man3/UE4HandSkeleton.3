@@ -1,0 +1,58 @@
+.TH "UE4HandSkeleton" 3 "Fri Jun 7 2019" "SteamVR Input Plugin" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+UE4HandSkeleton
+.SH SYNOPSIS
+.br
+.PP
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "TArray< TArray< int32 > > \fBCreateChildList\fP ()"
+.br
+.ti -1c
+.RI "const FName & \fBGetBoneName\fP (int32 nBoneIndex)"
+.br
+.ti -1c
+.RI "int32 \fBGetParentIndex\fP (int32 nBoneIndex)"
+.br
+.ti -1c
+.RI "int32 \fBGetChildCount\fP (int32 nBoneIndex)"
+.br
+.ti -1c
+.RI "int32 \fBGetChildIndex\fP (int32 nBoneIndex, int32 nChildIndex)"
+.br
+.ti -1c
+.RI "int32 \fBGetBoneCount\fP ()"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+Convenience functions to access static data as defined by the UE4 VR reference hand skeleton 
+.SH "Function Documentation"
+.PP 
+.SS "int32 UE4HandSkeleton::GetBoneCount ()\fC [inline]\fP"
+Returns the number of bones in the skeleton 
+.PP
+Definition at line 67 of file UE4HandSkeletonDefinition\&.h\&.
+.SS "const FName & UE4HandSkeleton::GetBoneName (int32 nBoneIndex)"
+Returns the name of the bone at the given index 
+.PP
+Definition at line 103 of file UE4HandSkeletonDefinition\&.cpp\&.
+.SS "int32 UE4HandSkeleton::GetChildCount (int32 nBoneIndex)"
+Returns the number of children of the given bone 
+.PP
+Definition at line 117 of file UE4HandSkeletonDefinition\&.cpp\&.
+.SS "int32 UE4HandSkeleton::GetChildIndex (int32 nBoneIndex, int32 nChildIndex)"
+Returns the index of the nth child of the given bone 
+.PP
+Definition at line 124 of file UE4HandSkeletonDefinition\&.cpp\&.
+.SS "int32 UE4HandSkeleton::GetParentIndex (int32 nBoneIndex)"
+Returns the index of the parent bone of the given bone\&. Returns -1 if the bone does not have a parent 
+.PP
+Definition at line 110 of file UE4HandSkeletonDefinition\&.cpp\&.
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for SteamVR Input Plugin from the source code\&.

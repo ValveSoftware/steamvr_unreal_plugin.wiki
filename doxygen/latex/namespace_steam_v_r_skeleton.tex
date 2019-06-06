@@ -1,0 +1,74 @@
+\hypertarget{namespace_steam_v_r_skeleton}{}\section{Steam\+V\+R\+Skeleton Namespace Reference}
+\label{namespace_steam_v_r_skeleton}\index{SteamVRSkeleton@{SteamVRSkeleton}}
+\subsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{namespace_steam_v_r_skeleton_a1040c5e99ec86638acd5e2b1bdf2160b}\label{namespace_steam_v_r_skeleton_a1040c5e99ec86638acd5e2b1bdf2160b}} 
+T\+Array$<$ T\+Array$<$ int32 $>$ $>$ {\bfseries Create\+Child\+List} ()
+\item 
+const F\+Name \& \mbox{\hyperlink{namespace_steam_v_r_skeleton_a308fa1b3cad94df7eb672f0ecaafbbdd}{Get\+Bone\+Name}} (int32 n\+Bone\+Index)
+\item 
+int32 \mbox{\hyperlink{namespace_steam_v_r_skeleton_a609bc8056e343aab60c372c4cc2cbbc4}{Get\+Parent\+Index}} (int32 n\+Bone\+Index)
+\item 
+int32 \mbox{\hyperlink{namespace_steam_v_r_skeleton_af32395ea2e1cc9a010a92011983a55e9}{Get\+Child\+Count}} (int32 n\+Bone\+Index)
+\item 
+int32 \mbox{\hyperlink{namespace_steam_v_r_skeleton_a937c3d4f9b8ff4065edaa7e406c31040}{Get\+Child\+Index}} (int32 n\+Bone\+Index, int32 n\+Child\+Index)
+\item 
+int32 \mbox{\hyperlink{namespace_steam_v_r_skeleton_a4696330774f60301c80ba47b29f3aae8}{Get\+Bone\+Count}} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Convenience functions to access static data as defined by the Steam\+VR Skeletal Input skeleton 
+
+\subsection{Function Documentation}
+\mbox{\Hypertarget{namespace_steam_v_r_skeleton_a4696330774f60301c80ba47b29f3aae8}\label{namespace_steam_v_r_skeleton_a4696330774f60301c80ba47b29f3aae8}} 
+\index{SteamVRSkeleton@{SteamVRSkeleton}!GetBoneCount@{GetBoneCount}}
+\index{GetBoneCount@{GetBoneCount}!SteamVRSkeleton@{SteamVRSkeleton}}
+\subsubsection{\texorpdfstring{GetBoneCount()}{GetBoneCount()}}
+{\footnotesize\ttfamily int32 Steam\+V\+R\+Skeleton\+::\+Get\+Bone\+Count (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+Returns the number of bones in the skeleton 
+
+Definition at line 82 of file Steam\+V\+R\+Skeleton\+Definition.\+h.
+
+\mbox{\Hypertarget{namespace_steam_v_r_skeleton_a308fa1b3cad94df7eb672f0ecaafbbdd}\label{namespace_steam_v_r_skeleton_a308fa1b3cad94df7eb672f0ecaafbbdd}} 
+\index{SteamVRSkeleton@{SteamVRSkeleton}!GetBoneName@{GetBoneName}}
+\index{GetBoneName@{GetBoneName}!SteamVRSkeleton@{SteamVRSkeleton}}
+\subsubsection{\texorpdfstring{GetBoneName()}{GetBoneName()}}
+{\footnotesize\ttfamily const F\+Name \& Steam\+V\+R\+Skeleton\+::\+Get\+Bone\+Name (\begin{DoxyParamCaption}\item[{int32}]{n\+Bone\+Index }\end{DoxyParamCaption})}
+
+Returns the name of the bone at the given index 
+
+Definition at line 133 of file Steam\+V\+R\+Skeleton\+Definition.\+cpp.
+
+\mbox{\Hypertarget{namespace_steam_v_r_skeleton_af32395ea2e1cc9a010a92011983a55e9}\label{namespace_steam_v_r_skeleton_af32395ea2e1cc9a010a92011983a55e9}} 
+\index{SteamVRSkeleton@{SteamVRSkeleton}!GetChildCount@{GetChildCount}}
+\index{GetChildCount@{GetChildCount}!SteamVRSkeleton@{SteamVRSkeleton}}
+\subsubsection{\texorpdfstring{GetChildCount()}{GetChildCount()}}
+{\footnotesize\ttfamily int32 Steam\+V\+R\+Skeleton\+::\+Get\+Child\+Count (\begin{DoxyParamCaption}\item[{int32}]{n\+Bone\+Index }\end{DoxyParamCaption})}
+
+Returns the number of children of the given bone 
+
+Definition at line 147 of file Steam\+V\+R\+Skeleton\+Definition.\+cpp.
+
+\mbox{\Hypertarget{namespace_steam_v_r_skeleton_a937c3d4f9b8ff4065edaa7e406c31040}\label{namespace_steam_v_r_skeleton_a937c3d4f9b8ff4065edaa7e406c31040}} 
+\index{SteamVRSkeleton@{SteamVRSkeleton}!GetChildIndex@{GetChildIndex}}
+\index{GetChildIndex@{GetChildIndex}!SteamVRSkeleton@{SteamVRSkeleton}}
+\subsubsection{\texorpdfstring{GetChildIndex()}{GetChildIndex()}}
+{\footnotesize\ttfamily int32 Steam\+V\+R\+Skeleton\+::\+Get\+Child\+Index (\begin{DoxyParamCaption}\item[{int32}]{n\+Bone\+Index,  }\item[{int32}]{n\+Child\+Index }\end{DoxyParamCaption})}
+
+Returns the index of the nth child of the given bone 
+
+Definition at line 154 of file Steam\+V\+R\+Skeleton\+Definition.\+cpp.
+
+\mbox{\Hypertarget{namespace_steam_v_r_skeleton_a609bc8056e343aab60c372c4cc2cbbc4}\label{namespace_steam_v_r_skeleton_a609bc8056e343aab60c372c4cc2cbbc4}} 
+\index{SteamVRSkeleton@{SteamVRSkeleton}!GetParentIndex@{GetParentIndex}}
+\index{GetParentIndex@{GetParentIndex}!SteamVRSkeleton@{SteamVRSkeleton}}
+\subsubsection{\texorpdfstring{GetParentIndex()}{GetParentIndex()}}
+{\footnotesize\ttfamily int32 Steam\+V\+R\+Skeleton\+::\+Get\+Parent\+Index (\begin{DoxyParamCaption}\item[{int32}]{n\+Bone\+Index }\end{DoxyParamCaption})}
+
+Returns the index of the parent bone of the given bone. Returns -\/1 if the bone does not have a parent 
+
+Definition at line 140 of file Steam\+V\+R\+Skeleton\+Definition.\+cpp.
+

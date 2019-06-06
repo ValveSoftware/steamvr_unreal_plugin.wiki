@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="class_i_steam_v_r_input_device_module" kind="class" language="C++" prot="public">
+    <compoundname>ISteamVRInputDeviceModule</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">IInputDeviceModule</basecompoundref>
+    <derivedcompoundref refid="class_f_steam_v_r_input_device_module" prot="public" virt="non-virtual">FSteamVRInputDeviceModule</derivedcompoundref>
+      <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="class_i_steam_v_r_input_device_module_1a15a0fce085e3eb3671c5e58ffa3649b9" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="class_i_steam_v_r_input_device_module" kindref="compound">ISteamVRInputDeviceModule</ref> &amp;</type>
+        <definition>static ISteamVRInputDeviceModule&amp; ISteamVRInputDeviceModule::Get</definition>
+        <argsstring>()</argsstring>
+        <name>Get</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/ISteamVRInputDeviceModule.h" line="42" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/ISteamVRInputDeviceModule.h" bodystart="42" bodyend="45"/>
+      </memberdef>
+      <memberdef kind="function" id="class_i_steam_v_r_input_device_module_1a069ae2875275b6c302c0736685e676ed" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>static bool ISteamVRInputDeviceModule::IsAvailable</definition>
+        <argsstring>()</argsstring>
+        <name>IsAvailable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/ISteamVRInputDeviceModule.h" line="47" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/ISteamVRInputDeviceModule.h" bodystart="47" bodyend="50"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="61">
+        <label>IInputDeviceModule</label>
+      </node>
+      <node id="60">
+        <label>ISteamVRInputDeviceModule</label>
+        <link refid="class_i_steam_v_r_input_device_module"/>
+        <childnode refid="61" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="62">
+        <label>FSteamVRInputDeviceModule</label>
+        <link refid="class_f_steam_v_r_input_device_module"/>
+        <childnode refid="60" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="64">
+        <label>IInputDeviceModule</label>
+      </node>
+      <node id="63">
+        <label>ISteamVRInputDeviceModule</label>
+        <link refid="class_i_steam_v_r_input_device_module"/>
+        <childnode refid="64" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/ISteamVRInputDeviceModule.h" line="39" column="1" bodyfile="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/ISteamVRInputDeviceModule.h" bodystart="38" bodyend="51"/>
+    <listofallmembers>
+      <member refid="class_i_steam_v_r_input_device_module_1a15a0fce085e3eb3671c5e58ffa3649b9" prot="public" virt="non-virtual"><scope>ISteamVRInputDeviceModule</scope><name>Get</name></member>
+      <member refid="class_i_steam_v_r_input_device_module_1a069ae2875275b6c302c0736685e676ed" prot="public" virt="non-virtual"><scope>ISteamVRInputDeviceModule</scope><name>IsAvailable</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

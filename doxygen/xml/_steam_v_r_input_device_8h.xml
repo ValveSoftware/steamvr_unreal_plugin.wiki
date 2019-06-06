@@ -1,0 +1,451 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.15">
+  <compounddef id="_steam_v_r_input_device_8h" kind="file" language="C++">
+    <compoundname>SteamVRInputDevice.h</compoundname>
+    <includes local="yes">IInputDevice.h</includes>
+    <includes local="yes">CoreMinimal.h</includes>
+    <includes local="yes">Runtime/Core/Public/Misc/ConfigCacheIni.h</includes>
+    <includes local="yes">IMotionController.h</includes>
+    <includes local="yes">IHapticDevice.h</includes>
+    <includes local="yes">Runtime/Core/Public/GenericPlatform/GenericPlatformProcess.h</includes>
+    <includes local="yes">Runtime/Core/Public/Misc/Paths.h</includes>
+    <includes local="yes">Engine/Engine.h</includes>
+    <includes local="yes">Serialization/JsonReader.h</includes>
+    <includes local="yes">Serialization/JsonSerializer.h</includes>
+    <includes refid="_steam_v_r_input_types_8h" local="yes">SteamVRInputTypes.h</includes>
+    <includes refid="_steam_v_r_input_public_8h" local="yes">SteamVRInputPublic.h</includes>
+    <includedby refid="_anim_node___steam_v_r_input_anim_pose_8cpp" local="yes">C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/AnimNode_SteamVRInputAnimPose.cpp</includedby>
+    <includedby refid="_anim_node___steam_v_r_set_wrist_transform_8cpp" local="yes">C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/AnimNode_SteamVRSetWristTransform.cpp</includedby>
+    <includedby refid="_steam_v_r_input_device_8cpp" local="yes">C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp</includedby>
+    <includedby refid="_steam_v_r_input_device_module_8cpp" local="yes">C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDeviceModule.cpp</includedby>
+    <includedby refid="_steam_v_r_input_device_function_library_8h" local="yes">C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h</includedby>
+    <incdepgraph>
+      <node id="244">
+        <label>Serialization/JsonSerializer.h</label>
+      </node>
+      <node id="236">
+        <label>CoreMinimal.h</label>
+      </node>
+      <node id="247">
+        <label>GameFramework/InputSettings.h</label>
+      </node>
+      <node id="242">
+        <label>Engine/Engine.h</label>
+      </node>
+      <node id="239">
+        <label>IHapticDevice.h</label>
+      </node>
+      <node id="241">
+        <label>Runtime/Core/Public/Misc/Paths.h</label>
+      </node>
+      <node id="234">
+        <label>C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h</label>
+        <link refid="_steam_v_r_input_device_8h"/>
+        <childnode refid="235" relation="include">
+        </childnode>
+        <childnode refid="236" relation="include">
+        </childnode>
+        <childnode refid="237" relation="include">
+        </childnode>
+        <childnode refid="238" relation="include">
+        </childnode>
+        <childnode refid="239" relation="include">
+        </childnode>
+        <childnode refid="240" relation="include">
+        </childnode>
+        <childnode refid="241" relation="include">
+        </childnode>
+        <childnode refid="242" relation="include">
+        </childnode>
+        <childnode refid="243" relation="include">
+        </childnode>
+        <childnode refid="244" relation="include">
+        </childnode>
+        <childnode refid="245" relation="include">
+        </childnode>
+        <childnode refid="249" relation="include">
+        </childnode>
+      </node>
+      <node id="249">
+        <label>SteamVRInputPublic.h</label>
+        <link refid="_steam_v_r_input_public_8h_source"/>
+      </node>
+      <node id="237">
+        <label>Runtime/Core/Public/Misc/ConfigCacheIni.h</label>
+      </node>
+      <node id="246">
+        <label>openvr.h</label>
+      </node>
+      <node id="238">
+        <label>IMotionController.h</label>
+      </node>
+      <node id="235">
+        <label>IInputDevice.h</label>
+      </node>
+      <node id="240">
+        <label>Runtime/Core/Public/GenericPlatform/GenericPlatformProcess.h</label>
+      </node>
+      <node id="248">
+        <label>InputCoreTypes.h</label>
+      </node>
+      <node id="243">
+        <label>Serialization/JsonReader.h</label>
+      </node>
+      <node id="245">
+        <label>SteamVRInputTypes.h</label>
+        <link refid="_steam_v_r_input_types_8h_source"/>
+        <childnode refid="246" relation="include">
+        </childnode>
+        <childnode refid="247" relation="include">
+        </childnode>
+        <childnode refid="248" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="252">
+        <label>C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/AnimNode_SteamVRSetWristTransform.cpp</label>
+        <link refid="_anim_node___steam_v_r_set_wrist_transform_8cpp_source"/>
+      </node>
+      <node id="251">
+        <label>C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/AnimNode_SteamVRInputAnimPose.cpp</label>
+        <link refid="_anim_node___steam_v_r_input_anim_pose_8cpp_source"/>
+      </node>
+      <node id="258">
+        <label>C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRSetWristTransform.h</label>
+        <link refid="_anim_node___steam_v_r_set_wrist_transform_8h_source"/>
+        <childnode refid="252" relation="include">
+        </childnode>
+      </node>
+      <node id="250">
+        <label>C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h</label>
+        <link refid="_steam_v_r_input_device_8h"/>
+        <childnode refid="251" relation="include">
+        </childnode>
+        <childnode refid="252" relation="include">
+        </childnode>
+        <childnode refid="253" relation="include">
+        </childnode>
+        <childnode refid="254" relation="include">
+        </childnode>
+        <childnode refid="255" relation="include">
+        </childnode>
+      </node>
+      <node id="254">
+        <label>C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDeviceModule.cpp</label>
+        <link refid="_steam_v_r_input_device_module_8cpp_source"/>
+      </node>
+      <node id="255">
+        <label>C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDeviceFunctionLibrary.h</label>
+        <link refid="_steam_v_r_input_device_function_library_8h_source"/>
+        <childnode refid="256" relation="include">
+        </childnode>
+        <childnode refid="257" relation="include">
+        </childnode>
+        <childnode refid="258" relation="include">
+        </childnode>
+      </node>
+      <node id="256">
+        <label>C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDeviceFunctionLibrary.cpp</label>
+        <link refid="_steam_v_r_input_device_function_library_8cpp_source"/>
+      </node>
+      <node id="257">
+        <label>C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/AnimNode_SteamVRInputAnimPose.h</label>
+        <link refid="_anim_node___steam_v_r_input_anim_pose_8h_source"/>
+        <childnode refid="251" relation="include">
+        </childnode>
+      </node>
+      <node id="253">
+        <label>C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Private/SteamVRInputDevice.cpp</label>
+        <link refid="_steam_v_r_input_device_8cpp_source"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="class_f_steam_v_r_input_device" prot="public">FSteamVRInputDevice</innerclass>
+    <innerclass refid="struct_f_steam_v_r_input_device_1_1_f_input_device_state" prot="public">FSteamVRInputDevice::FInputDeviceState</innerclass>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment">Copyright<sp/>2019<sp/>Valve<sp/>Corporation<sp/>under<sp/>https://opensource.org/licenses/BSD-3-Clause</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"></highlight></codeline>
+<codeline lineno="4"><highlight class="comment">Redistribution<sp/>and<sp/>use<sp/>in<sp/>source<sp/>and<sp/>binary<sp/>forms,<sp/>with<sp/>or<sp/>without<sp/>modification,</highlight></codeline>
+<codeline lineno="5"><highlight class="comment">are<sp/>permitted<sp/>provided<sp/>that<sp/>the<sp/>following<sp/>conditions<sp/>are<sp/>met:</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"></highlight></codeline>
+<codeline lineno="7"><highlight class="comment">1.<sp/>Redistributions<sp/>of<sp/>source<sp/>code<sp/>must<sp/>retain<sp/>the<sp/>above<sp/>copyright<sp/>notice,<sp/>this</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/><sp/><sp/>list<sp/>of<sp/>conditions<sp/>and<sp/>the<sp/>following<sp/>disclaimer.</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"></highlight></codeline>
+<codeline lineno="10"><highlight class="comment">2.<sp/>Redistributions<sp/>in<sp/>binary<sp/>form<sp/>must<sp/>reproduce<sp/>the<sp/>above<sp/>copyright<sp/>notice,</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/><sp/><sp/>this<sp/>list<sp/>of<sp/>conditions<sp/>and<sp/>the<sp/>following<sp/>disclaimer<sp/>in<sp/>the<sp/>documentation</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/><sp/><sp/>and/or<sp/>other<sp/>materials<sp/>provided<sp/>with<sp/>the<sp/>distribution.</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"></highlight></codeline>
+<codeline lineno="14"><highlight class="comment">3.<sp/>Neither<sp/>the<sp/>name<sp/>of<sp/>the<sp/>copyright<sp/>holder<sp/>nor<sp/>the<sp/>names<sp/>of<sp/>its<sp/>contributors</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/><sp/><sp/>may<sp/>be<sp/>used<sp/>to<sp/>endorse<sp/>or<sp/>promote<sp/>products<sp/>derived<sp/>from<sp/>this<sp/>software</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/><sp/><sp/>without<sp/>specific<sp/>prior<sp/>written<sp/>permission.</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"></highlight></codeline>
+<codeline lineno="18"><highlight class="comment">THIS<sp/>SOFTWARE<sp/>IS<sp/>PROVIDED<sp/>BY<sp/>THE<sp/>COPYRIGHT<sp/>HOLDERS<sp/>AND<sp/>CONTRIBUTORS<sp/>&quot;AS<sp/>IS&quot;<sp/>AND</highlight></codeline>
+<codeline lineno="19"><highlight class="comment">ANY<sp/>EXPRESS<sp/>OR<sp/>IMPLIED<sp/>WARRANTIES,<sp/>INCLUDING,<sp/>BUT<sp/>NOT<sp/>LIMITED<sp/>TO,<sp/>THE<sp/>IMPLIED</highlight></codeline>
+<codeline lineno="20"><highlight class="comment">WARRANTIES<sp/>OF<sp/>MERCHANTABILITY<sp/>AND<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE<sp/>ARE<sp/>DISCLAIMED.</highlight></codeline>
+<codeline lineno="21"><highlight class="comment">IN<sp/>NO<sp/>EVENT<sp/>SHALL<sp/>THE<sp/>COPYRIGHT<sp/>HOLDER<sp/>OR<sp/>CONTRIBUTORS<sp/>BE<sp/>LIABLE<sp/>FOR<sp/>ANY<sp/>DIRECT,</highlight></codeline>
+<codeline lineno="22"><highlight class="comment">INDIRECT,<sp/>INCIDENTAL,<sp/>SPECIAL,<sp/>EXEMPLARY,<sp/>OR<sp/>CONSEQUENTIAL<sp/>DAMAGES<sp/>(INCLUDING,</highlight></codeline>
+<codeline lineno="23"><highlight class="comment">BUT<sp/>NOT<sp/>LIMITED<sp/>TO,<sp/>PROCUREMENT<sp/>OF<sp/>SUBSTITUTE<sp/>GOODS<sp/>OR<sp/>SERVICES;<sp/>LOSS<sp/>OF<sp/>USE,<sp/>DATA,</highlight></codeline>
+<codeline lineno="24"><highlight class="comment">OR<sp/>PROFITS;<sp/>OR<sp/>BUSINESS<sp/>INTERRUPTION)<sp/>HOWEVER<sp/>CAUSED<sp/>AND<sp/>ON<sp/>ANY<sp/>THEORY<sp/>OF<sp/>LIABILITY,</highlight></codeline>
+<codeline lineno="25"><highlight class="comment">WHETHER<sp/>IN<sp/>CONTRACT,<sp/>STRICT<sp/>LIABILITY,<sp/>OR<sp/>TORT<sp/>(INCLUDING<sp/>NEGLIGENCE<sp/>OR<sp/>OTHERWISE)</highlight></codeline>
+<codeline lineno="26"><highlight class="comment">ARISING<sp/>IN<sp/>ANY<sp/>WAY<sp/>OUT<sp/>OF<sp/>THE<sp/>USE<sp/>OF<sp/>THIS<sp/>SOFTWARE,<sp/>EVEN<sp/>IF<sp/>ADVISED<sp/>OF<sp/>THE</highlight></codeline>
+<codeline lineno="27"><highlight class="comment">POSSIBILITY<sp/>OF<sp/>SUCH<sp/>DAMAGE.</highlight></codeline>
+<codeline lineno="28"><highlight class="comment">*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;IInputDevice.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;CoreMinimal.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;Runtime/Core/Public/Misc/ConfigCacheIni.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;IMotionController.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;IHapticDevice.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;Runtime/Core/Public/GenericPlatform/GenericPlatformProcess.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;Runtime/Core/Public/Misc/Paths.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;Engine/Engine.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;Serialization/JsonReader.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;Serialization/JsonSerializer.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;SteamVRInputTypes.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;SteamVRInputPublic.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="46" refid="class_f_steam_v_r_input_device" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal">STEAMVRINPUTDEVICE_API<sp/><ref refid="class_f_steam_v_r_input_device" kindref="compound">FSteamVRInputDevice</ref><sp/>:<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>IInputDevice,<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>IMotionController,<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>IHapticDevice</highlight></codeline>
+<codeline lineno="47"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_f_steam_v_r_input_device" kindref="compound">FSteamVRInputDevice</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>TSharedRef&lt;FGenericApplicationMessageHandler&gt;&amp;<sp/>InMessageHandler);</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/>~<ref refid="class_f_steam_v_r_input_device" kindref="compound">FSteamVRInputDevice</ref>();</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>IInput<sp/>Device<sp/>Interface</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>Tick(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>DeltaTime)<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>SendControllerEvents()<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>SetMessageHandler(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>TSharedRef&lt;FGenericApplicationMessageHandler&gt;&amp;<sp/>InMessageHandler)<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>SetChannelValue(int32<sp/>ControllerId,<sp/>FForceFeedbackChannelType<sp/>ChannelType,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>Value)<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>SetChannelValues(int32<sp/>ControllerId,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>FForceFeedbackValues<sp/>&amp;values)<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>Exec(UWorld*<sp/>InWorld,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>TCHAR*<sp/>Cmd,<sp/>FOutputDevice&amp;<sp/>Ar)<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>End<sp/>of<sp/>IInput<sp/>Device<sp/>Interface</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>IMotionController<sp/>Interface</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>GetControllerOrientationAndPosition(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>int32<sp/>ControllerIndex,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>FName<sp/>MotionSource,<sp/>FRotator&amp;<sp/>OutOrientation,<sp/>FVector&amp;<sp/>OutPosition,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>WorldToMetersScale)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/>ETrackingStatus<sp/>GetControllerTrackingStatus(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>int32<sp/>ControllerIndex,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>FName<sp/>MotionSource)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>EnumerateSources(TArray&lt;FMotionControllerSource&gt;&amp;<sp/>SourcesOut)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>GetCustomParameterValue(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>FName<sp/>MotionSource,<sp/>FName<sp/>ParameterName,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal">&amp;<sp/>bValueFound)</highlight><highlight class="keyword"><sp/>const<sp/></highlight><highlight class="normal">{<sp/>bValueFound<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;<sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>0.f;<sp/>}</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/>FName<sp/>GetMotionControllerDeviceTypeName()<sp/></highlight><highlight class="keyword">const<sp/>override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>End<sp/>of<sp/>IMotionController<sp/>Interface</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>IHapticDevice<sp/>Interface</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/>IHapticDevice*<sp/>GetHapticDevice()</highlight><highlight class="keyword"><sp/>override<sp/></highlight><highlight class="normal">{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>(IHapticDevice*)</highlight><highlight class="keyword">this</highlight><highlight class="normal">;<sp/>}</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>SetHapticFeedbackValues(int32<sp/>ControllerId,<sp/>int32<sp/>Hand,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>FHapticFeedbackValues&amp;<sp/>Values)<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>GetHapticFrequencyRange(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal">&amp;<sp/>MinFrequency,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal">&amp;<sp/>MaxFrequency)<sp/></highlight><highlight class="keyword">const<sp/>override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>GetHapticAmplitudeScale()<sp/></highlight><highlight class="keyword">const<sp/>override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>End<sp/>of<sp/>IHapticDevice<sp/>Interface</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>InitSteamVRSystem();</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>GetSkeletalData(</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>bLeftHand,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>bMirror,<sp/>EVRSkeletalMotionRange<sp/>MotionRange,<sp/>FTransform*<sp/>OutBoneTransform,<sp/>int32<sp/>OutBoneTransformCount);</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>GetLeftHandPoseData(FVector&amp;<sp/>Position,<sp/>FRotator&amp;<sp/>Orientation,<sp/>FVector&amp;<sp/>AngularVelocity,<sp/>FVector&amp;<sp/>Velocity);<sp/></highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>GetRightHandPoseData(FVector&amp;<sp/>Position,<sp/>FRotator&amp;<sp/>Orientation,<sp/>FVector&amp;<sp/>AngularVelocity,<sp/>FVector&amp;<sp/>Velocity);</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>GetUETransform(InputPoseActionData_t<sp/>PoseData,<sp/>FVector&amp;<sp/>OutPosition,<sp/>FRotator&amp;<sp/>OutOrientation);</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>GetControllerFidelity();</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight></codeline>
+<codeline lineno="120"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>WITH_EDITOR</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>RegenerateActionManifest();</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>RegenerateControllerBindings();</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>ReloadActionManifest();</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight></codeline>
+<codeline lineno="132" refid="class_f_steam_v_r_input_device_1aaee8f62803685e5ff6b3180576b0360f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>bCurlsAndSplaysEnabled_L<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight></codeline>
+<codeline lineno="135" refid="class_f_steam_v_r_input_device_1a04e9a5bc865bbd9570f84bffed53b203" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>bCurlsAndSplaysEnabled_R<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight></codeline>
+<codeline lineno="138" refid="class_f_steam_v_r_input_device_1afcc696b677a566abc7d9b03bb28bdc25" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int32<sp/><ref refid="class_f_steam_v_r_input_device_1afcc696b677a566abc7d9b03bb28bdc25" kindref="member">NumControllersMapped</ref>;</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight></codeline>
+<codeline lineno="141" refid="class_f_steam_v_r_input_device_1a58c91a2aae1f798b0969070b3aa1a5d5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int32<sp/><ref refid="class_f_steam_v_r_input_device_1a58c91a2aae1f798b0969070b3aa1a5d5" kindref="member">NumTrackersMapped</ref>;</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight></codeline>
+<codeline lineno="144" refid="class_f_steam_v_r_input_device_1a9a2091f13bd23e5c5a0d4aaae316aaf3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int32<sp/>DeviceToControllerMap[k_unMaxTrackedDeviceCount];</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"></highlight></codeline>
+<codeline lineno="147" refid="class_f_steam_v_r_input_device_1a326a377b848dc88405b502d58188dea3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int32<sp/>UnrealControllerIdAndHandToDeviceIdMap[SteamVRInputDeviceConstants::MaxUnrealControllers][k_unMaxTrackedDeviceCount];</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"></highlight></codeline>
+<codeline lineno="150" refid="class_f_steam_v_r_input_device_1ae19123c3d7381e995a642d4c9eade5bf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int32<sp/>MaxUEHandCount[CONTROLLERS_PER_PLAYER];</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"></highlight></codeline>
+<codeline lineno="153" refid="struct_f_steam_v_r_input_device_1_1_f_input_device_state" refkind="compound"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="struct_f_steam_v_r_input_device_1_1_f_input_device_state" kindref="compound">FInputDeviceState</ref></highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>EControllerHand<sp/>Hand;<sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>The<sp/>hand<sp/>this<sp/>controller<sp/>is<sp/>associated<sp/>with<sp/>(left<sp/>or<sp/>right)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32<sp/>PacketNum;<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>The<sp/>unique<sp/>packet<sp/>number<sp/>the<sp/>values<sp/>in<sp/>this<sp/>struct<sp/>relate<sp/>to</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"></highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>TouchPadXAnalog;<sp/><sp/></highlight><highlight class="comment">//<sp/>X<sp/>Axis<sp/>values<sp/>of<sp/>the<sp/>touchpad</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>TouchPadYAnalog;<sp/><sp/></highlight><highlight class="comment">//<sp/>Y<sp/>Axis<sp/>values<sp/>of<sp/>the<sp/>touchpad</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="160"><highlight class="normal"></highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>TriggerAnalog;<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Float<sp/>value<sp/>of<sp/>how<sp/>much<sp/>the<sp/>trigger<sp/>has<sp/>been<sp/>pressed</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="162"><highlight class="normal"></highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>HandGripAnalog;<sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Float<sp/>value<sp/>of<sp/>how<sp/>much<sp/>the<sp/>grip<sp/>has<sp/>been<sp/>pressed</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>IndexGripAnalog;<sp/><sp/></highlight><highlight class="comment">//<sp/>Float<sp/>value<sp/>of<sp/>the<sp/>index<sp/>finger&apos;s<sp/>curl</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>MiddleGripAnalog;<sp/></highlight><highlight class="comment">//<sp/>Float<sp/>value<sp/>of<sp/>the<sp/>middle<sp/>finger&apos;s<sp/>curl</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>RingGripAnalog;<sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Float<sp/>value<sp/>of<sp/>the<sp/>ring<sp/>finger&apos;s<sp/>curl</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>PinkyGripAnalog;<sp/><sp/></highlight><highlight class="comment">//<sp/>Float<sp/>value<sp/>of<sp/>the<sp/>pinky<sp/>finger&apos;s<sp/>curl</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>ThumbGripAnalog;<sp/><sp/></highlight><highlight class="comment">//<sp/>Float<sp/>value<sp/>of<sp/>the<sp/>thumb&apos;s<sp/>curl</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="169"><highlight class="normal"></highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>ThumbIndexSplayAnalog;<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Float<sp/>value<sp/>of<sp/>the<sp/>thumb-index<sp/>splay</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>IndexMiddleSplayAnalog;<sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Float<sp/>value<sp/>of<sp/>the<sp/>index-middle<sp/>splay</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>MiddleRingSplayAnalog;<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Float<sp/>value<sp/>of<sp/>the<sp/>middle-ring<sp/>splay</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>RingPinkySplayAnalog;<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Float<sp/>value<sp/>of<sp/>the<sp/>ring-pinky<sp/>splay</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="174"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"></highlight></codeline>
+<codeline lineno="177" refid="class_f_steam_v_r_input_device_1a8b11c0d1dbd0cc19eb785b95f28d8617" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="struct_f_steam_v_r_input_device_1_1_f_input_device_state" kindref="compound">FInputDeviceState</ref><sp/>ControllerStates[SteamVRInputDeviceConstants::MaxControllers];</highlight></codeline>
+<codeline lineno="178"><highlight class="normal"></highlight></codeline>
+<codeline lineno="180" refid="class_f_steam_v_r_input_device_1a4be92900db1149bebcc77b4a12c0afd6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>TArray&lt;FSteamVRInputAction&gt;<sp/><ref refid="class_f_steam_v_r_input_device_1a4be92900db1149bebcc77b4a12c0afd6" kindref="member">Actions</ref>;</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"></highlight></codeline>
+<codeline lineno="183" refid="class_f_steam_v_r_input_device_1a805eb80b0daac6ce507f90fa557797d3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>TArray&lt;FSteamVRInputAction&gt;<sp/><ref refid="class_f_steam_v_r_input_device_1a805eb80b0daac6ce507f90fa557797d3" kindref="member">ActionEvents</ref>;</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"></highlight></codeline>
+<codeline lineno="186" refid="class_f_steam_v_r_input_device_1ad232ae33413f990332bf89439b6d98a3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>TArray&lt;FControllerType&gt;<sp/><ref refid="class_f_steam_v_r_input_device_1ad232ae33413f990332bf89439b6d98a3" kindref="member">ControllerTypes</ref>;</highlight></codeline>
+<codeline lineno="187"><highlight class="normal"></highlight></codeline>
+<codeline lineno="189" refid="class_f_steam_v_r_input_device_1afc56445b4489e2c948c5cb4dbe177ef0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>VRActionSetHandle_t<sp/><ref refid="class_f_steam_v_r_input_device_1afc56445b4489e2c948c5cb4dbe177ef0" kindref="member">MainActionSet</ref>;</highlight></codeline>
+<codeline lineno="190"><highlight class="normal"></highlight></codeline>
+<codeline lineno="192" refid="class_f_steam_v_r_input_device_1aff69e15daeef28d805a35b480f29b321" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>VRActionHandle_t<sp/><ref refid="class_f_steam_v_r_input_device_1aff69e15daeef28d805a35b480f29b321" kindref="member">VRControllerHandleLeft</ref>;</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"></highlight></codeline>
+<codeline lineno="195" refid="class_f_steam_v_r_input_device_1a67a1369152b51eefcc88a304e7462863" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>VRActionHandle_t<sp/><ref refid="class_f_steam_v_r_input_device_1a67a1369152b51eefcc88a304e7462863" kindref="member">VRControllerHandleRight</ref>;</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"></highlight></codeline>
+<codeline lineno="198" refid="class_f_steam_v_r_input_device_1a096be3b462fc9f7e595983891c1d54ee" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>VRActionHandle_t<sp/><ref refid="class_f_steam_v_r_input_device_1a096be3b462fc9f7e595983891c1d54ee" kindref="member">VRSpecial1</ref>;</highlight></codeline>
+<codeline lineno="199"><highlight class="normal"></highlight></codeline>
+<codeline lineno="201" refid="class_f_steam_v_r_input_device_1ac09747a0f6d3e8d37fd6edd2ca004986" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>VRActionHandle_t<sp/><ref refid="class_f_steam_v_r_input_device_1ac09747a0f6d3e8d37fd6edd2ca004986" kindref="member">VRSpecial2</ref>;</highlight></codeline>
+<codeline lineno="202"><highlight class="normal"></highlight></codeline>
+<codeline lineno="204" refid="class_f_steam_v_r_input_device_1af6a5e67ca7dc5c0cbdefb78528b7ef56" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>VRActionHandle_t<sp/><ref refid="class_f_steam_v_r_input_device_1af6a5e67ca7dc5c0cbdefb78528b7ef56" kindref="member">VRSpecial3</ref>;</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"></highlight></codeline>
+<codeline lineno="207" refid="class_f_steam_v_r_input_device_1ab01be35b299d60423727a29713053808" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>VRActionHandle_t<sp/><ref refid="class_f_steam_v_r_input_device_1ab01be35b299d60423727a29713053808" kindref="member">VRSpecial4</ref>;</highlight></codeline>
+<codeline lineno="208"><highlight class="normal"></highlight></codeline>
+<codeline lineno="210" refid="class_f_steam_v_r_input_device_1aa1e377a8d81deea16a3c9a1b605ed985" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>VRActionHandle_t<sp/><ref refid="class_f_steam_v_r_input_device_1aa1e377a8d81deea16a3c9a1b605ed985" kindref="member">VRSpecial5</ref>;</highlight></codeline>
+<codeline lineno="211"><highlight class="normal"></highlight></codeline>
+<codeline lineno="213" refid="class_f_steam_v_r_input_device_1a8c29d8458938743d92374b57bcd630d2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>VRActionHandle_t<sp/><ref refid="class_f_steam_v_r_input_device_1a8c29d8458938743d92374b57bcd630d2" kindref="member">VRSpecial6</ref>;</highlight></codeline>
+<codeline lineno="214"><highlight class="normal"></highlight></codeline>
+<codeline lineno="216" refid="class_f_steam_v_r_input_device_1a95e3194670cd384dda6843a05a069951" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>VRActionHandle_t<sp/><ref refid="class_f_steam_v_r_input_device_1a95e3194670cd384dda6843a05a069951" kindref="member">VRSpecial7</ref>;</highlight></codeline>
+<codeline lineno="217"><highlight class="normal"></highlight></codeline>
+<codeline lineno="219" refid="class_f_steam_v_r_input_device_1af5d54f32a6b32cc323be1e784abf01ea" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>VRActionHandle_t<sp/><ref refid="class_f_steam_v_r_input_device_1af5d54f32a6b32cc323be1e784abf01ea" kindref="member">VRSpecial8</ref>;</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"></highlight></codeline>
+<codeline lineno="222" refid="class_f_steam_v_r_input_device_1afb659a81f3e9ad9dea564734f944238b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>VRActionHandle_t<sp/><ref refid="class_f_steam_v_r_input_device_1afb659a81f3e9ad9dea564734f944238b" kindref="member">VRSkeletalHandleLeft</ref>;</highlight></codeline>
+<codeline lineno="223"><highlight class="normal"></highlight></codeline>
+<codeline lineno="225" refid="class_f_steam_v_r_input_device_1a259560dbd17acf60273235f85b5bcaf0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>VRActionHandle_t<sp/><ref refid="class_f_steam_v_r_input_device_1a259560dbd17acf60273235f85b5bcaf0" kindref="member">VRSkeletalHandleRight</ref>;</highlight></codeline>
+<codeline lineno="226"><highlight class="normal"></highlight></codeline>
+<codeline lineno="228" refid="class_f_steam_v_r_input_device_1a9566fbb5fbf652502026c0fe6e872141" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>VRActionHandle_t<sp/><ref refid="class_f_steam_v_r_input_device_1a9566fbb5fbf652502026c0fe6e872141" kindref="member">VRVibrationLeft</ref>;</highlight></codeline>
+<codeline lineno="229"><highlight class="normal"></highlight></codeline>
+<codeline lineno="231" refid="class_f_steam_v_r_input_device_1adaadeebdf43751fc91096e4c8a76ad85" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>VRActionHandle_t<sp/><ref refid="class_f_steam_v_r_input_device_1adaadeebdf43751fc91096e4c8a76ad85" kindref="member">VRVibrationRight</ref>;</highlight></codeline>
+<codeline lineno="232"><highlight class="normal"></highlight></codeline>
+<codeline lineno="234" refid="class_f_steam_v_r_input_device_1a213c3972243a513364dbb434f0355919" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>VRSkeletalSummaryData_t<sp/><ref refid="class_f_steam_v_r_input_device_1a213c3972243a513364dbb434f0355919" kindref="member">VRSkeletalSummaryDataLeft</ref>;</highlight></codeline>
+<codeline lineno="235"><highlight class="normal"></highlight></codeline>
+<codeline lineno="237" refid="class_f_steam_v_r_input_device_1ab2eeefea9f442c82108fa6de32d13a80" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>VRSkeletalSummaryData_t<sp/><ref refid="class_f_steam_v_r_input_device_1ab2eeefea9f442c82108fa6de32d13a80" kindref="member">VRSkeletalSummaryDataRight</ref>;</highlight></codeline>
+<codeline lineno="238"><highlight class="normal"></highlight></codeline>
+<codeline lineno="240" refid="class_f_steam_v_r_input_device_1a480e54293a78a2469ec186253819f3b9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>EVRInputError<sp/>LastInputError<sp/>=<sp/>VRInputError_None;</highlight></codeline>
+<codeline lineno="241"><highlight class="normal"></highlight></codeline>
+<codeline lineno="243" refid="class_f_steam_v_r_input_device_1aff71f9f4e6b69b4a25a606d2c4fdd6b7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="class_f_steam_v_r_input_device_1aff71f9f4e6b69b4a25a606d2c4fdd6b7" kindref="member">InitialButtonRepeatDelay</ref>;</highlight></codeline>
+<codeline lineno="244"><highlight class="normal"></highlight></codeline>
+<codeline lineno="246" refid="class_f_steam_v_r_input_device_1a61c1f1c6d7affaefbe04d392ebd3ef12" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="class_f_steam_v_r_input_device_1a61c1f1c6d7affaefbe04d392ebd3ef12" kindref="member">ButtonRepeatDelay</ref>;</highlight></codeline>
+<codeline lineno="247"><highlight class="normal"></highlight></codeline>
+<codeline lineno="249" refid="class_f_steam_v_r_input_device_1aeb4ce4bf5df60b2e60b7cdb1cddb3c37" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>FGamepadKeyNames::Type<sp/>Buttons[k_unMaxTrackedDeviceCount][ESteamVRInputButton::TotalButtonCount];</highlight></codeline>
+<codeline lineno="250"><highlight class="normal"></highlight></codeline>
+<codeline lineno="252" refid="class_f_steam_v_r_input_device_1a667ae7ffc19b3d298fe5b7a212fb8f80" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>FString<sp/><ref refid="class_f_steam_v_r_input_device_1a667ae7ffc19b3d298fe5b7a212fb8f80" kindref="member">GameFileName</ref>;</highlight></codeline>
+<codeline lineno="253"><highlight class="normal"></highlight></codeline>
+<codeline lineno="255" refid="class_f_steam_v_r_input_device_1a19070619f84eac78afa1a463feac1b52" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>FString<sp/><ref refid="class_f_steam_v_r_input_device_1a19070619f84eac78afa1a463feac1b52" kindref="member">GameProjectName</ref>;</highlight></codeline>
+<codeline lineno="256"><highlight class="normal"></highlight></codeline>
+<codeline lineno="258" refid="class_f_steam_v_r_input_device_1acc09d7b144fb33be704181bbc4bff5c1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>FString<sp/><ref refid="class_f_steam_v_r_input_device_1acc09d7b144fb33be704181bbc4bff5c1" kindref="member">GameProjectVersion</ref>;</highlight></codeline>
+<codeline lineno="259"><highlight class="normal"></highlight></codeline>
+<codeline lineno="261" refid="class_f_steam_v_r_input_device_1add4d4660ece9238e76fbf83970921bf3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>FString<sp/><ref refid="class_f_steam_v_r_input_device_1add4d4660ece9238e76fbf83970921bf3" kindref="member">EditorAppKey</ref>;</highlight></codeline>
+<codeline lineno="262"><highlight class="normal"></highlight></codeline>
+<codeline lineno="264" refid="class_f_steam_v_r_input_device_1a167f358136c500b076fbbbca611a558f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>bIsSkeletalControllerLeftPresent<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="265"><highlight class="normal"></highlight></codeline>
+<codeline lineno="267" refid="class_f_steam_v_r_input_device_1a298f22efd2f92ab849b131956965dd65" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>bIsSkeletalControllerRightPresent<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="268"><highlight class="normal"></highlight></codeline>
+<codeline lineno="270" refid="class_f_steam_v_r_input_device_1ad43d2a236a58983601211214d0901000" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>bUseSkeletonPose<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="271"><highlight class="normal"></highlight></codeline>
+<codeline lineno="276" refid="class_f_steam_v_r_input_device_1ac4562a2605d0f598eedcabdd6391617c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>GlobalPredictedSecondsFromNow<sp/>=<sp/>-9999.f;</highlight></codeline>
+<codeline lineno="277"><highlight class="normal"></highlight></codeline>
+<codeline lineno="279" refid="class_f_steam_v_r_input_device_1acdb35fe2f1776e393e74539b4e61f0e3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>EVRSkeletalTrackingLevel<sp/><ref refid="class_f_steam_v_r_input_device_1acdb35fe2f1776e393e74539b4e61f0e3" kindref="member">LeftControllerFidelity</ref>;</highlight></codeline>
+<codeline lineno="280"><highlight class="normal"></highlight></codeline>
+<codeline lineno="282" refid="class_f_steam_v_r_input_device_1ab205ec4f7614090dfee08e12438c2e13" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>EVRSkeletalTrackingLevel<sp/><ref refid="class_f_steam_v_r_input_device_1ab205ec4f7614090dfee08e12438c2e13" kindref="member">RightControllerFidelity</ref>;</highlight></codeline>
+<codeline lineno="283"><highlight class="normal"></highlight></codeline>
+<codeline lineno="285" refid="class_f_steam_v_r_input_device_1af41d5becda2196530fb64be07f40e365" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int32<sp/>DeviceSignature<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="286"><highlight class="normal"></highlight></codeline>
+<codeline lineno="287"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="297"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>GenerateControllerBindings(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>FString&amp;<sp/>BindingsPath,<sp/>TArray&lt;FControllerType&gt;&amp;<sp/>InOutControllerTypes,<sp/>TArray&lt;TSharedPtr&lt;FJsonValue&gt;&gt;&amp;<sp/>InOutDefaultBindings,<sp/>TArray&lt;FSteamVRInputAction&gt;&amp;<sp/>InActionsArray,<sp/>TArray&lt;FInputMapping&gt;&amp;<sp/>InInputMapping,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>bDeleteIfExists<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="298"><highlight class="normal"></highlight></codeline>
+<codeline lineno="305"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>GenerateActionBindings(TArray&lt;FInputMapping&gt;<sp/>&amp;InInputMapping,<sp/>TArray&lt;TSharedPtr&lt;FJsonValue&gt;&gt;<sp/>&amp;JsonValuesArray,<sp/><ref refid="struct_f_controller_type" kindref="compound">FControllerType</ref><sp/>Controller,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>bIsGenericController<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="306"><highlight class="normal"></highlight></codeline>
+<codeline lineno="308"><highlight class="normal"><sp/><sp/><sp/><sp/>FDelegateHandle<sp/>ActionMappingsChangedHandle;</highlight></codeline>
+<codeline lineno="309"><highlight class="normal"></highlight></codeline>
+<codeline lineno="311"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>GetInputError(EVRInputError<sp/>InputError,<sp/>FString<sp/>InputAction);</highlight></codeline>
+<codeline lineno="312"><highlight class="normal"></highlight></codeline>
+<codeline lineno="314"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>InitControllerMappings();</highlight></codeline>
+<codeline lineno="315"><highlight class="normal"></highlight></codeline>
+<codeline lineno="317"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>InitControllerKeys();</highlight></codeline>
+<codeline lineno="318"><highlight class="normal"></highlight></codeline>
+<codeline lineno="326"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>GenerateActionManifest(</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>GenerateActions=</highlight><highlight class="keyword">true</highlight><highlight class="normal">,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>GenerateBindings=</highlight><highlight class="keyword">true</highlight><highlight class="normal">,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>RegisterApp=</highlight><highlight class="keyword">true</highlight><highlight class="normal">,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>DeleteBindings=</highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="327"><highlight class="normal"></highlight></codeline>
+<codeline lineno="336"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>GenerateAppManifest(FString<sp/>ManifestPath,<sp/>FString<sp/>ProjectName,<sp/>FString&amp;<sp/>OutAppKey,<sp/>FString&amp;<sp/>OutAppManifestPath);</highlight></codeline>
+<codeline lineno="337"><highlight class="normal"></highlight></codeline>
+<codeline lineno="344"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>BuildJsonObject(TArray&lt;FString&gt;<sp/>StringFields,<sp/>TSharedRef&lt;FJsonObject&gt;<sp/>OutJsonObject);</highlight></codeline>
+<codeline lineno="345"><highlight class="normal"></highlight></codeline>
+<codeline lineno="351"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>ProcessKeyInputMappings(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>UInputSettings*<sp/>InputSettings,<sp/>TArray&lt;FName&gt;<sp/>&amp;InOutUniqueInputs);</highlight></codeline>
+<codeline lineno="352"><highlight class="normal"></highlight></codeline>
+<codeline lineno="358"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>ProcessKeyAxisMappings(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>UInputSettings*<sp/>InputSettings,<sp/>TArray&lt;FName&gt;<sp/>&amp;InOutUniqueInputs);</highlight></codeline>
+<codeline lineno="359"><highlight class="normal"></highlight></codeline>
+<codeline lineno="361"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>SanitizeActions();</highlight></codeline>
+<codeline lineno="362"><highlight class="normal"></highlight></codeline>
+<codeline lineno="367"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>RegisterApplication(FString<sp/>ManifestPath);</highlight></codeline>
+<codeline lineno="368"><highlight class="normal"></highlight></codeline>
+<codeline lineno="375"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>SetSkeletalHandle(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>ActionPath,<sp/>VRActionHandle_t&amp;<sp/>SkeletalHandle);</highlight></codeline>
+<codeline lineno="376"><highlight class="normal"></highlight></codeline>
+<codeline lineno="383"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>FindAxisMappings(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>UInputSettings*<sp/>InputSettings,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>FName<sp/>AxisName,<sp/>TArray&lt;FInputAxisKeyMapping&gt;&amp;<sp/>OutMappings)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="384"><highlight class="normal"></highlight></codeline>
+<codeline lineno="390"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>GetSteamVRMappings(TArray&lt;FInputAxisKeyMapping&gt;&amp;<sp/>InUEKeyMappings,<sp/>TArray&lt;FSteamVRAxisKeyMapping&gt;&amp;<sp/>OutMappings);</highlight></codeline>
+<codeline lineno="391"><highlight class="normal"></highlight></codeline>
+<codeline lineno="398"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>FindActionMappings(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>UInputSettings*<sp/>InputSettings,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>FName<sp/>ActionName,<sp/>TArray&lt;FInputActionKeyMapping&gt;&amp;<sp/>OutMappings)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="399"><highlight class="normal"></highlight></codeline>
+<codeline lineno="406"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>SendAnalogMessage(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>ETrackedControllerRole<sp/>TrackedControllerRole,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>FGamepadKeyNames::Type<sp/>AxisButton,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>AnalogValue);</highlight></codeline>
+<codeline lineno="407"><highlight class="normal"></highlight></codeline>
+<codeline lineno="413"><highlight class="normal"><sp/><sp/><sp/><sp/>FString<sp/>SanitizeString(FString&amp;<sp/>InOutString);</highlight></codeline>
+<codeline lineno="414"><highlight class="normal"></highlight></codeline>
+<codeline lineno="420"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>MirrorSteamVRSkeleton(VRBoneTransform_t*<sp/>BoneTransformsLS,<sp/>int32<sp/>BoneTransformCount)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="421"><highlight class="normal"></highlight></codeline>
+<codeline lineno="423"><highlight class="normal"><sp/><sp/><sp/><sp/>TSharedRef&lt;FGenericApplicationMessageHandler&gt;<sp/>MessageHandler;</highlight></codeline>
+<codeline lineno="424"><highlight class="normal"></highlight></codeline>
+<codeline lineno="426"><highlight class="normal"><sp/><sp/><sp/><sp/>EVRInputError<sp/>SteamVRError<sp/>=<sp/>VRInputError_None;</highlight></codeline>
+<codeline lineno="427"><highlight class="normal"></highlight></codeline>
+<codeline lineno="429"><highlight class="normal"><sp/><sp/><sp/><sp/>EVRInputError<sp/>PrevSteamVRError<sp/>=<sp/>VRInputError_None;</highlight></codeline>
+<codeline lineno="430"><highlight class="normal"></highlight></codeline>
+<codeline lineno="432"><highlight class="normal"><sp/><sp/><sp/><sp/>TArray&lt;FInputAxisKeyMapping&gt;<sp/>KeyAxisMappings;</highlight></codeline>
+<codeline lineno="433"><highlight class="normal"></highlight></codeline>
+<codeline lineno="435"><highlight class="normal"><sp/><sp/><sp/><sp/>TArray&lt;FInputActionKeyMapping&gt;<sp/>KeyMappings;</highlight></codeline>
+<codeline lineno="436"><highlight class="normal"></highlight></codeline>
+<codeline lineno="438"><highlight class="normal"><sp/><sp/><sp/><sp/>TArray&lt;FSteamVRAxisKeyMapping&gt;<sp/>SteamVRKeyAxisMappings;</highlight></codeline>
+<codeline lineno="439"><highlight class="normal"></highlight></codeline>
+<codeline lineno="441"><highlight class="normal"><sp/><sp/><sp/><sp/>TArray&lt;FSteamVRInputKeyMapping&gt;<sp/>SteamVRKeyInputMappings;</highlight></codeline>
+<codeline lineno="442"><highlight class="normal"></highlight></codeline>
+<codeline lineno="444"><highlight class="normal"><sp/><sp/><sp/><sp/>TArray&lt;FSteamVRTemporaryAction&gt;<sp/>SteamVRTemporaryActions;</highlight></codeline>
+<codeline lineno="445"><highlight class="normal"></highlight></codeline>
+<codeline lineno="447"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>InitSteamVRTemporaryActions();</highlight></codeline>
+<codeline lineno="448"><highlight class="normal"></highlight></codeline>
+<codeline lineno="456"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>DefineTemporaryAction(FName<sp/>ActionName,<sp/>FKey&amp;<sp/>DefinedKey,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>bIsY=</highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="457"><highlight class="normal"></highlight></codeline>
+<codeline lineno="465"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>FindTemporaryActionKey(FName<sp/>ActionName,<sp/>FKey&amp;<sp/>FoundKey,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>bIsY=</highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="466"><highlight class="normal"></highlight></codeline>
+<codeline lineno="468"><highlight class="normal"><sp/><sp/><sp/><sp/>FQuat<sp/>CachedBaseOrientation;</highlight></codeline>
+<codeline lineno="469"><highlight class="normal"></highlight></codeline>
+<codeline lineno="471"><highlight class="normal"><sp/><sp/><sp/><sp/>FVector<sp/>CachedBasePosition;</highlight></codeline>
+<codeline lineno="472"><highlight class="normal"></highlight></codeline>
+<codeline lineno="478"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32<sp/>ClearTemporaryActions();</highlight></codeline>
+<codeline lineno="479"><highlight class="normal"></highlight></codeline>
+<codeline lineno="483"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>CurrentDeltaTime;</highlight></codeline>
+<codeline lineno="484"><highlight class="normal"></highlight></codeline>
+<codeline lineno="485"><highlight class="normal">};</highlight></codeline>
+    </programlisting>
+    <location file="C:/GitHub/SteamVRTemplate/Plugins/steamvr_unreal_plugin/SteamVRInput/Source/SteamVRInputDevice/Public/SteamVRInputDevice.h"/>
+  </compounddef>
+</doxygen>
