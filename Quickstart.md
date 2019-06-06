@@ -2,34 +2,83 @@
 
 You'll need to have SteamVR installed and a SteamVR compatible headset. If you have a VR HMD it's probably compatible. You can download SteamVR here: [https://store.steampowered.com/app/250820/SteamVR/](https://store.steampowered.com/app/250820/SteamVR/)
 
-For this alpha release you'll need to have Visual Studio installed as well. You won't have to edit any code but it needs to be able to compile the plugin. You can get Visual Studio Community edition for free from here: [https://visualstudio.microsoft.com/vs/community/](https://visualstudio.microsoft.com/vs/community/)
+We also recommend developers opt-in to SteamVR Beta.
+
+For developers using the source version from GitHub, you'll need the following in addition:
+
+Visual Studio 2017 installed - you won't have to edit any code but it needs to be able to compile the plugin. You can get Visual Studio Community edition for free from here: [https://visualstudio.microsoft.com/vs/community/](https://visualstudio.microsoft.com/vs/community/)
 
 Make sure to add the Visual Studio C++ support during install as they are not part of the default install:
 [https://docs.microsoft.com/en-us/cpp/build/vscpp-step-0-installation?view=vs-2017](https://docs.microsoft.com/en-us/cpp/build/vscpp-step-0-installation?view=vs-2017)
 
 
 ## Download
-While in alpha the plugin is only available on github. Clone in your favorite client or download from our releases page here: [https://github.com/ValveSoftware/steamvr_unreal_plugin/releases](https://github.com/ValveSoftware/steamvr_unreal_plugin/releases)
+
+The plugin can be downloaded from the Unreal Engine Marketplace:
+[https://www.unrealengine.com/marketplace](https://www.unrealengine.com/marketplace)
+
+It's also available on github. Clone the repository in your favourite client or download from our releases page here: [https://github.com/ValveSoftware/steamvr_unreal_plugin/releases](https://github.com/ValveSoftware/steamvr_unreal_plugin/releases)
 
 
 ## Install
-While the plugin is in alpha, if your project is a Blueprint only project, you'll need to create a C++ class so we can install the plugin. Do this by going to the `File Menu -> New C++ Class`. Then select GameModeBase and add the file. It doesn't matter what you call it or where you put it. That will open a Visual Studio solution, go ahead and close that.
+
+# From the Unreal Engine Marketplace
+Look for "SteamVR Input for Unreal" in the Unreal Engine Vault of the Epic launcher and install to the Engine version of your choice. The plugin is compatible with UE 4.15 and above:
+
+![Install from Epic Launcher Vault](https://github.com/ValveSoftware/steamvr_unreal_plugin/wiki/images/install-vault.png)
+
+# From GitHub
+If your project is a Blueprint only project, you'll need to create a C++ class so we can install the plugin. Do this by going to the `File Menu -> New C++ Class`. Then select GameModeBase and add the file. It doesn't matter what you call it or where you put it. That will open a Visual Studio solution, go ahead and close that.
 
 Now you can create a `Plugins` directory in your Game folder next to the .uproject. Copy the `SteamVRInput` folder into that `Plugins` folder (or clone this repo to that location). Now close your project and reopen it to get it to detect the plugin. When it asks you if you want to build the missing DLLs say yes.
+
 
 ## Use
 SteamVR Input allows you to create bindings to actions on a per controller basis. To streamline this from inside Unreal Engine we've added a set of `keys` for the currently popular PC VR controllers. You can add bindings for more controller types by manually editing the JSON files. 
 
-In the Input section of your Project Settings you can add actions and axis like you normally would. Then bind individual VR controllers to those actions/axis. Once done click the `SteamVR Input Toolbar` and select `Regenerate Action Manifest` to create the SteamVR action manifest (action definitions). Then select `Regenerate Controller Bindings` to create json mapping files for each individual controller (action bindings). Finally select `Reload Action Manifest` to load the generated files into SteamVR.
+In the Input section of your Project Settings you can add actions and axis like you normally would. Then bind individual VR controllers to those actions/axis. 
+
+![UE Engine Input Bindings](https://github.com/ValveSoftware/steamvr_unreal_plugin/wiki/images/ue-engine-input.png)
+
+Once done click the `SteamVR Input Toolbar` and select `Regenerate Action Manifest` to create the SteamVR action manifest (action definitions). Then select `Regenerate Controller Bindings` to create json mapping files for each individual controller (action bindings). Finally select `Reload Action Manifest` to load the generated files into SteamVR
+
+![Generate Bindings Sequence](https://github.com/ValveSoftware/steamvr_unreal_plugin/wiki/images/ui-generate-bindings.png)
 
 To further configure your bindings you can either manually edit the json files or you can go to the SteamVR Input toolbar menu and select `Launch SteamVR Bindings Dashboard`
 
+![Launch SteamVR Bindings Dashboard](https://github.com/ValveSoftware/steamvr_unreal_plugin/wiki/images/ui-launch-dashboard.png)
+
+
+## Sample Project
+
+We've created a sample project if you want to quickly test the features of the plugin. You can download it from here:
+
+[https://github.com/ValveSoftware/steamvr_unreal_plugin/wiki/sample/Steam VRInputPlugin.zip](https://github.com/ValveSoftware/steamvr_unreal_plugin/wiki/sample/Steam VRInputPlugin.zip)
+
+Unzip the package in a local directory and double-click on the .uproject file. During first run, it should ask your for which version of the Engine you wnat to open the project on, select an Engine version where you have installed the plugin.
+
+
 ## Sample Content
-We've created some sample content to show you how to work with SteamVR Input actions and Skeletal Input. You can find two maps in `SteamVR Input Content/Sample/Maps`. You may need to click the eye in the lower right hand corner of your Content Browser and click Show Plugin Content to get access to that folder. `SteamVRHands_SampleMap` shows sample interactions with the SteamVR hand skeleton (left and right independent hands). `UEHands_SampleMap` shows sample interactions with the hand that comes with the Unreal VR Template from epic (mirrored left hand).
+
+We've created some sample content to show you how to work with SteamVR Input actions and Skeletal Input. You can find two maps in `SteamVR Input Content/Sample/Maps`
+
+![UE Sample maps](https://github.com/ValveSoftware/steamvr_unreal_plugin/wiki/images/ue-sample-maps.png)
+
+You may need to click the eye in the lower right hand corner of your Content Browser and click `Show Plugin Content` (and `Show Engine Content` if you are using the Marketplace version) to get access to that folder. 
+
+![UE View Options](https://github.com/ValveSoftware/steamvr_unreal_plugin/wiki/images/ue-view-options.png)
+
+- `SteamVRHands_SampleMap` shows sample interactions with the SteamVR hand skeleton (left and right independent hands). 
+- `UEHands_SampleMap` shows sample interactions with the hand that comes with the Unreal VR Template from epic (mirrored left hand).
 
 To get this sample content to work you will need to copy the input actions to your project. We've automated this process for you in the SteamVR Input toolbar. Just click that toolbar then click `Add Sample Inputs`. Then Regenerate Action Manifest, Regenerate Controller Bindings, and Reload Action Manifest before hitting Play (VR Preview)!
 
+![UI Add Sample Inputs](https://github.com/ValveSoftware/steamvr_unreal_plugin/wiki/images/ui-add-sample-inputs.png)
+
 ## SteamVR Input Toolbar
+
+![UI SteamVR Input toolbar](https://github.com/ValveSoftware/steamvr_unreal_plugin/wiki/images/ui-toolbar.png)
+
  * **Regenerate Action Manifest** - This will **OVERWRITE** the list of SteamVR actions in your action manifest json (Config/SteamVRBindings/steamvr_manifest.json)
  * **Regenerate Controller Bindings** - This will **OVERWRITE** the bindings for each controller type that the plugin generates for you (Config/SteamVRBindings). It will do its best to map your bindings in the Unreal Input preferences to SteamVR action bindings.
  * **Reload Action Manifest** - This will attempt to shut down the Unreal Engine SteamVR session and reinitialize it with the latest versions of your action manifest and binding files. You should do this whenever you manually edit the JSON files.

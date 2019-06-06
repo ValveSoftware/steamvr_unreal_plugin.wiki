@@ -7,6 +7,8 @@ The modern SteamVR Input Unreal Plugin manages three main things for developers:
 
 To show an example of these, there are two sample maps. One showing sample interactions with a SteamVR hand skeleton and one showing sample interactions with the skeleton from the Unreal VR Template. These interactions use different key mappings per controller that the developer - and end user - can rebind at runtime.
 
+We recommend developers opt-in to SteamVR Beta.
+
 ## Sample Project
 You can find a sample project for download here:
 https://github.com/ValveSoftware/steamvr_unreal_plugin/wiki/sample/SteamVRInputPlugin.zip
