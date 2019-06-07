@@ -22,12 +22,12 @@ It's also available on github. Clone the repository in your favourite client or 
 
 ## Install
 
-# From the Unreal Engine Marketplace
+### From the Unreal Engine Marketplace
 Look for "SteamVR Input for Unreal" in the Unreal Engine Vault of the Epic launcher and install to the Engine version of your choice. The plugin is compatible with UE 4.15 and above:
 
 ![Install from Epic Launcher Vault](https://github.com/ValveSoftware/steamvr_unreal_plugin/wiki/images/install-vault.png)
 
-# From GitHub
+### From GitHub
 If your project is a Blueprint only project, you'll need to create a C++ class so we can install the plugin. Do this by going to the `File Menu -> New C++ Class`. Then select GameModeBase and add the file. It doesn't matter what you call it or where you put it. That will open a Visual Studio solution, go ahead and close that.
 
 Now you can create a `Plugins` directory in your Game folder next to the .uproject. Copy the `SteamVRInput` folder into that `Plugins` folder (or clone this repo to that location). Now close your project and reopen it to get it to detect the plugin. When it asks you if you want to build the missing DLLs say yes.
