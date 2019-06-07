@@ -1,14 +1,14 @@
 ## Requirements
 
-You'll need to have SteamVR installed and a SteamVR compatible headset. If you have a VR HMD it's probably compatible. You can download SteamVR here: [https://store.steampowered.com/app/250820/SteamVR/](https://store.steampowered.com/app/250820/SteamVR/)
+* You'll need to have SteamVR installed and a SteamVR compatible headset. If you have a VR HMD it's probably compatible. You can download SteamVR here: [https://store.steampowered.com/app/250820/SteamVR/](https://store.steampowered.com/app/250820/SteamVR/)
 
-We also recommend developers opt-in to SteamVR Beta. **There is a bug with reloading actions in the current default version of SteamVR. Please opt-in to SteamVR Beta for actions to reload properly**
+* We also recommend developers opt-in to SteamVR Beta. ***There is a bug with reloading actions in the current default version of SteamVR. Please opt-in to SteamVR Beta for actions to reload properly***
 
-For developers using the source version from GitHub, you'll need the following in addition:
+* For developers using the source version from GitHub, you'll need the following in addition:
 
-Visual Studio 2017 installed - you won't have to edit any code but it needs to be able to compile the plugin. You can get Visual Studio Community edition for free from here: [https://visualstudio.microsoft.com/vs/community/](https://visualstudio.microsoft.com/vs/community/)
+  * Visual Studio 2017 installed - you won't have to edit any code but it needs to be able to compile the plugin. You can get Visual Studio Community edition for free from here: [https://visualstudio.microsoft.com/vs/community/](https://visualstudio.microsoft.com/vs/community/)
 
-Make sure to add the Visual Studio C++ support during install as they are not part of the default install:
+  * Make sure to add the Visual Studio C++ support during install as they are not part of the default install:
 [https://docs.microsoft.com/en-us/cpp/build/vscpp-step-0-installation?view=vs-2017](https://docs.microsoft.com/en-us/cpp/build/vscpp-step-0-installation?view=vs-2017)
 
 
@@ -60,13 +60,14 @@ Unzip the package in a local directory and double-click on the .uproject file. D
 
 ## Sample Content
 
+You may need to click the eye in the lower right hand corner of your Content Browser and click `Show Engine Content` (and `Show Plugin Content` if you are using the github source version) to get access to that folder. 
+
+![UE View Options](https://github.com/ValveSoftware/steamvr_unreal_plugin/wiki/images/ue-view-options.png)
+
 We've created some sample content to show you how to work with SteamVR Input actions and Skeletal Input. You can find two maps in `SteamVR Input Content/Sample/Maps`
 
 ![UE Sample maps](https://github.com/ValveSoftware/steamvr_unreal_plugin/wiki/images/ue-sample-maps.png)
 
-You may need to click the eye in the lower right hand corner of your Content Browser and click `Show Plugin Content` (and `Show Engine Content` if you are using the Marketplace version) to get access to that folder. 
-
-![UE View Options](https://github.com/ValveSoftware/steamvr_unreal_plugin/wiki/images/ue-view-options.png)
 
 - `SteamVRHands_SampleMap` shows sample interactions with the SteamVR hand skeleton (left and right independent hands). 
 - `UEHands_SampleMap` shows sample interactions with the hand that comes with the Unreal VR Template from epic (mirrored left hand).
