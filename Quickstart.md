@@ -15,7 +15,7 @@
 ## Download
 
 The plugin can be downloaded from the Unreal Engine Marketplace:
-[https://www.unrealengine.com/marketplace](https://www.unrealengine.com/marketplace)
+[https://www.unrealengine.com/marketplace/en-US/slug/steamvr-input-for-unreal](https://www.unrealengine.com/marketplace/en-US/slug/steamvr-input-for-unreal)
 
 It's also available on github. Clone the repository in your favourite client or download from our releases page here: [https://github.com/ValveSoftware/steamvr_unreal_plugin/releases](https://github.com/ValveSoftware/steamvr_unreal_plugin/releases)
 
