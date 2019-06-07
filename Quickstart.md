@@ -53,7 +53,7 @@ To further configure your bindings you can either manually edit the json files o
 
 We've created a sample project if you want to quickly test the features of the plugin. You can download it from here:
 
-[https://github.com/ValveSoftware/steamvr_unreal_plugin/wiki/sample/Steam VRInputPlugin.zip](https://github.com/ValveSoftware/steamvr_unreal_plugin/wiki/sample/Steam VRInputPlugin.zip)
+[https://github.com/ValveSoftware/steamvr_unreal_plugin/wiki/sample/SteamVRInputPlugin.zip](https://github.com/ValveSoftware/steamvr_unreal_plugin/wiki/sample/SteamVRInputPlugin.zip)
 
 Unzip the package in a local directory and double-click on the .uproject file. During first run, it should ask your for which version of the Engine you wnat to open the project on, select an Engine version where you have installed the plugin.
 
