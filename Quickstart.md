@@ -2,7 +2,7 @@
 
 You'll need to have SteamVR installed and a SteamVR compatible headset. If you have a VR HMD it's probably compatible. You can download SteamVR here: [https://store.steampowered.com/app/250820/SteamVR/](https://store.steampowered.com/app/250820/SteamVR/)
 
-We also recommend developers opt-in to SteamVR Beta.
+We also recommend developers opt-in to SteamVR Beta. **There is a bug with reloading actions in the current default version of SteamVR. Please opt-in to SteamVR Beta for actions to reload properly**
 
 For developers using the source version from GitHub, you'll need the following in addition:
 
