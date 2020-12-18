@@ -88,6 +88,8 @@ To get this sample content to work you will need to copy the input actions to yo
 
 
 ## Major Notes
+* **PACKAGED BUILDS in UE 4.24 and above** 
+Copy the *Config/SteamVRBindings* folder and all the files here to your build package under {BuildType/WindownsNoEditor}/{ProjectName}/Config/SteamVRBindings
 * **Vector2 Actions** - As Unreal doesn't have a concept of a Vector2 action we auto group two vector1 actions with names that end with _X and _Y. For example, to create a mapping for MoveLeft you will need a MoveLeft_X and a MoveLeft_Y that you bind to their corresponding controller axis. See the sample inputs for an example. (SteamVR Input Menu - Add Sample Inputs)
 * **Controller Specific Mappings** - If you create a SteamVR controller specific mapping in your input settings it will override any Motion Controller bindings when using SteamVR. The intent here is to let you maintain compatibility with other motion controller systems.
 * **Haptics** - Haptic actions work a bit differently than the default Unreal haptic actions. To trigger haptics under SteamVR Input see the "Play SteamVR Haptic Feedback" blueprint node. For an example see the BP_MotionController blueprint in SteamVRInputContent/EpicTemplates/VRTemplate/Blueprints.
